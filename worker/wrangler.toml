@@ -1,0 +1,27 @@
+# 주니어 오늘 신문 — 퀴즈 결과 수집 Worker
+# 배포:  cd worker && npx wrangler deploy
+#
+# 시크릿은 이 파일에 적지 않는다. `npx wrangler secret put <이름>` 또는
+# Cloudflare 대시보드(Workers & Pages → 이 Worker → Settings → Variables and Secrets)로만 등록:
+#   TELEGRAM_BOT_TOKEN   텔레그램 봇 토큰 (BotFather)
+#   TELEGRAM_CHAT_ID     알림 받을 텔레그램 채팅(사용자/가족방) ID
+#   NOTION_TOKEN         노션 Internal Integration 토큰 (secret_...)
+#   NOTION_DB_ID         「주니어 오늘 신문 · 퀴즈 기록」 DB의 32자리 ID
+#   SHARE_PASSCODE       (선택) 간단한 공유 코드. 설정하면 X-Passcode 헤더가 같은 요청만 허용
+#
+# 로컬 테스트(`npx wrangler dev`)에서는 위 값들을 `worker/.dev.vars` 파일에 넣는다(.gitignore 처리됨).
+
+name = "junior-news-quiz"
+main = "index.js"
+compatibility_date = "2026-12-26"
+workers_dev = true
+
+[vars]
+# 브라우저에서 이 Worker로 POST 할 수 있는 출처(쉼표 구분, 경로 없이 origin만).
+# · https://narcionv-dev.github.io  → GitHub Pages (저장소 이름과 무관하게 이 origin 하나)
+# · http://localhost:8080, http://127.0.0.1:8080 → 로컬 미리보기 서버
+# 사용자 지정 도메인을 붙였다면 그 origin도 쉼표로 추가한다.
+ALLOWED_ORIGINS = "https://narcionv-dev.github.io,http://localhost:8080,http://127.0.0.1:8080"
+
+[observability]
+enabled = true

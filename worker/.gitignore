@@ -1,0 +1,5 @@
+# wrangler 로컬 상태·시크릿 파일은 절대 커밋하지 않는다
+.wrangler/
+.dev.vars
+.dev.vars.*
+node_modules/
