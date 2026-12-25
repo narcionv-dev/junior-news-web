@@ -4,8 +4,9 @@
 정연이가 「오늘의 퀴즈」를 풀면 **부모님 텔레그램으로 즉시 알림이 가고 노션 DB에 1건씩 기록**되는
 **Cloudflare Worker** 패키지입니다.
 
-> 이 폴더는 **로컬 시안 단계**입니다. 외부 저장소 생성·배포·푸시·노션 쓰기는 아직 하지 않았어요.
-> 아래 「배포 3단계」를 차례로 실행하면 바로 정연이·은지 님과 쓸 수 있습니다.
+> **배포 상태 (2026-12-26)**: GitHub Pages 공개 완료 — <https://narcionv-dev.github.io/junior-news-web/>
+> (`narcionv-dev/junior-news-web` public, `main` / root). 아직 **미리보기 모드**(`QUIZ_API_URL = ''`)이고,
+> 아래 「배포 3단계」 중 2단계(Worker)·3단계(노션 DB)는 아직 하지 않았습니다.
 
 ---
 
@@ -296,7 +297,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 ## 8. 아직 하지 않은 일 / 다음 단계
 
-- [ ] GitHub public 저장소 생성·첫 push·Pages 켜기 (1단계)
+- [x] GitHub public 저장소 생성·첫 push·Pages 켜기 (1단계) — 2026-12-26 완료
 - [ ] Cloudflare Worker 배포 + 시크릿 4~5개 등록 (2단계)
 - [ ] 노션 DB 「주니어 오늘 신문 · 퀴즈 기록」 생성 + Integration 연결 + `NOTION_DB_ID` 등록 (3단계)
 - [ ] `index.html`의 `QUIZ_API_URL` 채우고 재배포 → 실기기에서 정연이 계정/브라우저로 한 번 풀어 보기 (텔레그램 알림·노션 행 확인)
