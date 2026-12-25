@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fffdf7">
-<meta name="description" content="주니어 오늘 신문 — 우리 가족이 함께 만드는 초등 아침 신문. 2026년 12월 26일 토요일 제360호. 오늘의 기사, 영어 한 마디, 퀴즈 도전!">
+<meta name="description" content="주니어 오늘 신문 — 우리 가족이 함께 만드는 초등 종합 아침 신문. 2026년 12월 26일 토요일 제360호. 사회·경제, 과학·우주, 스포츠·문화, 역사·상식, IT·생활, 영어·어휘, 숫자 그래프와 퀴즈 도전!">
 <title>주니어 오늘 신문 · 2026년 12월 26일 토요일</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
 <style>
 /* ─────────────────────────────────────────────────────────────
-   주니어 오늘 신문 — 신문 지면 스타일 (단일 파일, 외부 의존 없음)
+   주니어 오늘 신문 — 종합 어린이 신문 지면 스타일 (단일 파일)
    ───────────────────────────────────────────────────────────── */
 :root{
   --paper:#f3eee3;
@@ -33,6 +33,14 @@
   --green-line:#a5d2b6;
   --amber-tint:#fff8e6;
   --amber-line:#e5cd8c;
+  /* 분야별 배지·카드 색 */
+  --soc:#0b4ea2;   --soc-bg:#eef5fc;  --soc-line:#c6d8f0;
+  --sci:#4c2c92;   --sci-bg:#f3effc;  --sci-line:#d7caf3;
+  --spt:#b33a0b;   --spt-bg:#fff3ea;  --spt-line:#f2c9ae;
+  --his:#76501a;   --his-bg:#faf2e4;  --his-line:#e5cfa7;
+  --it:#0d6b5c;    --it-bg:#e9f6f2;   --it-line:#a9d9cf;
+  --lang:#155e9c;  --lang-bg:#eef6fc; --lang-line:#c2dbf0;
+  --num:#855800;   --num-bg:#fff8e1;  --num-line:#ecd28a;
   --serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo",Batang,serif;
   --sans:"Noto Sans KR","Noto Sans CJK KR",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   --mono:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
@@ -69,6 +77,7 @@ button,input,textarea{font:inherit;color:inherit}
   box-shadow:0 1px 0 rgba(0,0,0,.05),0 18px 44px rgba(48,40,22,.10);
   padding:0 46px 0;
 }
+#top{display:block;height:0;scroll-margin-top:0}
 
 /* ── 제호(마스트헤드) ── */
 .topline{
@@ -101,19 +110,34 @@ button,input,textarea{font:inherit;color:inherit}
   font:600 13.5px/1.5 var(--sans);color:var(--ink-2);
 }
 .dateline .date{font-weight:700;color:var(--ink)}
-.paper-nav{
-  display:flex;justify-content:center;gap:6px 26px;flex-wrap:wrap;
-  padding:11px 0 2px;font:600 13.5px var(--sans);
-}
-.paper-nav a{color:var(--ink-2);text-decoration:none;padding:4px 2px;border-bottom:1.5px solid transparent}
-.paper-nav a:hover{color:var(--blue);border-bottom-color:var(--blue)}
 
-/* ── 1면: 톱 기사 + 사이드 뉴스 ── */
-.front{
-  display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:36px;
-  padding:26px 0 6px;
+/* ── 상단 섹션 점프 네비게이션 ── */
+.paper-nav-wrap{
+  position:sticky;top:0;z-index:30;
+  margin:8px -46px 0;padding:8px 18px;
+  background:rgba(255,253,247,.96);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border-top:1px solid var(--rule-soft);border-bottom:1px solid var(--rule-soft);
 }
-.kicker-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.paper-nav{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:0}
+.paper-nav a{
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+  padding:7px 12px;border:1px solid transparent;border-radius:999px;
+  font:700 13px/1.2 var(--sans);color:var(--ink-2);text-decoration:none;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.paper-nav a:hover{background:var(--blue-tint);border-color:var(--blue-line);color:var(--blue-deep)}
+.paper-nav a.is-active{background:var(--ink);border-color:var(--ink);color:#fff}
+.paper-nav .dot{width:8px;height:8px;border-radius:50%;flex:none;background:var(--ink-3)}
+.paper-nav .dot.soc{background:var(--soc)}
+.paper-nav .dot.sci{background:var(--sci)}
+.paper-nav .dot.spt{background:var(--spt)}
+.paper-nav .dot.his{background:var(--his)}
+.paper-nav .dot.it{background:var(--it)}
+.paper-nav .dot.lang{background:var(--lang)}
+.paper-nav .dot.quiz{background:var(--red)}
+
+/* ── 분야 배지·카드 색 ── */
 .badge{
   display:inline-block;padding:6px 10px;border-radius:2px;
   background:var(--blue);color:#fff;
@@ -121,8 +145,40 @@ button,input,textarea{font:inherit;color:inherit}
 }
 .badge.red{background:var(--red)}
 .badge.ink{background:var(--ink)}
+.badge.soc{background:var(--soc)}
+.badge.sci{background:var(--sci)}
+.badge.spt{background:var(--spt)}
+.badge.his{background:var(--his)}
+.badge.it{background:var(--it)}
+.badge.lang{background:var(--lang)}
+.badge.num{background:var(--num)}
+.cat-soc{--cat:var(--soc);--cat-bg:var(--soc-bg);--cat-line:var(--soc-line)}
+.cat-sci{--cat:var(--sci);--cat-bg:var(--sci-bg);--cat-line:var(--sci-line)}
+.cat-spt{--cat:var(--spt);--cat-bg:var(--spt-bg);--cat-line:var(--spt-line)}
+.cat-his{--cat:var(--his);--cat-bg:var(--his-bg);--cat-line:var(--his-line)}
+.cat-it{--cat:var(--it);--cat-bg:var(--it-bg);--cat-line:var(--it-line)}
+.cat-lang{--cat:var(--lang);--cat-bg:var(--lang-bg);--cat-line:var(--lang-line)}
+.cat-num{--cat:var(--num);--cat-bg:var(--num-bg);--cat-line:var(--num-line)}
+
+/* ── 섹션 공통 ── */
+.news-section{padding:26px 0 6px;scroll-margin-top:86px}
+.section-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;
+  border-bottom:2px solid var(--rule);padding-bottom:10px;margin-bottom:20px;
+}
+.sh-main{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.section-head h2{margin:0;font:900 clamp(24px,2.7vw,34px)/1.2 var(--serif);letter-spacing:-.03em}
+.section-head p{margin:0;font:500 13px/1.5 var(--sans);color:var(--ink-3)}
+.section-dot{width:12px;height:12px;border-radius:50%;flex:none}
+
+/* ── 1면: 톱 기사 + 사이드 뉴스 ── */
+.front{
+  display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:36px;
+  padding:4px 0 6px;
+}
+.kicker-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
 .kicker{font:600 13px var(--sans);color:var(--ink-3);letter-spacing:.02em}
-.lead-story h2{
+.lead-story h2,.lead-story h3.lead-title{
   margin:0 0 10px;
   font:900 clamp(30px,3.7vw,50px)/1.2 var(--serif);letter-spacing:-.035em;
 }
@@ -132,7 +188,7 @@ button,input,textarea{font:inherit;color:inherit}
 }
 .lead-figure{margin:0 0 12px}
 .lead-figure svg{display:block;width:100%;height:auto;border:1px solid var(--blue-line);background:#eef5fc}
-.lead-figure figcaption{
+.lead-figure figcaption, .art-figure figcaption{
   padding-top:7px;font:500 12.5px/1.55 var(--sans);color:var(--ink-3);
 }
 .byline{
@@ -167,12 +223,14 @@ button,input,textarea{font:inherit;color:inherit}
   font:800 13.5px var(--sans);letter-spacing:.04em;
 }
 .side-story{padding-bottom:18px;margin-bottom:18px;border-bottom:1px dashed var(--rule-soft)}
-.side-top{display:flex;align-items:center;gap:9px;margin-bottom:6px}
+.side-top{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:6px}
 .side-no{font:900 24px/1 var(--serif);color:var(--blue)}
 .side-tag{
   padding:3px 7px;border:1px solid var(--red);border-radius:2px;
   color:var(--red);font:700 11.5px/1.1 var(--sans);letter-spacing:.02em;
 }
+.side-tag.soc{border-color:var(--soc);color:var(--soc)}
+.side-tag.sci{border-color:var(--sci);color:var(--sci)}
 .side-story h3{margin:0 0 6px;font:800 clamp(20px,2.05vw,25px)/1.35 var(--serif);letter-spacing:-.025em}
 .side-dek{margin:0 0 8px;font:600 14px/1.55 var(--serif);color:var(--blue-deep)}
 .side-body{margin:0;font:400 14.5px/1.82 var(--serif);color:var(--ink)}
@@ -184,9 +242,83 @@ button,input,textarea{font:inherit;color:inherit}
 /* ── 구분선 ── */
 .rule{border:0;border-top:1px solid var(--rule);margin:26px 0}
 
-/* ── 오늘의 영어 한 마디 ── */
+/* ── 공통 기사 카드·그림 ── */
+.story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.story-card{
+  background:#fff;border:1px solid var(--rule-soft);border-top:4px solid var(--cat,var(--blue));
+  padding:20px 22px 22px;min-width:0;
+}
+.story-card.tint{background:var(--cat-bg,var(--blue-tint));border-color:var(--cat-line,var(--blue-line))}
+.story-card h3{margin:9px 0 6px;font:900 clamp(21px,2.1vw,27px)/1.32 var(--serif);letter-spacing:-.025em}
+.story-dek{margin:0 0 10px;font:700 14.5px/1.55 var(--serif);color:var(--cat,var(--blue-deep))}
+.story-body{font:400 15px/1.82 var(--serif);color:var(--ink)}
+.story-body p{margin:0 0 10px}
+.story-body p:last-child{margin-bottom:0}
+.story-body b{font-weight:700}
+.story-body ul{margin:6px 0 0;padding-left:20px}
+.story-body li{margin-bottom:5px}
+.art-figure{margin:12px 0 14px}
+.art-figure svg{display:block;width:100%;height:auto;border:1px solid var(--cat-line,var(--rule-soft));background:#fff}
+.art-figure figcaption{padding-top:6px;font:500 12.5px/1.55 var(--sans);color:var(--ink-3)}
+.mini-facts{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0;padding:0;list-style:none}
+.mini-facts li{
+  padding:5px 10px;border-radius:999px;background:var(--cat-bg,#f4f1e8);
+  border:1px solid var(--cat-line,#ded6c4);font:700 12.5px/1.4 var(--sans);color:var(--ink-2);
+}
+.mini-facts li b{color:var(--cat,var(--blue-deep));font-weight:800}
+
+/* 피처 기사(과학) */
+.feature-story{
+  border:1px solid var(--sci-line);border-top:5px solid var(--sci);background:#fff;
+  padding:22px 24px 24px;margin-bottom:22px;
+}
+.feature-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:26px;align-items:start}
+.feature-story h3{margin:10px 0 6px;font:900 clamp(25px,2.6vw,34px)/1.28 var(--serif);letter-spacing:-.03em}
+.feature-story .story-dek{margin-bottom:12px;font-size:16px}
+.feature-story .art-figure{margin-top:0}
+.feature-story .byline{margin:10px 0 12px}
+
+/* 재미있는 숫자·그래프 */
+.numbers-spotlight{
+  margin:22px 0 4px;padding:22px 24px 24px;
+  background:var(--num-bg);border:2px solid var(--num-line);scroll-margin-top:86px;
+}
+.numbers-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.numbers-spotlight h3{margin:0 0 6px;font:900 clamp(22px,2.3vw,30px)/1.3 var(--serif);letter-spacing:-.03em}
+.numbers-spotlight .nums-dek{margin:0 0 14px;font:600 14.5px/1.6 var(--serif);color:var(--ink-2)}
+.numbers-grid{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr);gap:22px;align-items:start}
+.num-facts{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.num-facts li{background:#fff;border:1px solid var(--num-line);padding:11px 13px;font:500 13px/1.55 var(--sans);color:var(--ink-2)}
+.num-facts b{display:block;font:900 25px/1.15 var(--serif);color:var(--num);letter-spacing:-.02em}
+.num-facts span{display:block;margin-top:2px}
+
+/* 역사 */
+.history-grid{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,.72fr);gap:24px;align-items:start}
+.history-main{
+  background:#fff;border:1px solid var(--his-line);border-top:4px solid var(--his);
+  padding:20px 22px 22px;min-width:0;
+}
+.history-main h3{margin:9px 0 6px;font:900 clamp(24px,2.5vw,32px)/1.28 var(--serif);letter-spacing:-.03em}
+.history-main .story-dek{margin-bottom:12px;font-size:15.5px}
+.history-main .art-figure svg{background:#0b1736;border-color:#284b80}
+.timeline-box{background:var(--his-bg);border:1px solid var(--his-line);padding:18px 20px 20px}
+.timeline-box h3{margin:0 0 4px;font:900 20px/1.3 var(--serif);letter-spacing:-.02em}
+.timeline-box>p{margin:0 0 14px;font:500 12.5px/1.5 var(--sans);color:var(--ink-3)}
+.timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--his-line);display:grid;gap:14px}
+.timeline li{position:relative;padding-bottom:14px;border-bottom:1px dashed var(--his-line)}
+.timeline li:last-child{border-bottom:0;padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-25px;top:5px;width:11px;height:11px;border-radius:50%;
+  background:var(--his);border:2px solid #fff;box-shadow:0 0 0 1px var(--his);
+}
+.timeline .tl-date{display:block;font:800 12.5px/1.3 var(--sans);color:var(--his);letter-spacing:.02em}
+.timeline h4{margin:2px 0 4px;font:800 16px/1.4 var(--serif)}
+.timeline p{margin:0;font:500 13.5px/1.65 var(--sans);color:var(--ink-2)}
+
+/* ── 오늘의 영어 한 마디 + 사자성어 ── */
+.language-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:22px;align-items:stretch}
 .english-card{
-  background:#f2f7fd;border:1px solid var(--blue-line);
+  background:#f2f7fd;border:1px solid var(--blue-line);border-top:4px solid var(--lang);
   padding:22px 26px 24px;
 }
 .english-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
@@ -216,11 +348,27 @@ button,input,textarea{font:inherit;color:inherit}
 .word-tip{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--blue-line);font:500 13px/1.7 var(--sans);color:var(--ink-2)}
 .word-tip b{font-weight:800;color:var(--ink)}
 
+.idiom-card{
+  background:#fffaf0;border:1px solid #e7d5a8;border-top:4px solid var(--lang);
+  padding:22px 24px 24px;min-width:0;
+}
+.idiom-card h3{margin:0 0 10px;font:800 13.5px var(--sans);color:var(--lang);letter-spacing:.03em}
+.idiom-hanja{margin:0;font:900 clamp(34px,4.2vw,48px)/1.08 var(--serif);letter-spacing:.08em;color:var(--lang)}
+.idiom-korean{margin:4px 0 10px;font:800 21px/1.3 var(--serif);color:var(--ink);letter-spacing:-.01em}
+.idiom-card p{margin:0 0 10px;font:500 14.5px/1.78 var(--serif);color:var(--ink)}
+.idiom-card p:last-child{margin-bottom:0}
+.idiom-card .idiom-meaning{
+  display:inline-block;margin:0 0 10px;padding:5px 11px;background:#fff;border:1px solid #e7d5a8;border-radius:999px;
+  font:800 13.5px/1.4 var(--sans);color:var(--his);
+}
+.idiom-card .proverb{margin-top:14px;padding:12px 14px;background:#fff;border:1px dashed #d8c28e;font:500 13.5px/1.7 var(--sans);color:var(--ink-2)}
+.idiom-card .proverb b{display:block;margin-bottom:2px;font:800 14.5px/1.5 var(--serif);color:var(--ink)}
+
 /* ── 오늘의 퀴즈 도전! ── */
 .quiz-section{
   border:2px solid var(--rule);background:#fff;
   padding:24px 30px 28px;margin:2px 0 30px;
-  scroll-margin-top:14px;
+  scroll-margin-top:86px;
 }
 .quiz-head{border-bottom:2px solid var(--rule);padding-bottom:12px;margin-bottom:4px}
 .quiz-title{
@@ -230,6 +378,8 @@ button,input,textarea{font:inherit;color:inherit}
 .quiz-title .pen{font-size:.82em}
 .quiz-sub{margin:8px 0 0;font:500 13.5px/1.7 var(--sans);color:var(--ink-2)}
 .quiz-sub b{font-weight:800;color:var(--ink)}
+.quiz-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.quiz-chips span{padding:4px 10px;border-radius:999px;font:800 12px/1.3 var(--sans);border:1px solid}
 
 .solver{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:14px 0 6px}
 .solver-label{font:800 14px var(--sans);margin-right:2px}
@@ -263,6 +413,11 @@ button,input,textarea{font:inherit;color:inherit}
   color:var(--blue);font:800 11.5px/1.2 var(--sans);letter-spacing:.02em;
 }
 .q-type.essay{border-color:var(--red);color:var(--red)}
+.q-subj{
+  flex:none;margin-top:3px;padding:3px 9px;border-radius:999px;
+  background:var(--cat-bg,#f2f1ea);border:1px solid var(--cat-line,#ddd5c4);
+  color:var(--cat,var(--ink-2));font:800 11.5px/1.2 var(--sans);letter-spacing:.01em;
+}
 .q-pts{margin-left:auto;padding-top:5px;font:600 12px var(--sans);color:var(--ink-3)}
 .q-text{
   display:block;margin:7px 0 0 39px;font:700 clamp(17px,1.75vw,20px)/1.5 var(--serif);letter-spacing:-.015em;
@@ -412,16 +567,16 @@ button,input,textarea{font:inherit;color:inherit}
 .to-top:hover{text-decoration:underline}
 
 /* ── 태블릿 ── */
-@media (max-width:900px){
-  .masthead-wrap{display:block;padding:18px 0 6px}
-  .masthead-side{display:none}
-}
 @media (max-width:980px){
   .paper{padding:0 28px;margin:14px auto 36px}
+  .paper-nav-wrap{margin-left:-28px;margin-right:-28px;padding:7px 14px}
+  .masthead-wrap{display:block;padding:18px 0 6px}
+  .masthead-side{display:none}
   .front{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:26px}
   .side-col{padding-left:22px}
   .lead-body{columns:1}
   .lead-body p:first-child::first-letter{font-size:48px}
+  .feature-grid,.history-grid,.numbers-grid,.language-grid{grid-template-columns:minmax(0,1fr)}
   .english-grid{grid-template-columns:minmax(0,1fr);gap:14px}
   .quiz-section{padding:20px 22px 24px}
   .preview-grid{grid-template-columns:minmax(0,1fr)}
@@ -437,9 +592,17 @@ button,input,textarea{font:inherit;color:inherit}
   .masthead{font-size:clamp(33px,10.2vw,46px);letter-spacing:-.05em}
   .sub-mast{font-size:9.5px;letter-spacing:.4em;text-indent:.4em;padding:6px 0 4px}
   .dateline{justify-content:center;text-align:center;font-size:12.5px;gap:2px 14px;padding:7px 2px}
-  .paper-nav{gap:2px 18px;font-size:13px;padding:9px 0 0;justify-content:center}
-  .front{grid-template-columns:minmax(0,1fr);gap:22px;padding:20px 0 2px}
-  .lead-story h2{font-size:clamp(29px,8.2vw,38px)}
+  .paper-nav-wrap{margin-left:-18px;margin-right:-18px;padding:6px 12px}
+  .paper-nav-wrap::after{content:"";position:absolute;right:0;top:0;bottom:0;width:24px;background:linear-gradient(90deg,rgba(255,253,247,0),rgba(255,253,247,.96));pointer-events:none}
+  .paper-nav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:6px}
+  .paper-nav::-webkit-scrollbar{display:none}
+  .paper-nav a{flex:none;font-size:12.5px;padding:7px 11px}
+  .news-section{padding:20px 0 2px;scroll-margin-top:64px}
+  .section-head{gap:4px 12px;padding-bottom:8px;margin-bottom:15px}
+  .section-head h2{font-size:25px}
+  .section-head p{font-size:12px}
+  .front{grid-template-columns:minmax(0,1fr);gap:22px;padding:2px 0 2px}
+  .lead-story h2,.lead-story h3.lead-title{font-size:clamp(29px,8.2vw,38px)}
   .dek{font-size:16.5px}
   .lead-body{font-size:15.5px;line-height:1.86}
   .lead-body p:first-child::first-letter{font-size:46px}
@@ -449,9 +612,26 @@ button,input,textarea{font:inherit;color:inherit}
   .side-story h3{font-size:22.5px}
   .side-body{font-size:15px}
   .rule{margin:22px 0}
-  .english-card{padding:16px 16px 18px}
+  .story-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .story-card,.feature-story,.history-main,.timeline-box,.numbers-spotlight{padding:16px 16px 18px}
+  .story-card h3{font-size:23px}
+  .feature-story h3{font-size:26px}
+  .history-main h3{font-size:26px}
+  .feature-story .story-dek,.history-main .story-dek{font-size:15px}
+  .story-body{font-size:15px}
+  .art-figure{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .art-figure::before{content:"그림을 옆으로 밀어 크게 볼 수 있어요 →";display:block;margin-bottom:4px;font:600 11.5px/1.4 var(--sans);color:var(--ink-3)}
+  .art-figure svg{min-width:520px}
+  .art-figure figcaption{min-width:0}
+  .numbers-spotlight{margin-top:16px}
+  .numbers-spotlight h3{font-size:23px}
+  .num-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .num-facts li{padding:9px 9px;font-size:11.5px}
+  .num-facts b{font-size:20px}
+  .english-card,.idiom-card{padding:16px 16px 18px}
   .phrase{font-size:44px}
   .word-rows div{grid-template-columns:50px minmax(0,1fr)}
+  .idiom-hanja{font-size:38px}
   .quiz-section{padding:18px 15px 22px;margin-bottom:24px}
   .quiz-sub{font-size:13px}
   .solver{padding-top:12px}
@@ -472,15 +652,18 @@ button,input,textarea{font:inherit;color:inherit}
 @media (max-width:360px){
   .masthead{font-size:31px}
   .paper{padding:0 14px}
+  .paper-nav-wrap{margin-left:-14px;margin-right:-14px}
+  .num-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
 /* 인쇄용 */
 @media print{
   body{background:#fff}
   .paper{margin:0;box-shadow:none;max-width:none;padding:0}
-  .paper-nav,.skip-link,.to-top{display:none}
+  .paper-nav-wrap,.skip-link,.to-top{display:none}
   .quiz-section{border-width:1px}
   .btn{display:none}
+  .story-card,.feature-story,.history-main,.numbers-spotlight,.english-card,.idiom-card{break-inside:avoid}
 }
 </style>
 </head>
@@ -488,17 +671,18 @@ button,input,textarea{font:inherit;color:inherit}
 <a class="skip-link" href="#quiz">오늘의 퀴즈로 바로가기</a>
 
 <div class="paper">
+  <span id="top"></span>
   <!-- ═══════════ 제호 ═══════════ -->
   <header>
     <div class="topline">
-      <span>우리 가족이 함께 만드는 초등 아침 신문</span>
+      <span>우리 가족이 함께 만드는 초등 종합 아침 신문</span>
       <span>2026년의 360번째 날 · 토요일 아침판</span>
     </div>
 
     <div class="masthead-wrap">
       <div class="masthead-side">
         <b>오늘의 지면</b>
-        1면 톱 · 사이드 뉴스 2<br>영어 한 마디 · 퀴즈 도전
+        사회·경제 · 과학·우주<br>스포츠·문화 · 역사 · IT · 영어<br>숫자 그래프 · 퀴즈 도전
       </div>
       <h1 class="masthead">주니어 오늘 신문</h1>
       <div class="masthead-side right">
@@ -516,171 +700,732 @@ button,input,textarea{font:inherit;color:inherit}
       <span>우리 집 편집국 발행</span>
     </div>
 
-    <nav class="paper-nav" aria-label="지면 바로가기">
-      <a href="#top-story">1면 톱</a>
-      <a href="#side">사이드 뉴스</a>
-      <a href="#english">영어 한 마디</a>
-      <a href="#quiz">퀴즈 도전!</a>
-    </nav>
+    <div class="paper-nav-wrap">
+      <nav class="paper-nav" aria-label="지면 바로가기">
+        <a href="#top" data-cat="all" class="is-active"><span class="dot"></span>전체</a>
+        <a href="#sec-society" data-cat="society"><span class="dot soc"></span>사회·경제</a>
+        <a href="#sec-science" data-cat="science"><span class="dot sci"></span>과학·우주</a>
+        <a href="#sec-sports" data-cat="sports"><span class="dot spt"></span>스포츠·문화</a>
+        <a href="#sec-history" data-cat="history"><span class="dot his"></span>역사·상식</a>
+        <a href="#sec-it" data-cat="it"><span class="dot it"></span>IT·생활</a>
+        <a href="#sec-language" data-cat="language"><span class="dot lang"></span>영어·어휘</a>
+        <a href="#quiz" data-cat="quiz"><span class="dot quiz"></span>퀴즈</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <!-- ═══════════ 1면: 톱 기사 + 사이드 ═══════════ -->
-    <div class="front">
-      <article id="top-story" class="lead-story">
-        <div class="kicker-row">
-          <span class="badge red">1면 톱</span>
-          <span class="kicker">건강 · 과학</span>
+    <!-- ═══════════ 사회·경제 (1면) ═══════════ -->
+    <section id="sec-society" class="news-section" aria-labelledby="societyTitle">
+      <div class="section-head">
+        <div class="sh-main">
+          <span class="section-dot" style="background:var(--soc)" aria-hidden="true"></span>
+          <span class="badge soc">사회·경제</span>
+          <h2 id="societyTitle">오늘의 1면 — 우리 생활 가까이</h2>
         </div>
-        <h2>겨울 감기, 왜 이렇게 잘 걸릴까?</h2>
-        <p class="dek">건조한 공기와 닫힌 방… 우리 몸의 ‘1차 방어막’이 약해져요</p>
+        <p>사회와 경제, 두 눈으로 세상을 읽어요.</p>
+      </div>
 
-        <figure class="lead-figure">
-          <svg viewBox="0 0 800 330" role="img" aria-labelledby="figTitle figDesc">
-            <title id="figTitle">겨울 감기 예방 인포그래픽</title>
-            <desc id="figDesc">바깥은 눈이 오는 추운 겨울이지만 실내 습도를 40~60%로 맞추고 물을 자주 마시고 30초 동안 손을 씻으면 감기를 예방할 수 있다는 그림.</desc>
-            <!-- 바탕 -->
-            <rect x="0" y="0" width="800" height="330" fill="#eef5fc"/>
-            <!-- 창문 (바깥 풍경) -->
-            <rect x="34" y="24" width="286" height="226" rx="6" fill="#1c5aa6"/>
-            <circle cx="270" cy="70" r="22" fill="#f6e3a1"/>
-            <circle cx="270" cy="70" r="22" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
-            <!-- 눈 내리는 밤하늘 -->
-            <g fill="#fff" opacity=".92">
-              <circle cx="72" cy="62" r="4"/><circle cx="120" cy="48" r="3"/><circle cx="170" cy="78" r="3.5"/>
-              <circle cx="215" cy="52" r="2.5"/><circle cx="96" cy="118" r="3"/><circle cx="156" cy="132" r="2.5"/>
-              <circle cx="58" cy="168" r="3.2"/><circle cx="205" cy="108" r="3"/><circle cx="240" cy="146" r="2.5"/>
-              <circle cx="140" cy="184" r="2.8"/><circle cx="84" cy="210" r="2.5"/><circle cx="186" cy="160" r="2.2"/>
-            </g>
-            <!-- 눈 쌓인 언덕 -->
-            <path d="M34 232 Q90 190 138 212 Q186 180 238 214 Q270 196 320 230 L320 250 L34 250 Z" fill="#f6fbff"/>
-            <path d="M34 232 Q90 190 138 212 Q186 180 238 214 Q270 196 320 230" fill="none" stroke="#b9d8f5" stroke-width="2"/>
-            <!-- 창문 창살 -->
-            <g stroke="#0b3570" stroke-width="7" stroke-linecap="square">
-              <line x1="177" y1="24" x2="177" y2="250"/>
-              <line x1="34" y1="138" x2="320" y2="138"/>
-            </g>
-            <rect x="34" y="24" width="286" height="226" rx="6" fill="none" stroke="#0b3a78" stroke-width="8"/>
-            <!-- 창틀 위 눈 -->
-            <path d="M26 250 Q60 238 96 247 Q136 236 176 248 Q220 236 262 248 Q294 240 328 250 L328 262 L26 262 Z" fill="#fff" stroke="#c6d8f0" stroke-width="2"/>
-            <!-- 바깥 공기 라벨 -->
-            <rect x="54" y="268" width="246" height="40" fill="#fff" stroke="#c6d8f0"/>
-            <text x="177" y="286" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="800" fill="#073a7c">바깥: 차고 건조한 공기</text>
-            <text x="177" y="302" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#5a6b82">겨울 감기 바이러스가 좋아해요</text>
-
-            <!-- 실내 패널 -->
-            <rect x="352" y="24" width="414" height="284" fill="#ffffff" stroke="#c6d8f0"/>
-            <text x="372" y="50" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="800" fill="#15140f">따뜻한 우리 집, 이렇게 지켜요</text>
-            <line x1="372" y1="60" x2="746" y2="60" stroke="#d9d1c0" stroke-width="1"/>
-
-            <!-- 가습기 -->
-            <rect x="380" y="118" width="76" height="92" rx="14" fill="#eaf2fc" stroke="#0b4ea2" stroke-width="3"/>
-            <rect x="396" y="100" width="44" height="20" rx="6" fill="#0b4ea2"/>
-            <path d="M408 96 q-7 -10 2 -18 M420 96 q-7 -10 2 -18 M432 96 q-7 -10 2 -18" fill="none" stroke="#7fb3ea" stroke-width="3.5" stroke-linecap="round"/>
-            <path d="M418 138 q16 20 0 34 q-16 -14 0 -34 z" fill="#7fb3ea"/>
-            <text x="418" y="228" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#073a7c">물 자주 마시기</text>
-
-            <!-- 습도 계기판 -->
-            <path d="M566 205 A78 78 0 0 1 722 205" fill="none" stroke="#dbe6f3" stroke-width="16" stroke-linecap="round"/>
-            <!-- 40~60% 구간 강조 -->
-            <path d="M604 129 A78 78 0 0 1 684 129" fill="none" stroke="#15713a" stroke-width="16" stroke-linecap="butt"/>
-            <!-- 바늘 (50% 부근) -->
-            <circle cx="644" cy="210" r="7" fill="#0b4ea2"/>
-            <line x1="644" y1="210" x2="636" y2="150" stroke="#0b4ea2" stroke-width="5" stroke-linecap="round"/>
-            <text x="644" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="22" font-weight="900" fill="#0b4ea2">습도 50%</text>
-            <text x="644" y="286" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="700" fill="#15713a">알맞은 실내 습도 40~60%</text>
-
-            <!-- 손 씻기 -->
-            <circle cx="520" cy="140" r="23" fill="#eaf2fc" stroke="#0b4ea2" stroke-width="3"/>
-            <text x="520" y="146" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="900" fill="#0b4ea2">30초</text>
-            <text x="520" y="190" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#073a7c">비누로 손 씻기</text>
-
-            <!-- 환기 -->
-            <circle cx="712" cy="88" r="0" fill="none"/>
-          </svg>
-          <figcaption>▲ 겨울에는 창문을 닫고 지내기 쉬워요. 실내 습도를 40~60%로 맞추고 물을 자주 마시면 코와 목의 점막을 지키는 데 도움이 돼요.</figcaption>
-        </figure>
-
-        <p class="byline">주니어 오늘 신문 과학팀 · 읽는 시간 약 2분</p>
-
-        <div class="lead-body">
-          <p>추운 겨울이 되면 주변에 콜록콜록 기침하는 사람이 부쩍 늘어나요. 겨울 감기는 독감처럼 한 가지 바이러스가 아니라, 여러 가지 바이러스가 원인이에요. 그런데 왜 하필 겨울에 더 잘 걸릴까요?</p>
-          <p>첫째 이유는 ‘마른 공기’예요. 차가운 공기와 건조한 실내 공기는 코와 목의 점막을 바짝 마르게 해요. 점막은 먼지와 바이러스를 잡아내는 우리 몸의 1차 방어막인데, 마르면 작은 틈이 생겨 바이러스가 들어오기 쉬워져요.</p>
-          <p>둘째 이유는 ‘닫힌 방’이에요. 추워서 창문을 꼭 닫고 지내면 사람들이 한 공간에 오래 모여 있게 돼요. 기침할 때 나온 작은 물방울이 공기 중을 떠다니며 다른 사람에게 옮기기 좋아진답니다.</p>
-          <p>그래서 전문가들은 물을 자주 마시고, 방 안 습도를 40~60%로 유지하고, 외출에서 돌아오면 30초 이상 비누로 손을 씻으라고 말해요. 또 규칙적으로 자고 골고루 먹는 것도 잊지 마세요.</p>
-        </div>
-
-        <div class="tips">
-          <h4>오늘부터 실천! 감기 예방 3가지</h4>
-          <ul>
-            <li><b>💧 물 자주 마시기</b>목 점막을 촉촉하게 지켜요.</li>
-            <li><b>🧼 30초 손 씻기</b>외출 후 비누로 구석구석!</li>
-            <li><b>🪟 하루 세 번 환기</b>창문을 10분쯤 활짝 열어요.</li>
-          </ul>
-        </div>
-      </article>
-
-      <aside id="side" class="side-col" aria-label="사이드 뉴스">
-        <div class="section-flag">사이드 뉴스</div>
-
-        <article class="side-story">
-          <div class="side-top">
-            <span class="side-no" aria-hidden="true">①</span>
-            <span class="side-tag">호기심 · 과학</span>
+      <div class="front">
+        <article id="top-story" class="lead-story">
+          <div class="kicker-row">
+            <span class="badge red">1면 톱</span>
+            <span class="kicker">사회 · 건강 · 생활</span>
           </div>
-          <h3>눈은 왜 하얗게 보일까?</h3>
-          <p class="side-dek">눈은 사실 투명한 얼음 결정이에요.</p>
-          <p class="side-body">눈송이는 물이 얼어 만든 작은 얼음 결정이에요. 얼음은 투명하지만, 눈송이 안에는 빛을 반사하는 면이 수없이 많아요. 햇빛이 그 면들에서 이리저리 튕기며 모든 색의 빛을 고르게 섞어 내보내기 때문에 우리 눈에는 하얗게 보인답니다.</p>
+          <h2>겨울 감기, 왜 이렇게 잘 걸릴까?</h2>
+          <p class="dek">건조한 공기와 닫힌 방… 우리 몸의 ‘1차 방어막’이 약해져요</p>
+
+          <figure class="lead-figure">
+            <svg viewBox="0 0 800 330" role="img" aria-labelledby="figTitle figDesc">
+              <title id="figTitle">겨울 감기 예방 인포그래픽</title>
+              <desc id="figDesc">바깥은 눈이 오는 추운 겨울이지만 실내 습도를 40~60%로 맞추고 물을 자주 마시고 30초 동안 손을 씻으면 감기를 예방할 수 있다는 그림.</desc>
+              <!-- 바탕 -->
+              <rect x="0" y="0" width="800" height="330" fill="#eef5fc"/>
+              <!-- 창문 (바깥 풍경) -->
+              <rect x="34" y="24" width="286" height="226" rx="6" fill="#1c5aa6"/>
+              <circle cx="270" cy="70" r="22" fill="#f6e3a1"/>
+              <circle cx="270" cy="70" r="22" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+              <!-- 눈 내리는 밤하늘 -->
+              <g fill="#fff" opacity=".92">
+                <circle cx="72" cy="62" r="4"/><circle cx="120" cy="48" r="3"/><circle cx="170" cy="78" r="3.5"/>
+                <circle cx="215" cy="52" r="2.5"/><circle cx="96" cy="118" r="3"/><circle cx="156" cy="132" r="2.5"/>
+                <circle cx="58" cy="168" r="3.2"/><circle cx="205" cy="108" r="3"/><circle cx="240" cy="146" r="2.5"/>
+                <circle cx="140" cy="184" r="2.8"/><circle cx="84" cy="210" r="2.5"/><circle cx="186" cy="160" r="2.2"/>
+              </g>
+              <!-- 눈 쌓인 언덕 -->
+              <path d="M34 232 Q90 190 138 212 Q186 180 238 214 Q270 196 320 230 L320 250 L34 250 Z" fill="#f6fbff"/>
+              <path d="M34 232 Q90 190 138 212 Q186 180 238 214 Q270 196 320 230" fill="none" stroke="#b9d8f5" stroke-width="2"/>
+              <!-- 창문 창살 -->
+              <g stroke="#0b3570" stroke-width="7" stroke-linecap="square">
+                <line x1="177" y1="24" x2="177" y2="250"/>
+                <line x1="34" y1="138" x2="320" y2="138"/>
+              </g>
+              <rect x="34" y="24" width="286" height="226" rx="6" fill="none" stroke="#0b3a78" stroke-width="8"/>
+              <!-- 창틀 위 눈 -->
+              <path d="M26 250 Q60 238 96 247 Q136 236 176 248 Q220 236 262 248 Q294 240 328 250 L328 262 L26 262 Z" fill="#fff" stroke="#c6d8f0" stroke-width="2"/>
+              <!-- 바깥 공기 라벨 -->
+              <rect x="54" y="268" width="246" height="40" fill="#fff" stroke="#c6d8f0"/>
+              <text x="177" y="286" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="800" fill="#073a7c">바깥: 차고 건조한 공기</text>
+              <text x="177" y="302" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#5a6b82">겨울 감기 바이러스가 좋아해요</text>
+
+              <!-- 실내 패널 -->
+              <rect x="352" y="24" width="414" height="284" fill="#ffffff" stroke="#c6d8f0"/>
+              <text x="372" y="50" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="800" fill="#15140f">따뜻한 우리 집, 이렇게 지켜요</text>
+              <line x1="372" y1="60" x2="746" y2="60" stroke="#d9d1c0" stroke-width="1"/>
+
+              <!-- 가습기 -->
+              <rect x="380" y="118" width="76" height="92" rx="14" fill="#eaf2fc" stroke="#0b4ea2" stroke-width="3"/>
+              <rect x="396" y="100" width="44" height="20" rx="6" fill="#0b4ea2"/>
+              <path d="M408 96 q-7 -10 2 -18 M420 96 q-7 -10 2 -18 M432 96 q-7 -10 2 -18" fill="none" stroke="#7fb3ea" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M418 138 q16 20 0 34 q-16 -14 0 -34 z" fill="#7fb3ea"/>
+              <text x="418" y="228" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#073a7c">물 자주 마시기</text>
+
+              <!-- 습도 계기판 -->
+              <path d="M566 205 A78 78 0 0 1 722 205" fill="none" stroke="#dbe6f3" stroke-width="16" stroke-linecap="round"/>
+              <!-- 40~60% 구간 강조 -->
+              <path d="M604 129 A78 78 0 0 1 684 129" fill="none" stroke="#15713a" stroke-width="16" stroke-linecap="butt"/>
+              <!-- 바늘 (50% 부근) -->
+              <circle cx="644" cy="210" r="7" fill="#0b4ea2"/>
+              <line x1="644" y1="210" x2="636" y2="150" stroke="#0b4ea2" stroke-width="5" stroke-linecap="round"/>
+              <text x="644" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="22" font-weight="900" fill="#0b4ea2">습도 50%</text>
+              <text x="644" y="286" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="700" fill="#15713a">알맞은 실내 습도 40~60%</text>
+
+              <!-- 손 씻기 -->
+              <circle cx="520" cy="140" r="23" fill="#eaf2fc" stroke="#0b4ea2" stroke-width="3"/>
+              <text x="520" y="146" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="900" fill="#0b4ea2">30초</text>
+              <text x="520" y="190" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#073a7c">비누로 손 씻기</text>
+            </svg>
+            <figcaption>▲ 겨울에는 창문을 닫고 지내기 쉬워요. 실내 습도를 40~60%로 맞추고 물을 자주 마시면 코와 목의 점막을 지키는 데 도움이 돼요.</figcaption>
+          </figure>
+
+          <p class="byline">주니어 오늘 신문 사회·생활팀 · 읽는 시간 약 2분</p>
+
+          <div class="lead-body">
+            <p>추운 겨울이 되면 주변에 콜록콜록 기침하는 사람이 부쩍 늘어나요. 겨울 감기는 독감처럼 한 가지 바이러스가 아니라, 여러 가지 바이러스가 원인이에요. 그런데 왜 하필 겨울에 더 잘 걸릴까요?</p>
+            <p>첫째 이유는 ‘마른 공기’예요. 차가운 공기와 건조한 실내 공기는 코와 목의 점막을 바짝 마르게 해요. 점막은 먼지와 바이러스를 잡아내는 우리 몸의 1차 방어막인데, 마르면 작은 틈이 생겨 바이러스가 들어오기 쉬워져요.</p>
+            <p>둘째 이유는 ‘닫힌 방’이에요. 추워서 창문을 꼭 닫고 지내면 사람들이 한 공간에 오래 모여 있게 돼요. 기침할 때 나온 작은 물방울이 공기 중을 떠다니며 다른 사람에게 옮기기 좋아진답니다.</p>
+            <p>그래서 전문가들은 물을 자주 마시고, 방 안 습도를 40~60%로 유지하고, 외출에서 돌아오면 30초 이상 비누로 손을 씻으라고 말해요. 또 규칙적으로 자고 골고루 먹는 것도 잊지 마세요.</p>
+          </div>
+
+          <div class="tips">
+            <h4>오늘부터 실천! 감기 예방 3가지</h4>
+            <ul>
+              <li><b>💧 물 자주 마시기</b>목 점막을 촉촉하게 지켜요.</li>
+              <li><b>🧼 30초 손 씻기</b>외출 후 비누로 구석구석!</li>
+              <li><b>🪟 하루 세 번 환기</b>창문을 10분쯤 활짝 열어요.</li>
+            </ul>
+          </div>
         </article>
 
-        <article class="side-story">
-          <div class="side-top">
-            <span class="side-no" aria-hidden="true">②</span>
-            <span class="side-tag">동물 · 과학</span>
-          </div>
-          <h3>고양이는 왜 좁은 상자를 좋아할까?</h3>
-          <p class="side-dek">상자 안은 고양이에게 ‘안전한 성’이에요.</p>
-          <p class="side-body">고양이는 몸을 숨길 수 있는 좁은 공간에서 마음이 편안해져요. 상자 안은 밖에서 잘 보이지 않아 적에게 들키지 않고, 몸을 웅크리기 좋아 체온도 지킬 수 있어요. 동물 보호소에서 고양이들에게 상자를 주었더니 새 환경에 더 빨리 적응했다는 연구 결과도 있어요.</p>
-        </article>
+        <aside id="side" class="side-col" aria-label="사이드 뉴스">
+          <div class="section-flag">사이드 뉴스</div>
 
-        <div class="side-quote">“오늘의 기사를 다 읽었으면, 아래 ‘오늘의 퀴즈’에 도전해 보세요!”</div>
-      </aside>
-    </div>
+          <article class="side-story">
+            <div class="side-top">
+              <span class="side-no" aria-hidden="true">①</span>
+              <span class="side-tag soc">경제 · 돈 이야기</span>
+            </div>
+            <h3>용돈 1만 원, 왜 고민될까?</h3>
+            <p class="side-dek">세상의 모든 것을 다 가질 수는 없어요.</p>
+            <p class="side-body">경제에서는 사람들이 원하는 것보다 세상에 있는 것이 적을 때 <b>‘희소성’</b>이 있다고 말해요. 시간도 하루 24시간뿐이라 희소해요. 그래서 무엇을 고르면 다른 하나는 포기하게 되는데, 이렇게 포기한 것 중 가장 아쉬운 것을 <b>‘기회비용’</b>이라고 해요. 용돈 1만 원으로 책을 살지, 간식을 살지 고민하는 순간에도 우리는 멋진 경제 공부를 하고 있는 거예요.</p>
+          </article>
+
+          <article class="side-story">
+            <div class="side-top">
+              <span class="side-no" aria-hidden="true">②</span>
+              <span class="side-tag sci">호기심 · 과학</span>
+            </div>
+            <h3>눈은 왜 하얗게 보일까?</h3>
+            <p class="side-dek">눈은 사실 투명한 얼음 결정이에요.</p>
+            <p class="side-body">눈송이는 물이 얼어 만든 작은 얼음 결정이에요. 얼음은 투명하지만, 눈송이 안에는 빛을 반사하는 면이 수없이 많아요. 햇빛이 그 면들에서 이리저리 튕기며 모든 색의 빛을 고르게 섞어 내보내기 때문에 우리 눈에는 하얗게 보인답니다.</p>
+          </article>
+
+          <div class="side-quote">“오늘은 7개 분야를 골라 읽고, 마지막에 5문제 퀴즈에 도전해 보세요!”</div>
+        </aside>
+      </div>
+    </section>
 
     <hr class="rule">
 
-    <!-- ═══════════ 오늘의 영어 한 마디 ═══════════ -->
-    <section id="english" class="english-card" aria-labelledby="englishTitle">
-      <div class="english-head">
-        <span class="badge" id="englishTitle">오늘의 영어 한 마디</span>
-        <span class="en-no">No. 12 · 12월 넷째 주 토요일</span>
+    <!-- ═══════════ 과학·우주 ═══════════ -->
+    <section id="sec-science" class="news-section" aria-labelledby="scienceTitle">
+      <div class="section-head">
+        <div class="sh-main">
+          <span class="section-dot" style="background:var(--sci)" aria-hidden="true"></span>
+          <span class="badge sci">과학·우주</span>
+          <h2 id="scienceTitle">우주의 눈, 150만 km 밖에서</h2>
+        </div>
+        <p>우주와 자연의 신비를 그림과 함께 풀어 봐요.</p>
       </div>
 
-      <div class="english-grid">
-        <div>
-          <p class="phrase">Bundle up<span class="bang">!</span></p>
-          <p class="pron">[번들 업!]<span class="ipa">/ˈbʌndl ʌp/</span></p>
+      <article class="feature-story cat-sci">
+        <div class="kicker-row">
+          <span class="badge sci">과학 · 우주</span>
+          <span class="kicker">천문 · 우주 탐사</span>
         </div>
+        <h3>150만 km 밖에서 우주를 보는 눈 — 제임스 웹 우주망원경</h3>
+        <p class="story-dek">2021년 크리스마스에 태어나, 올해 꼭 5살이 되었어요!</p>
 
-        <div>
-          <dl class="word-rows">
-            <div>
-              <dt>뜻</dt>
-              <dd><b>따뜻하게 입어!</b> (옷을 여러 겹 껴입다)</dd>
-            </div>
-            <div>
-              <dt>해석</dt>
-              <dd>bundle은 ‘뭉치다, 싸다’라는 뜻이에요. 추운 날 “Bundle up!”이라고 말하면 “장갑과 목도리까지 챙겨서 따뜻하게 입어!”라는 다정한 말이 돼요.</dd>
-            </div>
-          </dl>
+        <div class="feature-grid">
+          <figure class="art-figure">
+            <svg viewBox="0 0 720 360" role="img" aria-labelledby="jwstTitle jwstDesc">
+              <title id="jwstTitle">제임스 웹 우주망원경 위치와 구조 인포그래픽</title>
+              <desc id="jwstDesc">태양에서 지구까지 1억 5,000만 km, 지구에서 L2 지점까지 150만 km 떨어진 곳에 제임스 웹 우주망원경이 있다. 망원경은 금색 육각형 주거울 18조각과 여러 겹의 차양막으로 되어 있다.</desc>
+              <defs>
+                <linearGradient id="jwSpace" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#07122b"/><stop offset="1" stop-color="#142b56"/>
+                </linearGradient>
+                <radialGradient id="jwSunGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#fff6b0"/><stop offset=".55" stop-color="#ffd23f" stop-opacity=".9"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="jwMirror" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#c99322"/>
+                </linearGradient>
+              </defs>
+              <rect width="720" height="360" fill="url(#jwSpace)"/>
+              <!-- 별 -->
+              <g fill="#ffffff" opacity=".85">
+                <circle cx="116" cy="42" r="1.8"/><circle cx="168" cy="86" r="1.4"/><circle cx="212" cy="36" r="2"/>
+                <circle cx="318" cy="62" r="1.5"/><circle cx="356" cy="112" r="1.7"/><circle cx="430" cy="46" r="1.5"/>
+                <circle cx="472" cy="96" r="2"/><circle cx="512" cy="36" r="1.3"/><circle cx="706" cy="210" r="1.6"/>
+                <circle cx="690" cy="72" r="1.8"/><circle cx="402" cy="224" r="1.5"/><circle cx="200" cy="226" r="1.4"/>
+                <circle cx="88" cy="248" r="1.5"/><circle cx="320" cy="244" r="1.6"/>
+              </g>
 
-          <div class="dialogue" aria-label="오늘의 영어 대화">
-            <p><span class="who" aria-hidden="true">A</span><span class="en">It’s freezing outside. <mark>Bundle up!</mark></span><span class="tr">밖이 얼어붙을 듯 추워. 따뜻하게 입어!</span></p>
-            <p><span class="who" aria-hidden="true">B</span><span class="en">Okay! Where is my scarf?</span><span class="tr">알았어! 내 목도리는 어디 있지?</span></p>
+              <!-- 궤도·거리 점선 -->
+              <line x1="92" y1="158" x2="208" y2="158" stroke="#8db3ee" stroke-width="2" stroke-dasharray="4 6"/>
+              <line x1="252" y1="158" x2="684" y2="158" stroke="#8db3ee" stroke-width="2" stroke-dasharray="4 6"/>
+              <text x="150" y="140" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="800" fill="#dbe9ff">1억 5,000만 km</text>
+              <text x="365" y="140" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="800" fill="#ffe28a">150만 km</text>
+              <text x="365" y="190" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="500" fill="#a9c3e8">(지구-달 거리의 약 4배)</text>
+
+              <!-- 태양 -->
+              <circle cx="55" cy="158" r="68" fill="url(#jwSunGlow)"/>
+              <circle cx="55" cy="158" r="38" fill="#ffd23f"/>
+              <g stroke="#ffd23f" stroke-width="4" stroke-linecap="round">
+                <line x1="55" y1="104" x2="55" y2="114"/><line x1="55" y1="202" x2="55" y2="212"/>
+                <line x1="1" y1="158" x2="11" y2="158"/><line x1="99" y1="158" x2="109" y2="158"/>
+                <line x1="17" y1="120" x2="24" y2="127"/><line x1="86" y1="189" x2="93" y2="196"/>
+                <line x1="93" y1="120" x2="86" y2="127"/><line x1="24" y1="189" x2="17" y2="196"/>
+              </g>
+              <text x="55" y="224" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="800" fill="#ffe9a0">태양</text>
+
+              <!-- 지구 -->
+              <circle cx="230" cy="158" r="20" fill="#2f8ee5"/>
+              <path d="M216 148 q10 -6 18 0 q-2 9 -8 12 q-8 -2 -10 -12 z" fill="#54b86a"/>
+              <path d="M234 166 q7 1 10 7 q-7 3 -12 0 z" fill="#54b86a"/>
+              <path d="M214 162 q8 8 20 9" fill="none" stroke="#c9e4ff" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+              <text x="230" y="198" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="800" fill="#dbe9ff">지구</text>
+
+              <!-- JWST 주거울 (육각형 19조각) -->
+              <g fill="url(#jwMirror)" stroke="#805a12" stroke-width="1.1">
+                <polygon points="592.0,80.8 585.0,92.9 571.0,92.9 564.0,80.8 571.0,68.6 585.0,68.6"/>
+                <polygon points="592.0,105.0 585.0,117.1 571.0,117.1 564.0,105.0 571.0,92.9 585.0,92.9"/>
+                <polygon points="592.0,129.2 585.0,141.4 571.0,141.4 564.0,129.2 571.0,117.1 585.0,117.1"/>
+                <polygon points="613.0,68.6 606.0,80.8 592.0,80.8 585.0,68.6 592.0,56.5 606.0,56.5"/>
+                <polygon points="613.0,92.9 606.0,105.0 592.0,105.0 585.0,92.9 592.0,80.8 606.0,80.8"/>
+                <polygon points="613.0,117.1 606.0,129.2 592.0,129.2 585.0,117.1 592.0,105.0 606.0,105.0"/>
+                <polygon points="613.0,141.4 606.0,153.5 592.0,153.5 585.0,141.4 592.0,129.2 606.0,129.2"/>
+                <polygon points="634.0,56.5 627.0,68.6 613.0,68.6 606.0,56.5 613.0,44.4 627.0,44.4"/>
+                <polygon points="634.0,80.8 627.0,92.9 613.0,92.9 606.0,80.8 613.0,68.6 627.0,68.6"/>
+                <polygon points="634.0,105.0 627.0,117.1 613.0,117.1 606.0,105.0 613.0,92.9 627.0,92.9"/>
+                <polygon points="634.0,129.2 627.0,141.4 613.0,141.4 606.0,129.2 613.0,117.1 627.0,117.1"/>
+                <polygon points="634.0,153.5 627.0,165.6 613.0,165.6 606.0,153.5 613.0,141.4 627.0,141.4"/>
+                <polygon points="655.0,68.6 648.0,80.8 634.0,80.8 627.0,68.6 634.0,56.5 648.0,56.5"/>
+                <polygon points="655.0,92.9 648.0,105.0 634.0,105.0 627.0,92.9 634.0,80.8 648.0,80.8"/>
+                <polygon points="655.0,117.1 648.0,129.2 634.0,129.2 627.0,117.1 634.0,105.0 648.0,105.0"/>
+                <polygon points="655.0,141.4 648.0,153.5 634.0,153.5 627.0,141.4 634.0,129.2 648.0,129.2"/>
+                <polygon points="676.0,80.8 669.0,92.9 655.0,92.9 648.0,80.8 655.0,68.6 669.0,68.6"/>
+                <polygon points="676.0,105.0 669.0,117.1 655.0,117.1 648.0,105.0 655.0,92.9 669.0,92.9"/>
+                <polygon points="676.0,129.2 669.0,141.4 655.0,141.4 648.0,129.2 655.0,117.1 669.0,117.1"/>
+              </g>
+              <!-- 지지대 -->
+              <line x1="620" y1="158" x2="620" y2="184" stroke="#9fb2cf" stroke-width="5"/>
+              <!-- 차양막 (겹친 모양) -->
+              <polygon points="610,170 720,190 610,214 500,190" fill="#dbe5f4" stroke="#8ea5c7" stroke-width="2"/>
+              <polygon points="610,177 710,196 610,220 510,196" fill="#b5c7e2" stroke="#7e97bd" stroke-width="2"/>
+              <polygon points="610,184 700,202 610,226 520,202" fill="#e8eff9" stroke="#8ea5c7" stroke-width="2"/>
+              <text x="610" y="256" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="800" fill="#ffe28a">금빛 주거울 6.5 m</text>
+              <text x="610" y="276" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="600" fill="#c9dcff">차양막 5겹으로 태양 열을 막아요</text>
+
+              <!-- L2 표시 -->
+              <line x1="682" y1="150" x2="698" y2="166" stroke="#fff" stroke-width="2.5"/>
+              <line x1="698" y1="150" x2="682" y2="166" stroke="#fff" stroke-width="2.5"/>
+              <text x="690" y="142" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="17" font-weight="900" fill="#ffffff">L2</text>
+
+              <!-- 하단 사실 띠 -->
+              <rect x="0" y="290" width="720" height="70" fill="#0c1c3d"/>
+              <line x1="0" y1="290" x2="720" y2="290" stroke="#365a96" stroke-width="1.5"/>
+              <text x="18" y="318" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="800" fill="#ffe28a">2021.12.25 발사</text>
+              <text x="18" y="340" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="500" fill="#c9dcff">2026년 발사 5주년</text>
+              <text x="248" y="318" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="800" fill="#ffe28a">지구에서 150만 km</text>
+              <text x="248" y="340" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="500" fill="#c9dcff">L2 지점에서 태양 둘레를 돌며 관측</text>
+              <text x="500" y="318" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="800" fill="#ffe28a">차양막 5겹</text>
+              <text x="500" y="340" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="500" fill="#c9dcff">테니스 코트만 한 크기</text>
+            </svg>
+            <figcaption>▲ 제임스 웹 우주망원경은 태양-지구 L2 지점(지구에서 약 150만 km)에서 큰 차양막으로 태양의 열을 막고 적외선으로 우주를 관측해요. (그림은 실제 크기·거리 비율과 달라요.)</figcaption>
+          </figure>
+
+          <div>
+            <p class="byline">주니어 오늘 신문 과학팀 · 읽는 시간 약 2분</p>
+            <div class="story-body">
+              <p>2021년 12월 25일, 프랑스령 기아나에서 아리안 5 로켓에 실려 우주로 떠난 <b>제임스 웹 우주망원경(JWST)</b>이 있어요. 크리스마스에 태어난 망원경이라니, 왠지 특별하죠? 2026년 12월 25일에 꼭 <b>발사 5주년</b>을 맞았어요.</p>
+              <p>웹 망원경은 지구에서 약 <b>150만 km</b> 떨어진 <b>L2</b>라는 지점에서 태양 둘레를 돌며 우주를 바라봐요. 지구와 달 사이 거리(약 38만 km)의 약 4배나 먼 곳이지요. 이 위치에서는 커다란 차양막으로 태양과 지구의 열을 가릴 수 있어요.</p>
+              <p>웹의 눈은 지름 <b>6.5 m</b>의 커다란 주거울이에요. 작은 육각형 거울 <b>18장</b>을 벌집처럼 이어 붙였고, 금으로 아주 얇게 코팅해 적외선을 잘 반사하게 했어요. 허블 망원경보다 빛을 모으는 면적이 거의 6배나 커서, 사람의 눈에 보이지 않는 적외선으로 먼 별과 은하를 더 자세히 볼 수 있답니다.</p>
+              <p>차양막은 5겹으로, 펼치면 테니스 코트만 해요. 이 차양막 덕분에 망원경은 약 <b>영하 233℃</b>의 아주 차가운 상태를 지킬 수 있어요. 추운 겨울, 우주에는 이보다 훨씬 더 추운 곳에서 일하는 망원경이 있다니 신기하지 않나요?</p>
+            </div>
+            <ul class="mini-facts">
+              <li><b>발사</b> 2021.12.25</li>
+              <li><b>위치</b> L2 · 150만 km</li>
+              <li><b>주거울</b> 6.5 m · 18조각</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <div class="story-grid">
+        <article class="story-card cat-sci">
+          <div class="kicker-row">
+            <span class="badge sci">자연 과학</span>
+            <span class="kicker">물 · 결정</span>
+          </div>
+          <h3>눈 결정은 왜 육각형일까?</h3>
+          <p class="story-dek">물 분자가 육각 고리로 모이면 가장 안정적이에요.</p>
+          <figure class="art-figure">
+            <svg viewBox="0 0 420 190" role="img" aria-labelledby="snowTitle snowDesc">
+              <title id="snowTitle">육각형 눈 결정 그림</title>
+              <desc id="snowDesc">물 분자들이 육각형 고리를 이루고, 그 뼈대 위에 여섯 갈래 가지가 뻗은 눈 결정.</desc>
+              <rect width="420" height="190" fill="#f5f9ff"/>
+              <g transform="translate(210 95)" stroke="#2f78c4" stroke-width="5" stroke-linecap="round" fill="none">
+                <g id="snowArms">
+                  <line x1="0" y1="0" x2="0" y2="-68"/>
+                  <line x1="0" y1="0" x2="59" y2="-34"/>
+                  <line x1="0" y1="0" x2="59" y2="34"/>
+                  <line x1="0" y1="0" x2="0" y2="68"/>
+                  <line x1="0" y1="0" x2="-59" y2="34"/>
+                  <line x1="0" y1="0" x2="-59" y2="-34"/>
+                </g>
+                <g stroke-width="3.5">
+                  <line x1="0" y1="-40" x2="-13" y2="-52"/><line x1="0" y1="-40" x2="13" y2="-52"/>
+                  <line x1="35" y1="-20" x2="41" y2="-37"/><line x1="35" y1="-20" x2="52" y2="-14"/>
+                  <line x1="35" y1="20" x2="41" y2="37"/><line x1="35" y1="20" x2="52" y2="14"/>
+                  <line x1="0" y1="40" x2="-13" y2="52"/><line x1="0" y1="40" x2="13" y2="52"/>
+                  <line x1="-35" y1="20" x2="-41" y2="37"/><line x1="-35" y1="20" x2="-52" y2="14"/>
+                  <line x1="-35" y1="-20" x2="-41" y2="-37"/><line x1="-35" y1="-20" x2="-52" y2="-14"/>
+                </g>
+                <circle cx="0" cy="0" r="7" fill="#2f78c4" stroke="none"/>
+              </g>
+              <text x="24" y="36" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="800" fill="#073a7c">기본 뼈대는 육각형</text>
+              <text x="24" y="162" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="600" fill="#4a6385">물 분자(H₂O)의 수소 결합</text>
+            </svg>
+            <figcaption>▲ 눈 결정의 기본 뼈대는 육각형이에요. 온도와 수증기 양에 따라 판 모양, 기둥 모양, 가지 모양으로 자라요.</figcaption>
+          </figure>
+          <div class="story-body">
+            <p>눈송이는 물이 얼어서 만든 얼음 결정이에요. 물 분자(H₂O)는 산소 하나에 수소 둘이 ‘V’자 모양으로 붙어 있어요. 물 분자들은 얼음이 될 때 <b>수소 결합</b>으로 육각 고리 모양을 이루면 가장 안정적이에요. 그래서 눈 결정의 기본 뼈대는 육각형이 된답니다.</p>
+            <p>온도와 수증기 양에 따라 얇은 판, 기둥, 나뭇가지 모양 등으로 자라지만, 기본은 언제나 육각형이에요. 또 얼음은 물보다 가벼워서(약 0.917 g/cm³) 겨울 호수 위에 둥둥 뜨는 거예요.</p>
+          </div>
+        </article>
+
+        <article class="story-card cat-sci">
+          <div class="kicker-row">
+            <span class="badge sci">동물 과학</span>
+            <span class="kicker">고양이의 마음</span>
+          </div>
+          <h3>고양이는 왜 좁은 상자를 좋아할까?</h3>
+          <p class="story-dek">상자 안은 고양이에게 ‘안전한 성’이에요.</p>
+          <div class="story-body">
+            <p>고양이는 몸을 숨길 수 있는 좁은 공간에서 마음이 편안해져요. 상자 안은 밖에서 잘 보이지 않아 적에게 들키지 않고, 몸을 웅크리기 좋아 체온도 지킬 수 있어요.</p>
+            <p>동물 보호소에서 고양이들에게 상자를 주었더니 새 환경에 더 빨리 적응했다는 연구 결과도 있어요. 상자뿐 아니라 가방, 서랍, 작은 종이 상자까지… 고양이에게는 ‘딱 맞는 나만의 공간’이 필요한 거랍니다.</p>
+          </div>
+          <ul class="mini-facts">
+            <li><b>포인트</b> 숨기 좋은 좁은 공간</li>
+            <li><b>효과</b> 불안이 줄고 적응이 빨라져요</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- 재미있는 숫자·그래프 1컷 -->
+      <div id="sec-numbers" class="numbers-spotlight cat-num">
+        <div class="numbers-head">
+          <span class="badge num">재미있는 숫자·그래프 1컷</span>
+          <span class="kicker">과학 속 숫자</span>
+        </div>
+        <h3>물은 4℃에서 가장 무거워요!</h3>
+        <p class="nums-dek">작은 숫자 하나가 겨울 호수 속 물고기를 살려요.</p>
+        <div class="numbers-grid">
+          <figure class="art-figure">
+            <svg viewBox="0 0 720 400" role="img" aria-labelledby="waterTitle waterDesc">
+              <title id="waterTitle">물의 온도별 무게와 겨울 호수 단면 그래프</title>
+              <desc id="waterDesc">물 1리터의 무게는 4도에서 999.97그램으로 가장 무겁고, 100도에서 958.35그램, 얼음은 0도에서 917그램이다. 그래서 겨울 호수는 얼음이 위에 뜨고 4도의 물이 바닥에 남는다.</desc>
+              <rect width="720" height="400" fill="#ffffff"/>
+              <!-- 왼쪽: 막대그래프 -->
+              <text x="26" y="36" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="20" font-weight="900" fill="#15140f">물 1L의 무게 (g)</text>
+              <line x1="32" y1="300" x2="392" y2="300" stroke="#3c382f" stroke-width="2"/>
+              <line x1="32" y1="300" x2="32" y2="72" stroke="#3c382f" stroke-width="2"/>
+              <g font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="600" fill="#6d6659">
+                <text x="26" y="305" text-anchor="end">0</text>
+                <text x="26" y="194" text-anchor="end">500</text>
+                <text x="26" y="82" text-anchor="end">1000</text>
+                <line x1="34" y1="190" x2="392" y2="190" stroke="#e7e1d4" stroke-width="1" stroke-dasharray="3 5"/>
+                <line x1="34" y1="80" x2="392" y2="80" stroke="#e7e1d4" stroke-width="1" stroke-dasharray="3 5"/>
+              </g>
+              <!-- 막대 3개: 999.97 → 220px, 958.35 → 210.8px, 917 → 201.7px (y=300-h) -->
+              <rect x="58" y="80" width="70" height="220" fill="#0b4ea2"/>
+              <rect x="168" y="89.2" width="70" height="210.8" fill="#4f8fd0"/>
+              <rect x="278" y="98.3" width="70" height="201.7" fill="#78c9dd"/>
+              <g font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" text-anchor="middle">
+                <text x="93" y="104" font-size="15" font-weight="900" fill="#ffffff">999.97 g</text>
+                <text x="203" y="79" font-size="16" font-weight="900" fill="#2b6aa8">958.35 g</text>
+                <text x="313" y="88" font-size="16" font-weight="900" fill="#1a8499">917 g</text>
+                <text x="93" y="326" font-size="16" font-weight="800" fill="#15140f">물 4℃</text>
+                <text x="203" y="326" font-size="16" font-weight="800" fill="#15140f">물 100℃</text>
+                <text x="313" y="326" font-size="16" font-weight="800" fill="#15140f">얼음 0℃</text>
+                <rect x="44" y="42" width="98" height="22" rx="11" fill="#0b4ea2"/>
+                <text x="93" y="58" font-size="12.5" font-weight="800" fill="#ffffff">가장 무거워요</text>
+              </g>
+              <text x="26" y="362" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="500" fill="#6d6659">0g부터 그린 실제 비율 그래프예요.</text>
+              <text x="26" y="382" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="500" fill="#6d6659">물은 4℃에서 가장 무겁고, 얼면 가벼워져요.</text>
+
+              <!-- 오른쪽: 겨울 호수 단면 -->
+              <rect x="422" y="42" width="282" height="336" rx="16" fill="#f4faff" stroke="#c6d8f0" stroke-width="2"/>
+              <text x="563" y="72" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="900" fill="#073a7c">겨울 호수 단면</text>
+              <rect x="440" y="108" width="246" height="30" rx="8" fill="#e9f8ff" stroke="#8fc3e6" stroke-width="2"/>
+              <path d="M462 122 l16 -6 M520 126 l18 -8 M588 120 l14 7 M650 124 l16 -5" stroke="#9ccbe9" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <text x="563" y="128" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="800" fill="#0b4ea2">얼음 0℃ (917 g/L) — 위로 떠요</text>
+              <rect x="440" y="138" width="246" height="188" fill="#bfe0f7"/>
+              <rect x="440" y="258" width="246" height="68" fill="#6eaee3"/>
+              <rect x="450" y="190" width="226" height="48" rx="10" fill="#ffffff" fill-opacity=".88" stroke="#9cc9e8" stroke-width="1.5"/>
+              <text x="563" y="212" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14.5" font-weight="900" fill="#073a7c">4℃ 물 (999.97 g/L)</text>
+              <text x="563" y="231" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="600" fill="#3c382f">가장 무거워 바닥으로 가라앉아요</text>
+              <!-- 물고기 2마리 -->
+              <g fill="#ff9f43" stroke="#b35c00" stroke-width="1.5">
+                <path d="M484 292 q12 -12 26 0 q-14 12 -26 0 z"/><polygon points="482,292 472,285 472,299"/>
+                <path d="M590 300 q10 -10 22 0 q-12 10 -22 0 z"/><polygon points="588,300 579,294 579,306"/>
+              </g>
+              <circle cx="505" cy="288" r="1.8" fill="#3c2a0a"/><circle cx="607" cy="297" r="1.6" fill="#3c2a0a"/>
+              <text x="563" y="352" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14.5" font-weight="800" fill="#073a7c">그래서 겨울에도 물고기가 살아요!</text>
+            </svg>
+            <figcaption>▲ 물 1L의 무게를 온도별로 비교했어요. 4℃ 물이 가장 무겁고, 얼음은 물보다 가벼워 위로 떠요.</figcaption>
+          </figure>
+          <ul class="num-facts">
+            <li><b>4℃</b><span>물이 가장 무거운 온도 (1L에 999.97 g)</span></li>
+            <li><b>917 g</b><span>0℃ 얼음 1L의 무게. 물보다 약 8.3% 가벼워요.</span></li>
+            <li><b>999.84 g</b><span>0℃ 물 1L의 무게. 4℃와는 0.13 g 차이!</span></li>
+            <li><b>왜?</b><span>차가운 물은 가라앉고, 얼음은 위로 뜨니 호수 바닥에 4℃ 물이 남아 물고기가 겨울을 날 수 있어요.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ═══════════ 스포츠·문화 ═══════════ -->
+    <section id="sec-sports" class="news-section" aria-labelledby="sportsTitle">
+      <div class="section-head">
+        <div class="sh-main">
+          <span class="section-dot" style="background:var(--spt)" aria-hidden="true"></span>
+          <span class="badge spt">스포츠·문화</span>
+          <h2 id="sportsTitle">빙판 위의 스포츠, 세계의 12월 26일</h2>
+        </div>
+        <p>스포츠와 문화로 세상을 더 넓게 봐요.</p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story-card cat-spt">
+          <div class="kicker-row">
+            <span class="badge spt">스포츠 · 겨울</span>
+            <span class="kicker">컬링</span>
+          </div>
+          <h3>빙판 위의 체스 — 컬링</h3>
+          <p class="story-dek">쇠가 아니라 특별한 화강암으로 만든 ‘스톤’이 미끄러져요.</p>
+          <figure class="art-figure">
+            <svg viewBox="0 0 480 240" role="img" aria-labelledby="curlTitle curlDesc">
+              <title id="curlTitle">컬링 스톤과 하우스 그림</title>
+              <desc id="curlDesc">얼음 위에서 빨간 손잡이가 달린 둥근 스톤이 표적인 하우스 쪽으로 미끄러지는 모습.</desc>
+              <rect width="480" height="240" fill="#eaf5ff"/>
+              <g opacity=".55" stroke="#b9d8f2" stroke-width="2">
+                <line x1="0" y1="60" x2="480" y2="60"/><line x1="0" y1="180" x2="480" y2="180"/>
+              </g>
+              <!-- 하우스 -->
+              <g transform="translate(340 122)">
+                <circle r="88" fill="#0b4ea2"/>
+                <circle r="66" fill="#ffffff"/>
+                <circle r="46" fill="#c11f25"/>
+                <circle r="25" fill="#ffffff"/>
+                <circle r="10" fill="#0b4ea2"/>
+              </g>
+              <text x="340" y="228" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="800" fill="#073a7c">하우스(표적)</text>
+              <!-- 궤적 -->
+              <path d="M196 150 Q280 132 336 110" fill="none" stroke="#0b4ea2" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+              <polygon points="336,110 322,109 328,121" fill="#0b4ea2"/>
+              <!-- 스톤 -->
+              <ellipse cx="126" cy="190" rx="58" ry="13" fill="#bcd6ef" opacity=".65"/>
+              <path d="M72 158 q0 -36 54 -36 q54 0 54 36 v10 q0 18 -54 18 q-54 0 -54 -18 z" fill="#7c8798" stroke="#465061" stroke-width="3"/>
+              <ellipse cx="126" cy="158" rx="54" ry="14" fill="#aab5c5" stroke="#465061" stroke-width="2"/>
+              <rect x="112" y="110" width="28" height="24" rx="6" fill="#c11f25"/>
+              <rect x="104" y="105" width="44" height="11" rx="5.5" fill="#e04a4f"/>
+              <text x="24" y="34" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="17" font-weight="900" fill="#073a7c">스톤 무게 약 17~20 kg</text>
+              <text x="24" y="58" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="600" fill="#4a6385">특별한 화강암을 깎아 만들어요</text>
+            </svg>
+            <figcaption>▲ 컬링 스톤의 무게는 38~44파운드(약 17~20 kg). 스코틀랜드 아일사 크레이그 섬 등에서 나는 특별한 화강암으로 만들어요.</figcaption>
+          </figure>
+          <div class="story-body">
+            <p>컬링은 얼음 위에서 둥근 돌 <b>‘스톤’</b>을 미끄러뜨려 표적(하우스)에 더 가까이 보내는 경기예요. 팀원들이 빗자루로 얼음을 빠르게 쓸며 스톤의 속도와 방향을 조절하기 때문에 ‘빙판 위의 체스’라고 불러요.</p>
+            <p>스톤의 무게는 38~44파운드, 약 <b>17~20 kg</b>이에요. 초등학생 두세 명 몸무게만 한 돌이 얼음 위를 미끄러지는 셈이지요! 스톤은 스코틀랜드의 작은 섬 <b>아일사 크레이그</b> 등에서 나는 특별한 화강암으로 만들어요. 서로 부딪혀도 잘 깨지지 않고, 얼음 위에서 매끄럽게 미끄러지기 좋기 때문이에요.</p>
+            <p>2026년 동계올림픽은 이탈리아의 밀라노와 코르티나담페초에서 <b>2026년 2월 6일부터 22일까지</b> 열렸어요. 컬링은 개회식보다 이틀 앞선 2월 4일부터 경기가 시작된 인기 종목이었답니다.</p>
+          </div>
+        </article>
+
+        <article class="story-card cat-spt">
+          <div class="kicker-row">
+            <span class="badge spt">문화 · 세계</span>
+            <span class="kicker">12월 26일</span>
+          </div>
+          <h3>12월 26일은 ‘박싱 데이’</h3>
+          <p class="story-dek">영국·캐나다·호주에서는 크리스마스 다음 날도 명절이에요.</p>
+          <div class="story-body">
+            <p>영국, 캐나다, 호주, 뉴질랜드 같은 나라에서는 12월 26일을 <b>박싱 데이(Boxing Day)</b>라고 불러요. 이름에 ‘복싱’이 들어가지만 권투와는 아무 상관이 없어요.</p>
+            <p>이름의 유래는 여러 설이 있어요. 옛날 영국에서는 크리스마스 다음 날 집에서 일하는 하인이나 우체부, 심부름꾼에게 <b>‘크리스마스 상자’</b>에 담은 선물을 주었다고 해요. 교회에서 가난한 사람들을 위해 모은 기부 상자를 이날 열었다는 이야기도 있어요.</p>
+            <p>오늘날에는 성탄절 이후 세일을 즐기거나 스포츠 경기를 보는 날이 되었어요. 호주 시드니에서는 12월 26일에 시드니~호바트 요트 경주가 출발해요. 남반구의 호주는 이맘때가 한여름이라 해변에서 크리스마스를 보내기도 한답니다.</p>
+          </div>
+          <ul class="mini-facts">
+            <li><b>나라</b> 영국 · 캐나다 · 호주 · 뉴질랜드</li>
+            <li><b>날짜</b> 매년 12월 26일</li>
+            <li><b>오늘날</b> 세일 · 스포츠 경기</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ═══════════ 역사·상식 ═══════════ -->
+    <section id="sec-history" class="news-section" aria-labelledby="historyTitle">
+      <div class="section-head">
+        <div class="sh-main">
+          <span class="section-dot" style="background:var(--his)" aria-hidden="true"></span>
+          <span class="badge his">역사·상식</span>
+          <h2 id="historyTitle">12월 26일, 역사 속 한 컷</h2>
+        </div>
+        <p>오늘과 같은 날, 세계에서는 어떤 일이 있었을까요?</p>
+      </div>
+
+      <div class="history-grid">
+        <article class="history-main">
+          <div class="kicker-row">
+            <span class="badge his">역사 · 인물 한 컷</span>
+            <span class="kicker">1776년 12월 26일</span>
+          </div>
+          <h3>크리스마스 밤, 얼어붙은 강을 건너라!</h3>
+          <p class="story-dek">조지 워싱턴의 대담한 트렌턴 기습 작전</p>
+          <figure class="art-figure">
+            <svg viewBox="0 0 720 250" role="img" aria-labelledby="histTitle histDesc">
+              <title id="histTitle">델라웨어강을 건너는 워싱턴의 군대</title>
+              <desc id="histDesc">눈 내리는 겨울 밤, 얼음이 떠다니는 강 위에서 병사들이 탄 작은 배가 노를 저어 건너가고 있다.</desc>
+              <defs>
+                <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#081229"/><stop offset="1" stop-color="#1b3a68"/>
+                </linearGradient>
+              </defs>
+              <rect width="720" height="250" fill="url(#nightSky)"/>
+              <!-- 별·눈 -->
+              <g fill="#ffffff" opacity=".9">
+                <circle cx="70" cy="48" r="2"/><circle cx="132" cy="82" r="1.5"/><circle cx="210" cy="38" r="1.8"/>
+                <circle cx="286" cy="70" r="1.4"/><circle cx="380" cy="34" r="1.7"/><circle cx="470" cy="74" r="1.5"/>
+                <circle cx="540" cy="42" r="1.8"/><circle cx="678" cy="96" r="1.6"/><circle cx="106" cy="132" r="1.4"/>
+                <circle cx="260" cy="116" r="1.3"/><circle cx="420" cy="110" r="1.5"/><circle cx="610" cy="140" r="1.3"/>
+              </g>
+              <g fill="#ffffff" opacity=".65">
+                <circle cx="170" cy="150" r="1.5"/><circle cx="340" cy="130" r="1.4"/><circle cx="490" cy="142" r="1.5"/>
+                <circle cx="650" cy="168" r="1.4"/><circle cx="66" cy="182" r="1.5"/><circle cx="560" cy="188" r="1.3"/>
+              </g>
+              <!-- 달 -->
+              <circle cx="606" cy="56" r="28" fill="#f7e8ae"/>
+              <circle cx="596" cy="48" r="7" fill="#e9d58c" opacity=".7"/>
+              <circle cx="616" cy="68" r="5" fill="#e9d58c" opacity=".6"/>
+              <!-- 강 -->
+              <path d="M0 174 Q180 158 360 174 T720 170 L720 250 L0 250 Z" fill="#143865"/>
+              <g fill="#d6ebff" opacity=".85">
+                <ellipse cx="70" cy="214" rx="34" ry="6"/><ellipse cx="150" cy="232" rx="24" ry="5"/>
+                <ellipse cx="600" cy="212" rx="40" ry="6"/><ellipse cx="676" cy="232" rx="24" ry="5"/>
+                <ellipse cx="540" cy="236" rx="22" ry="4"/>
+              </g>
+              <!-- 배 -->
+              <path d="M210 196 Q360 244 530 196 L510 180 L230 180 Z" fill="#0a1222"/>
+              <path d="M226 180 L514 180" stroke="#3a5480" stroke-width="3"/>
+              <!-- 병사들 -->
+              <g fill="#0a1222">
+                <circle cx="288" cy="142" r="12"/><path d="M270 180 q0 -28 18 -28 q18 0 18 28 z"/>
+                <circle cx="346" cy="136" r="12"/><path d="M328 180 q0 -34 18 -34 q18 0 18 34 z"/>
+                <circle cx="404" cy="142" r="12"/><path d="M386 180 q0 -28 18 -28 q18 0 18 28 z"/>
+                <circle cx="466" cy="128" r="13"/><path d="M444 180 q0 -40 22 -40 q22 0 22 40 z"/>
+              </g>
+              <!-- 모자·깃발 -->
+              <path d="M450 116 q16 -16 32 0 z" fill="#0a1222"/>
+              <line x1="492" y1="180" x2="492" y2="72" stroke="#d7c9a5" stroke-width="4"/>
+              <path d="M494 76 L548 90 L494 104 Z" fill="#c11f25"/>
+              <path d="M494 84 L548 96" stroke="#ffffff" stroke-width="2"/>
+              <!-- 노 -->
+              <line x1="310" y1="168" x2="252" y2="224" stroke="#8c6b3c" stroke-width="4" stroke-linecap="round"/>
+              <line x1="420" y1="168" x2="478" y2="224" stroke="#8c6b3c" stroke-width="4" stroke-linecap="round"/>
+              <!-- 문구 -->
+              <text x="22" y="34" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="900" fill="#fff7dc">1776년 12월 25일 밤 · 델라웨어강</text>
+            </svg>
+            <figcaption>▲ 크리스마스 밤, 워싱턴은 약 2,400명의 병사를 이끌고 얼음이 떠다니는 델라웨어강을 건넜어요.</figcaption>
+          </figure>
+          <div class="story-body">
+            <p>1776년 12월 25일 밤, 미국 독립전쟁 중이던 대륙군 총사령관 <b>조지 워싱턴</b>은 약 2,400명의 병사를 이끌고 델라웨어강을 건넜어요. 눈보라가 몰아치고 강에는 얼음이 둥둥 떠다니는 아주 추운 밤이었지요.</p>
+            <p>병사들은 작은 배에 나눠 타고 강을 건넌 뒤 눈길을 걸어 뉴저지주 트렌턴으로 향했어요. 다음 날인 <b>12월 26일</b> 아침, 워싱턴의 군대는 트렌턴에 있던 약 1,400명의 헤센 용병 부대를 기습했고, 두 시간 만에 승리했어요.</p>
+            <p>이 승리로 힘을 잃어 가던 미국 군대와 국민은 큰 용기를 얻었어요. 추운 겨울 밤의 결단이 역사의 흐름을 바꾼 거예요.</p>
+          </div>
+          <ul class="mini-facts">
+            <li><b>언제</b> 1776.12.25 밤 ~ 12.26 아침</li>
+            <li><b>누가</b> 조지 워싱턴과 약 2,400명</li>
+            <li><b>결과</b> 트렌턴 전투 승리</li>
+          </ul>
+        </article>
+
+        <aside class="timeline-box" aria-label="오늘의 역사 달력">
+          <h3>오늘의 역사 달력</h3>
+          <p>12월 26일, 잊지 말아야 할 세 장면</p>
+          <ol class="timeline">
+            <li>
+              <span class="tl-date">1776년 12월 26일</span>
+              <h4>트렌턴 전투</h4>
+              <p>워싱턴이 크리스마스 밤에 델라웨어강을 건너 이긴 기습 전투.</p>
+            </li>
+            <li>
+              <span class="tl-date">1898년 12월 26일</span>
+              <h4>라듐 발견 발표</h4>
+              <p>마리 퀴리와 피에르 퀴리 부부가 프랑스 과학 아카데미에 새 원소 ‘라듐’의 발견을 발표했어요.</p>
+            </li>
+            <li>
+              <span class="tl-date">1991년 12월 26일</span>
+              <h4>소련 공식 해체</h4>
+              <p>소련 최고회의가 소련의 해체를 선언하며 69년 만에 역사 속으로 사라졌어요.</p>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ═══════════ IT·생활·건강 ═══════════ -->
+    <section id="sec-it" class="news-section" aria-labelledby="itTitle">
+      <div class="section-head">
+        <div class="sh-main">
+          <span class="section-dot" style="background:var(--it)" aria-hidden="true"></span>
+          <span class="badge it">IT·생활·건강</span>
+          <h2 id="itTitle">건강하게, 똑똑하게 겨울나기</h2>
+        </div>
+        <p>한파 대비와 AI 리터러시, 생활 속 팁을 챙겨요.</p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story-card cat-it">
+          <div class="kicker-row">
+            <span class="badge it">건강 · 날씨</span>
+            <span class="kicker">한파 특보</span>
+          </div>
+          <h3>한파특보, 얼마나 추우면 발표될까?</h3>
+          <p class="story-dek">기온이 ‘뚝’ 떨어질 때, 우리 몸도 마음도 준비해요.</p>
+          <div class="story-body">
+            <p>한파는 갑자기 기온이 크게 떨어지는 추운 날씨를 말해요. 기상청은 10월부터 4월 사이에 아래 기준에 맞으면 <b>한파주의보</b>나 <b>한파경보</b>를 알려요.</p>
+            <ul>
+              <li><b>한파주의보</b> — 아침 최저기온이 <b>−12℃ 이하</b>로 2일 이상 이어질 것으로 예상될 때. 또는 전날보다 <b>10℃ 이상</b> 뚝 떨어져 3℃ 이하이고 평년보다 3℃ 이상 낮을 것으로 예상될 때.</li>
+              <li><b>한파경보</b> — 아침 최저기온이 <b>−15℃ 이하</b>로 2일 이상 이어질 것으로 예상될 때. 또는 전날보다 <b>15℃ 이상</b> 뚝 떨어져 3℃ 이하이고 평년보다 3℃ 이상 낮을 것으로 예상될 때.</li>
+            </ul>
+            <p>추운 날에는 얇은 옷을 <b>여러 겹</b> 껴입고 모자·장갑·목도리로 귀와 손끝을 보호해요. 바깥 활동은 짧게 하고, 들어오면 따뜻한 물을 마시며 몸을 녹여요. 몸이 심하게 떨리거나 말이 어눌해지면 어른께 바로 알리고 따뜻한 곳으로 옮겨요.</p>
+          </div>
+          <ul class="mini-facts">
+            <li><b>주의보</b> −12℃ 이하 2일</li>
+            <li><b>경보</b> −15℃ 이하 2일</li>
+            <li><b>준비물</b> 모자 · 장갑 · 목도리</li>
+          </ul>
+        </article>
+
+        <article class="story-card cat-it">
+          <div class="kicker-row">
+            <span class="badge it">IT · 디지털 리터러시</span>
+            <span class="kicker">AI와 똑똑하게</span>
+          </div>
+          <h3>AI가 말한 정보, 그대로 믿어도 될까?</h3>
+          <p class="story-dek">AI는 똑똑하지만 가끔 ‘자신 있게 틀려요’.</p>
+          <div class="story-body">
+            <p>AI는 아주 많은 글을 배워서 사람처럼 답을 해 줘요. 하지만 배우지 않은 것을 지어내거나, 옛날 정보를 새것처럼 말할 수 있어요. 이렇게 사실이 아닌 내용을 자신 있게 말하는 것을 <b>‘환각’</b>이라고 해요.</p>
+            <p>AI를 쓸 때는 세 가지를 기억해요.</p>
+            <ul>
+              <li><b>한 번 더 확인!</b> — 중요한 사실은 교과서, 공식 기관, 믿을 만한 뉴스에서 다시 찾아봐요.</li>
+              <li><b>개인 정보는 입력하지 않기!</b> — 이름·주소·전화번호·학교 이름·사진은 AI에게 알려 주지 않아요.</li>
+              <li><b>내 생각이 먼저!</b> — AI가 쓴 글을 그대로 내 것처럼 내지 말고, 내 생각을 먼저 적은 뒤 함께 다듬어요.</li>
+            </ul>
+          </div>
+          <ul class="mini-facts">
+            <li><b>확인</b> 교과서 · 공식 기관</li>
+            <li><b>보호</b> 개인 정보 입력 금지</li>
+            <li><b>태도</b> AI는 생각을 돕는 도구</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ═══════════ 영어·어휘 (영어 + 사자성어/속담) ═══════════ -->
+    <section id="sec-language" class="news-section" aria-labelledby="languageTitle">
+      <div class="section-head">
+        <div class="sh-main">
+          <span class="section-dot" style="background:var(--lang)" aria-hidden="true"></span>
+          <span class="badge lang">영어·어휘</span>
+          <h2 id="languageTitle">말과 글 — 오늘의 영어 한 마디 &amp; 사자성어</h2>
+        </div>
+        <p>영어 표현과 우리말 지혜를 함께 익혀요.</p>
+      </div>
+
+      <div class="language-grid">
+        <section id="english" class="english-card cat-lang" aria-labelledby="englishTitle">
+          <div class="english-head">
+            <span class="badge lang" id="englishTitle">오늘의 영어 한 마디</span>
+            <span class="en-no">No. 12 · 12월 넷째 주 토요일</span>
           </div>
 
-          <p class="word-tip">🔤 오늘의 단어 · <b>freezing</b> 몹시 추운(= very cold) / <b>scarf</b> 목도리 / <b>bundle</b> (옷을) 감싸 입다</p>
-        </div>
+          <div class="english-grid">
+            <div>
+              <p class="phrase">Bundle up<span class="bang">!</span></p>
+              <p class="pron">[번들 업!]<span class="ipa">/ˈbʌndl ʌp/</span></p>
+            </div>
+
+            <div>
+              <dl class="word-rows">
+                <div>
+                  <dt>뜻</dt>
+                  <dd><b>따뜻하게 입어!</b> (옷을 여러 겹 껴입다)</dd>
+                </div>
+                <div>
+                  <dt>해석</dt>
+                  <dd>bundle은 ‘뭉치다, 싸다’라는 뜻이에요. 추운 날 “Bundle up!”이라고 말하면 “장갑과 목도리까지 챙겨서 따뜻하게 입어!”라는 다정한 말이 돼요.</dd>
+                </div>
+              </dl>
+
+              <div class="dialogue" aria-label="오늘의 영어 대화">
+                <p><span class="who" aria-hidden="true">A</span><span class="en">It’s freezing outside. <mark>Bundle up!</mark></span><span class="tr">밖이 얼어붙을 듯 추워. 따뜻하게 입어!</span></p>
+                <p><span class="who" aria-hidden="true">B</span><span class="en">Okay! Where is my scarf?</span><span class="tr">알았어! 내 목도리는 어디 있지?</span></p>
+              </div>
+
+              <p class="word-tip">🔤 오늘의 단어 · <b>freezing</b> 몹시 추운(= very cold) / <b>scarf</b> 목도리 / <b>bundle</b> (옷을) 감싸 입다</p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="idiom-card cat-lang" aria-labelledby="idiomTitle">
+          <h3 id="idiomTitle">오늘의 사자성어 · 속담</h3>
+          <p class="idiom-hanja">三寒四溫</p>
+          <p class="idiom-korean">삼한사온</p>
+          <p class="idiom-meaning">사흘은 춥고, 나흘은 따뜻하다</p>
+          <p>우리나라 겨울에는 사흘쯤 추운 날이 이어지다가 나흘쯤 비교적 따뜻한 날이 반복된다는 뜻이에요. 시베리아 기단이 약 7일 주기로 강해졌다 약해지기 때문에 생기는 날씨라고 해요. 요즘은 지구온난화로 이런 특징이 예전보다 약해졌답니다.</p>
+          <p class="proverb"><b>속담 · “겨울이 지나지 않고 봄이 오랫나”</b>아무리 힘든 일도 반드시 지나가고 좋은 날이 온다는 뜻이에요.</p>
+        </aside>
       </div>
     </section>
 
@@ -690,7 +1435,14 @@ button,input,textarea{font:inherit;color:inherit}
     <section id="quiz" class="quiz-section" aria-labelledby="quizTitle">
       <div class="quiz-head">
         <h2 class="quiz-title" id="quizTitle"><span class="pen" aria-hidden="true">✏️</span>오늘의 퀴즈 도전!</h2>
-        <p class="quiz-sub">기사를 잘 읽었나요? <b>객관식·OX 3문제</b>와 <b>서술형 ‘생각해 보기’ 1문제</b>를 푼 뒤 <b>[정답 확인하고 보내기]</b>를 눌러 주세요. 점수와 친절한 해설이 바로 나오고, 결과는 부모님께 전송돼요.</p>
+        <p class="quiz-sub">기사를 잘 읽었나요? <b>객관식·OX 5문제</b>와 <b>서술형 ‘생각해 보기’ 1문제</b>를 푼 뒤 <b>[정답 확인하고 보내기]</b>를 눌러 주세요. 점수와 친절한 해설이 바로 나오고, 결과는 부모님께 전송돼요.</p>
+        <div class="quiz-chips" aria-hidden="true">
+          <span class="cat-soc" style="background:var(--soc-bg);color:var(--soc);border-color:var(--soc-line)">사회·경제 1</span>
+          <span class="cat-sci" style="background:var(--sci-bg);color:var(--sci);border-color:var(--sci-line)">과학·우주 1</span>
+          <span class="cat-spt" style="background:var(--spt-bg);color:var(--spt);border-color:var(--spt-line)">스포츠·문화 1</span>
+          <span class="cat-his" style="background:var(--his-bg);color:var(--his);border-color:var(--his-line)">역사 1</span>
+          <span class="cat-lang" style="background:var(--lang-bg);color:var(--lang);border-color:var(--lang-line)">영어·어휘 1</span>
+        </div>
       </div>
 
       <form id="quizForm" novalidate autocomplete="off">
@@ -703,32 +1455,33 @@ button,input,textarea{font:inherit;color:inherit}
         </div>
 
         <!-- Q1 -->
-        <fieldset class="question q1" data-qid="q1">
+        <fieldset class="question q1 cat-soc" data-qid="q1">
           <legend>
             <span class="q-line">
               <span class="q-no" aria-hidden="true">1</span>
               <span class="q-type">객관식</span>
+              <span class="q-subj">사회·경제</span>
               <span class="q-pts">1점</span>
             </span>
-            <span class="q-text">겨울에 감기가 더 잘 걸리는 까닭으로 알맞은 것은?</span>
+            <span class="q-text">경제에서 ‘희소성’이란 무엇일까요?</span>
           </legend>
           <div class="options">
             <label class="option">
               <input type="radio" name="q1" value="1">
               <span class="mark" aria-hidden="true">①</span>
-              <span class="opt-text">여름보다 바이러스 종류가 많아져서</span>
+              <span class="opt-text">아무리 써도 줄어들지 않는 것</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q1" value="2">
               <span class="mark" aria-hidden="true">②</span>
-              <span class="opt-text">건조한 공기로 코와 목의 점막이 약해지고, 창문을 닫은 실내에 사람들이 모여서</span>
+              <span class="opt-text">사람들이 원하는 것보다 세상에 있는 것이 더 적은 상태</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q1" value="3">
               <span class="mark" aria-hidden="true">③</span>
-              <span class="opt-text">겨울에는 물을 많이 마시게 되어서</span>
+              <span class="opt-text">값이 아주 비싼 물건만 가리키는 말</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
           </div>
@@ -736,14 +1489,15 @@ button,input,textarea{font:inherit;color:inherit}
         </fieldset>
 
         <!-- Q2 (OX) -->
-        <fieldset class="question" data-qid="q2">
+        <fieldset class="question cat-sci" data-qid="q2">
           <legend>
             <span class="q-line">
               <span class="q-no" aria-hidden="true">2</span>
               <span class="q-type">OX</span>
+              <span class="q-subj">과학·우주</span>
               <span class="q-pts">1점</span>
             </span>
-            <span class="q-text">눈송이는 스스로 빛을 내기 때문에 하얗게 보인다.</span>
+            <span class="q-text">제임스 웹 우주망원경은 지구에서 약 150만 km 떨어진 L2 지점에서 우주를 관측한다.</span>
           </legend>
           <div class="options ox-options">
             <label class="option ox-option">
@@ -763,50 +1517,114 @@ button,input,textarea{font:inherit;color:inherit}
         </fieldset>
 
         <!-- Q3 -->
-        <fieldset class="question" data-qid="q3">
+        <fieldset class="question cat-spt" data-qid="q3">
           <legend>
             <span class="q-line">
               <span class="q-no" aria-hidden="true">3</span>
               <span class="q-type">객관식</span>
+              <span class="q-subj">스포츠·문화</span>
               <span class="q-pts">1점</span>
             </span>
-            <span class="q-text">고양이가 좁은 상자를 좋아하는 까닭으로 가장 알맞은 것은?</span>
+            <span class="q-text">영국·캐나다·호주 등에서 12월 26일을 부르는 이름은 무엇일까요?</span>
           </legend>
           <div class="options">
             <label class="option">
               <input type="radio" name="q3" value="1">
               <span class="mark" aria-hidden="true">①</span>
-              <span class="opt-text">좁은 곳에서만 잠을 잘 자기 때문에</span>
+              <span class="opt-text">박싱 데이</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q3" value="2">
               <span class="mark" aria-hidden="true">②</span>
-              <span class="opt-text">상자가 다른 고양이보다 커 보이기 때문에</span>
+              <span class="opt-text">추수감사절</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q3" value="3">
               <span class="mark" aria-hidden="true">③</span>
-              <span class="opt-text">밖에서 잘 보이지 않아 안심이 되고, 몸을 웅크려 체온을 지킬 수 있기 때문에</span>
+              <span class="opt-text">한가위</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
           </div>
           <div class="feedback" data-feedback="q3" aria-live="polite"></div>
         </fieldset>
 
-        <!-- Q4 생각해 보기 -->
-        <div class="question essay" data-qid="essay">
+        <!-- Q4 -->
+        <fieldset class="question cat-his" data-qid="q4">
+          <legend>
+            <span class="q-line">
+              <span class="q-no" aria-hidden="true">4</span>
+              <span class="q-type">객관식</span>
+              <span class="q-subj">역사</span>
+              <span class="q-pts">1점</span>
+            </span>
+            <span class="q-text">1898년 12월 26일, 마리 퀴리와 피에르 퀴리 부부가 프랑스 과학 아카데미에 발견을 발표한 새 원소는?</span>
+          </legend>
+          <div class="options">
+            <label class="option">
+              <input type="radio" name="q4" value="1">
+              <span class="mark" aria-hidden="true">①</span>
+              <span class="opt-text">라듐</span>
+              <span class="opt-flag" aria-hidden="true"></span>
+            </label>
+            <label class="option">
+              <input type="radio" name="q4" value="2">
+              <span class="mark" aria-hidden="true">②</span>
+              <span class="opt-text">산소</span>
+              <span class="opt-flag" aria-hidden="true"></span>
+            </label>
+            <label class="option">
+              <input type="radio" name="q4" value="3">
+              <span class="mark" aria-hidden="true">③</span>
+              <span class="opt-text">헬륨</span>
+              <span class="opt-flag" aria-hidden="true"></span>
+            </label>
+          </div>
+          <div class="feedback" data-feedback="q4" aria-live="polite"></div>
+        </fieldset>
+
+        <!-- Q5 (OX) -->
+        <fieldset class="question cat-lang" data-qid="q5">
+          <legend>
+            <span class="q-line">
+              <span class="q-no" aria-hidden="true">5</span>
+              <span class="q-type">OX</span>
+              <span class="q-subj">영어·어휘</span>
+              <span class="q-pts">1점</span>
+            </span>
+            <span class="q-text">영어 ‘Bundle up!’은 ‘조용히 해!’라는 뜻이다.</span>
+          </legend>
+          <div class="options ox-options">
+            <label class="option ox-option">
+              <input type="radio" name="q5" value="O">
+              <span class="ox-letter" aria-hidden="true">O</span>
+              <span class="ox-sub">맞아요</span>
+              <span class="opt-flag" aria-hidden="true"></span>
+            </label>
+            <label class="option ox-option">
+              <input type="radio" name="q5" value="X">
+              <span class="ox-letter" aria-hidden="true">X</span>
+              <span class="ox-sub">아니에요</span>
+              <span class="opt-flag" aria-hidden="true"></span>
+            </label>
+          </div>
+          <div class="feedback" data-feedback="q5" aria-live="polite"></div>
+        </fieldset>
+
+        <!-- Q6 생각해 보기 -->
+        <div class="question essay cat-it" data-qid="essay">
           <div class="q-head">
             <div class="q-line">
-              <span class="q-no" aria-hidden="true">4</span>
+              <span class="q-no" aria-hidden="true">6</span>
               <span class="q-type essay">생각해 보기 · 서술형</span>
+              <span class="q-subj">생각 넓히기</span>
               <span class="q-pts">점수 없음</span>
             </div>
-            <p class="q-text">이번 겨울, 감기와 독감을 예방하기 위해 내가 매일 실천할 수 있는 습관 한 가지를 한 줄로 적어 보세요.</p>
+            <p class="q-text">오늘 읽은 기사 중 가장 인상 깊었던 것은 무엇이고, 왜 그런지 한 줄로 적어 보세요.</p>
           </div>
           <div class="essay-body">
-            <textarea class="essay-input" id="essay" name="essay" rows="2" maxlength="200" placeholder="예) 외출에서 돌아오면 30초 동안 비누로 손을 씻기" aria-label="생각해 보기 서술형 답변" aria-describedby="essayHelp"></textarea>
+            <textarea class="essay-input" id="essay" name="essay" rows="2" maxlength="200" placeholder="예) 제임스 웹 망원경이 150만 km 밖에서 우주를 본다는 점이 신기해서" aria-label="생각해 보기 서술형 답변" aria-describedby="essayHelp"></textarea>
             <div class="essay-meta">
               <span id="essayHelp">점수에는 들어가지 않아요. 부모님께 그대로 전해져요.</span>
               <span id="essayCount">0 / 200자</span>
@@ -826,7 +1644,7 @@ button,input,textarea{font:inherit;color:inherit}
       <!-- 채점 결과 -->
       <section class="result-card" id="resultCard" aria-labelledby="resultMsg" tabindex="-1">
         <div class="result-top">
-          <div class="result-score" id="resultScore" aria-hidden="true">0<small>/3점</small></div>
+          <div class="result-score" id="resultScore" aria-hidden="true">0<small>/5점</small></div>
           <div class="result-info">
             <p class="result-msg" id="resultMsg">아주 잘했어요!</p>
             <p class="result-lead" id="resultLead"></p>
@@ -842,9 +1660,9 @@ button,input,textarea{font:inherit;color:inherit}
   </main>
 
   <footer class="paper-footer">
-    <span><b>주니어 오늘 신문</b> · 우리 가족이 함께 만드는 아침 신문</span>
+    <span><b>주니어 오늘 신문</b> · 우리 가족이 함께 만드는 종합 아침 신문</span>
     <span>2026년 12월 26일 토요일 · 제360호 · © 2026 우리 집 편집국</span>
-    <a class="to-top" href="#top-story">맨 위로 ↑</a>
+    <a class="to-top" href="#top">맨 위로 ↑</a>
   </footer>
 </div>
 
@@ -872,19 +1690,27 @@ const QUIZ = {
   id: '2026-12-26',
   issueNo: '제360호',
   dateLabel: '2026년 12월 26일 토요일',
-  total: 3,
+  total: 5,
   questions: [
     {
-      id: 'q1', no: 1, type: 'choice', topic: '겨울에 감기가 잘 걸리는 까닭', answer: '2',
-      explanation: '기사 2·3문단을 찾아보세요. 차가운 공기와 건조한 실내 공기가 코와 목의 점막을 마르게 해요. 점막은 먼지와 바이러스를 막는 1차 방어막이에요. 또 창문을 닫고 지내면 사람들이 한 공간에 오래 머물러 바이러스가 옮기기 쉬워요.'
+      id: 'q1', no: 1, type: 'choice', topic: '경제의 희소성', answer: '2',
+      explanation: '사이드 뉴스 「용돈 1만 원, 왜 고민될까?」를 읽어 보세요. 사람들이 원하는 양보다 세상에 있는 양이 적은 상태를 ‘희소성’이라고 해요. 시간처럼 누구에게나 주어진 것도 한정되어 있지요. 무엇을 고르면 다른 하나를 포기하게 되는데, 그중 가장 아쉬운 것이 ‘기회비용’이에요.'
     },
     {
-      id: 'q2', no: 2, type: 'ox', topic: '눈송이가 하얗게 보이는 까닭', answer: 'X',
-      explanation: '눈송이는 투명한 얼음 결정이에요. 햇빛이 눈송이의 수많은 면에서 반사되며 모든 색의 빛이 고르게 섞여 나와서 하얗게 ‘보이는’ 거예요. 스스로 빛을 내는 것이 아니에요.'
+      id: 'q2', no: 2, type: 'ox', topic: '제임스 웹 우주망원경의 위치', answer: 'O',
+      explanation: '기사 「150만 km 밖에서 우주를 보는 눈」을 읽어 보세요. 웹 망원경은 태양-지구 L2 지점(지구에서 약 150만 km)에서 태양과 지구의 열을 5겹 차양막으로 막고 적외선으로 우주를 관측해요. 지구-달 거리의 약 4배나 먼 곳이에요.'
     },
     {
-      id: 'q3', no: 3, type: 'choice', topic: '고양이가 좁은 상자를 좋아하는 까닭', answer: '3',
-      explanation: '상자처럼 좁고 몸을 숨길 수 있는 곳은 고양이에게 ‘안전한 성’이에요. 적에게 들키지 않고, 몸을 웅크려 체온도 지킬 수 있어요. 보호소 고양이들이 상자를 받고 새 환경에 더 빨리 적응했다는 연구도 있답니다.'
+      id: 'q3', no: 3, type: 'choice', topic: '12월 26일 박싱 데이', answer: '1',
+      explanation: '12월 26일 ‘박싱 데이’는 권투(boxing)와 상관없어요. 옛날 하인이나 심부름꾼에게 ‘크리스마스 상자’에 담은 선물을 주던 풍습에서 이름이 생겼다는 이야기가 있어요. 지금은 세일과 스포츠 경기를 즐기는 날이 되었답니다.'
+    },
+    {
+      id: 'q4', no: 4, type: 'choice', topic: '1898년 라듐 발견 발표', answer: '1',
+      explanation: '퀴리 부부는 1898년 12월 26일 프랑스 과학 아카데미에 라듐의 발견을 발표했어요. 마리 퀴리는 라듐과 폴로늄을 연구한 공로로 노벨상을 두 번이나 받은 과학자예요.'
+    },
+    {
+      id: 'q5', no: 5, type: 'ox', topic: 'Bundle up!의 뜻', answer: 'X',
+      explanation: '「오늘의 영어 한 마디」를 기억해요! Bundle up!은 ‘따뜻하게 입어!’라는 뜻이에요. bundle은 ‘뭉치다, 감싸다’라는 뜻이라서 옷을 여러 겹 껴입으라는 다정한 말이 돼요.'
     }
   ]
 };
@@ -959,6 +1785,35 @@ function hideNote() {
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+
+/* ── 상단 섹션 네비게이션 (스크롤 위치에 따라 현재 섹션 표시) ── */
+const navLinks = $$('.paper-nav a');
+const navSectionIds = ['sec-society', 'sec-science', 'sec-sports', 'sec-history', 'sec-it', 'sec-language', 'quiz'];
+function setActiveNav(id) {
+  navLinks.forEach(a => {
+    const target = (a.getAttribute('href') || '').replace('#', '');
+    const on = target === id;
+    a.classList.toggle('is-active', on);
+    if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+  });
+}
+let navTicking = false;
+function updateNavOnScroll() {
+  navTicking = false;
+  const y = window.scrollY + 130;
+  let current = 'top';
+  for (const id of navSectionIds) {
+    const el = document.getElementById(id);
+    if (el && el.offsetTop <= y) current = id;
+  }
+  setActiveNav(current);
+}
+window.addEventListener('scroll', () => {
+  if (!navTicking) { navTicking = true; window.requestAnimationFrame(updateNavOnScroll); }
+}, { passive: true });
+window.addEventListener('resize', updateNavOnScroll);
+setActiveNav('top');
+updateNavOnScroll();
 
 /* ── 이름 선택 ───────────────────────────────────────────────── */
 function selectName(mode) {
@@ -1066,11 +1921,13 @@ form.addEventListener('submit', (e) => {
   // 5) 전송 payload
   const now = Date.now();
   const started = quizStartedAt || now;
+  const answers = {};
+  for (const q of QUIZ.questions) answers[q.id] = selected[q.id];
   lastPayload = {
     quizId: QUIZ.id,
     issueNo: QUIZ.issueNo,
     student,
-    answers: { q1: selected.q1, q2: selected.q2, q3: selected.q3 },
+    answers,
     essay,
     score,
     total: QUIZ.total,
@@ -1140,15 +1997,19 @@ function renderResult(student, score, wrongNos) {
   resultScore.innerHTML = `${score}<small>/${QUIZ.total}점</small>`;
 
   const msgMap = {
-    3: '만점 기자! 🏆',
-    2: '아주 잘했어요! 👏',
-    1: '조금만 더! 💪',
+    5: '만점 기자! 🏆',
+    4: '아주 잘했어요! 👏',
+    3: '잘했어요! ⭐',
+    2: '조금만 더! 💪',
+    1: '기사를 다시 읽고 도전! 📖',
     0: '기사를 다시 읽고 도전! 📖'
   };
   const subMap = {
-    3: '세 문제를 모두 맞혔어요. 오늘의 만점 기자예요!',
-    2: '한 문제만 더 맞히면 만점이에요.',
-    1: '틀린 문제의 해설을 읽고 다시 도전해 봐요.',
+    5: '다섯 문제를 모두 맞혔어요. 오늘의 만점 기자예요!',
+    4: '한 문제만 더 맞히면 만점이에요.',
+    3: '절반을 넘게 맞혔어요. 틀린 문제의 해설을 읽어 보세요.',
+    2: '틀린 문제의 해설을 읽고 다시 도전해 봐요.',
+    1: '해설을 천천히 읽어 보면 금방 알 수 있어요.',
     0: '해설을 천천히 읽어 보면 금방 알 수 있어요.'
   };
   resultMsg.textContent = msgMap[score];

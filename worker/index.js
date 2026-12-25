@@ -29,9 +29,11 @@ export const QUIZZES = {
     issueNo: '제360호',
     dateLabel: '2026년 12월 26일 토요일',
     questions: [
-      { id: 'q1', no: 1, type: 'choice', topic: '겨울에 감기가 잘 걸리는 까닭', options: ['1', '2', '3'], answer: '2' },
-      { id: 'q2', no: 2, type: 'ox', topic: '눈송이가 하얗게 보이는 까닭', options: ['O', 'X'], answer: 'X' },
-      { id: 'q3', no: 3, type: 'choice', topic: '고양이가 좁은 상자를 좋아하는 까닭', options: ['1', '2', '3'], answer: '3' }
+      { id: 'q1', no: 1, type: 'choice', topic: '경제의 희소성', options: ['1', '2', '3'], answer: '2' },
+      { id: 'q2', no: 2, type: 'ox', topic: '제임스 웹 우주망원경의 위치', options: ['O', 'X'], answer: 'O' },
+      { id: 'q3', no: 3, type: 'choice', topic: '12월 26일 박싱 데이', options: ['1', '2', '3'], answer: '1' },
+      { id: 'q4', no: 4, type: 'choice', topic: '1898년 라듐 발견 발표', options: ['1', '2', '3'], answer: '1' },
+      { id: 'q5', no: 5, type: 'ox', topic: 'Bundle up!의 뜻', options: ['O', 'X'], answer: 'X' }
     ]
   }
 };
