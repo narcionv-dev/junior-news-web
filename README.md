@@ -15,6 +15,7 @@
 | 경로 | 역할 |
 |---|---|
 | `index.html` | **단일 HTML/CSS/JS 신문 웹페이지** (모바일·태블릿·PC 반응형). 기사·영어·퀴즈·채점·전송 요청까지 모두 이 파일 하나. |
+| `assets/` | **자체 생성 일러스트 5장**(v4, 저작권 걱정 없는 AI 생성 이미지, 텍스트·로고 없음) — `hero-winter.jpg`(1면)·`science-jwst.jpg`(과학)·`sports-curling.jpg`(스포츠)·`game-ice-cave.jpg`(마인크래프트 카드)·`game-switch-adventure.jpg`(스위치 2 카드), 각 148~230KB JPEG |
 | `worker/index.js` | **Cloudflare Worker** — `POST /submit-quiz` 검증·재채점 → 텔레그램 알림 + 노션 DB 기록 |
 | `worker/wrangler.toml` | Worker 설정(이름, 진입점, CORS 허용 오리진). 시크릿은 여기에 없음 |
 | `worker/.gitignore` | `.dev.vars`·`.wrangler/`가 git에 올라가지 않게 보호 |
@@ -29,6 +30,9 @@
 - `junior-news-v2-quiz-result-mobile.png`, `junior-news-v2-quiz-result-card-mobile.png` — 채점 결과·미리보기 모드 화면
 - `junior-news-v3-gameinfo-pc.png` — 🎮 게임 정보 섹션 (PC 1440px)
 - `junior-news-v3-gameinfo-mobile.png` — 🎮 게임 정보 섹션 (모바일 390px, DPR 2)
+- `junior-news-v4-images-pc-top.png` — v4 일러스트 포함 PC 첫 화면(1면 대표 사진)
+- `junior-news-v4-images-pc-game.png` — v4 일러스트 포함 PC 게임 정보 섹션
+- `junior-news-v4-images-mobile.png` — v4 일러스트 포함 모바일 390px 전체 지면(DPR 2)
 - (이전 1호 시안) `junior-news-preview-pc.png`, `junior-news-preview-mobile.png`
 
 ---
@@ -84,13 +88,16 @@
   - 핫뉴스 카드 4개(게임별 배지 색 구분): **포켓몬고**(오늘 11~17시 ‘칭칭 해츨링 데이’, 2km 알·부화 캔디 2배·알 거리 1/2, 겨울 시즌 Daydream Destinations·Winter Holiday 12/22~28) · **마인크래프트**(12/8 ‘The Deep Freeze’ — Java 26.4·Bedrock 26.70, Ice Caves·frostbite·얼음/눈 벽돌·방해석·주크박스 재생 목록) · **로블록스**(12/16 학부모 안내 — Roblox Kids 5~8세·Roblox Select 9~15세, 자유 채팅 기본 꺼짐·Quick Words, 12/23 텍사스주 $75M 합의) · **닌텐도 스위치 2**(12월 신작 — 제노블레이드 3 Switch 2 Edition 12/3, 몬스터 헌터 와일즈 12/4, 프로페서 레이튼 신작 12/9)
   - **오늘의 게임 안전·건강 팁 3가지** (inline SVG 아이콘): 계정 보안 2단계 인증·비밀번호 공유 금지 / 거래·로벅스 사기 주의 / 눈 건강 20-20-20 규칙(CDC·NEI)
   - **재미있는 게임 상식 한 컷**: NPC(Non-Player Character) · FPS(Frames Per Second) · 이스터 에그
+- **자체 생성 일러스트 5장 (v4 추가)**: 1면 대표 사진 「한파주의보 겨울 아침」 · 과학 피처 「제임스 웹 우주망원경」 · 컬링 카드 「빙판 위의 컬링」 · 게임 마인크래프트 카드 「얼음 동굴」 · 게임 스위치 2 카드 「휴대용 게임기와 모험」
+  — 모두 `assets/` 상대 경로, `loading="lazy"`, `object-fit: cover` + `aspect-ratio`(PC 16:9·과학 와이드 21:9, 모바일 16:9)로 찌그러짐 없음, 짧은 한국어 캡션
 - **반응형**: PC 1440px·태블릿 768/1024px·모바일 360/390px에서 가로 넘침 0, 모바일은 1단 신문
   (모바일에서 기사 그림 SVG는 가로로 살짝 밀어 크게 볼 수 있음)
 - **시안 미리보기 모드**: `QUIZ_API_URL`이 비어 있으면 전송하지 않고,
   **"🧪 시안 미리보기 모드 — 실제로는 전송되지 않아요"** 안내와 함께
   **텔레그램 알림 미리보기**·**전송 payload JSON 예시**를 화면에 보여 줍니다.
 - 외부 이미지·스크립트 없음(구글 폰트만 선택적 로드, 막히면 시스템 한글 명조/고딕으로 표시). 인쇄용 스타일 포함.
-  v3 게임 정보 섹션은 **새 외부 요청 0건**(inline SVG·이모지만 사용, 외부 URL·이미지·스크립트 없음).
+  v3 게임 정보 섹션은 **새 외부 요청 0건**(inline SVG·이모지만 사용).
+  v4 일러스트는 저장소 안 `assets/` 파일만 상대 경로로 불러와 **외부 URL·외부 이미지·추적 요청 0건**은 그대로입니다.
 
 > **2026-12-26 v2 변경**: 기존 1면 톱·영어·퀴즈 구조 위에 과학·우주 / 스포츠·문화 / 역사·상식 / IT·생활·건강 / 사자성어·속담 /
 > 숫자·그래프 1컷을 더해 7개 분야로 확장했습니다. 퀴즈는 3문제 → 5문제(q1~q5)로 늘리고 Worker 정답표도 함께 맞췄습니다.
@@ -99,6 +106,10 @@
 > **2026-12-26 v3 변경**: 상단 네비 9번째 탭 `🎮 게임 정보`와 `#game` 섹션(게임 핫뉴스 4장 + 게임 안전·건강 팁 + 게임 상식)을 **추가만** 했습니다.
 > 기존 1~7면 기사·오늘의 퀴즈(q1~q5+서술형)·미리보기 알림·payload JSON·`worker/index.js`는 바꾸지 않았습니다.
 > (당초 요청한 미니게임 3종은 사용자 정정 `"아니 게임정보"`로 폐기하고 이 코너로 대체했습니다.)
+>
+> **2026-12-26 v4 변경**: 정연이가 그림·일러스트도 보면 좋겠다는 요청으로 **자체 생성 일러스트 5장**을 `assets/`에 추가하고
+> 1면 대표 사진, 과학 피처, 컬링 카드, 게임 마인크래프트·스위치 2 카드에 `<figure>`+캡션으로 배치했습니다.
+> 외부 URL·외부 이미지 0건(로컬 상대 경로만), 기존 7개 분야·`#game`·퀴즈 5문제·서술형·`worker/index.js`는 그대로입니다.
 
 ### 기사·퀴즈를 내일 것으로 바꿀 때 (중요!)
 

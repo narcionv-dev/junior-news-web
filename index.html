@@ -261,6 +261,21 @@ button,input,textarea{font:inherit;color:inherit}
 .art-figure{margin:12px 0 14px}
 .art-figure svg{display:block;width:100%;height:auto;border:1px solid var(--cat-line,var(--rule-soft));background:#fff}
 .art-figure figcaption{padding-top:6px;font:500 12.5px/1.55 var(--sans);color:var(--ink-3)}
+/* ── 자체 생성 일러스트(사진 기사) ── */
+.photo-figure{margin:0 0 16px;min-width:0}
+.photo-figure img{
+  display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;
+  border:1px solid var(--cat-line,var(--rule-soft));background:#eef2f6;
+}
+.photo-figure figcaption{padding-top:7px;font:500 12.5px/1.55 var(--sans);color:var(--ink-3)}
+.photo-figure figcaption b{font-weight:800;color:var(--ink-2)}
+.hero-photo{margin:0 0 22px}
+.hero-photo img{max-height:470px;object-position:center 58%;border-color:var(--rule);background:#dfe9f5}
+.wide-photo{margin:12px 0 16px}
+.wide-photo img{aspect-ratio:21/9;max-height:440px;object-position:center 46%;border-color:var(--sci-line)}
+.game-card .photo-figure{margin:2px 0 12px}
+.game-card .photo-figure img{border-color:var(--gp-line,#a9dfc5);background:var(--gp-bg,#eef7f0)}
+.game-card .photo-figure figcaption{padding-top:5px;font-size:11.5px}
 .mini-facts{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0;padding:0;list-style:none}
 .mini-facts li{
   padding:5px 10px;border-radius:999px;background:var(--cat-bg,#f4f1e8);
@@ -728,6 +743,9 @@ button,input,textarea{font:inherit;color:inherit}
   .art-figure::before{content:"그림을 옆으로 밀어 크게 볼 수 있어요 →";display:block;margin-bottom:4px;font:600 11.5px/1.4 var(--sans);color:var(--ink-3)}
   .art-figure svg{min-width:520px}
   .art-figure figcaption{min-width:0}
+  .photo-figure img{aspect-ratio:16/9}
+  .hero-photo img{max-height:none;object-position:center 55%}
+  .wide-photo img{aspect-ratio:16/9;max-height:none}
   .numbers-spotlight{margin-top:16px}
   .numbers-spotlight h3{font-size:23px}
   .num-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -778,7 +796,7 @@ button,input,textarea{font:inherit;color:inherit}
   .paper-nav-wrap,.skip-link,.to-top{display:none}
   .quiz-section,.game-section{border-width:1px}
   .btn{display:none}
-  .story-card,.feature-story,.history-main,.numbers-spotlight,.english-card,.idiom-card,.game-card,.game-safety,.game-trivia{break-inside:avoid}
+  .story-card,.feature-story,.history-main,.numbers-spotlight,.english-card,.idiom-card,.game-card,.game-safety,.game-trivia,.photo-figure{break-inside:avoid}
 }
 </style>
 </head>
@@ -841,6 +859,11 @@ button,input,textarea{font:inherit;color:inherit}
         </div>
         <p>사회와 경제, 두 눈으로 세상을 읽어요.</p>
       </div>
+
+      <figure class="photo-figure hero-photo">
+        <img class="news-photo" src="assets/hero-winter.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="한파주의보가 내린 맑고 추운 겨울 아침, 패딩 점퍼와 목도리, 털모자를 쓴 초등학생 친구들이 서울 거리를 걸어가고 있다.">
+        <figcaption>▲ 한파주의보가 내린 맑은 겨울 아침, 패딩과 목도리·털모자로 단단히 무장한 초등학생 친구들. 오늘 서울은 영하권 추위가 이어져요. (일러스트: 주니어 오늘 신문)</figcaption>
+      </figure>
 
       <div class="front">
         <article id="top-story" class="lead-story">
@@ -981,6 +1004,11 @@ button,input,textarea{font:inherit;color:inherit}
         </div>
         <h3>150만 km 밖에서 우주를 보는 눈 — 제임스 웹 우주망원경</h3>
         <p class="story-dek">2021년 크리스마스에 태어나, 올해 꼭 5살이 되었어요!</p>
+
+        <figure class="photo-figure wide-photo">
+          <img class="news-photo" src="assets/science-jwst.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="금빛 육각형 거울 18조각이 별빛을 받아 반짝이는 제임스 웹 우주망원경과 뒤편의 알록달록한 성운.">
+          <figcaption>▲ 금빛 육각형 주거울 18조각이 반짝이는 제임스 웹 우주망원경. 뒤로는 알록달록한 성운이 펼쳐져요. (상상 일러스트)</figcaption>
+        </figure>
 
         <div class="feature-grid">
           <figure class="art-figure">
@@ -1254,6 +1282,10 @@ button,input,textarea{font:inherit;color:inherit}
           </div>
           <h3>빙판 위의 체스 — 컬링</h3>
           <p class="story-dek">쇠가 아니라 특별한 화강암으로 만든 ‘스톤’이 미끄러져요.</p>
+          <figure class="photo-figure">
+            <img class="news-photo" src="assets/sports-curling.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="빙판 위를 미끄러지는 빨간 컬링 스톤과 노란 컬링 스톤, 빗자루로 얼음을 쓸며 스위핑하는 선수들.">
+            <figcaption>▲ 빙판 위를 미끄러지는 빨간·노란 컬링 스톤. 선수들은 빗자루로 얼음을 빠르게 쓸어 스톤의 속도와 길을 조절해요. (상상 일러스트)</figcaption>
+          </figure>
           <figure class="art-figure">
             <svg viewBox="0 0 480 240" role="img" aria-labelledby="curlTitle curlDesc">
               <title id="curlTitle">컬링 스톤과 하우스 그림</title>
@@ -1818,6 +1850,10 @@ button,input,textarea{font:inherit;color:inherit}
           </div>
           <h3>얼음 동굴이 열렸다! ‘The Deep Freeze’</h3>
           <p class="game-dek">얼음 좀비 ‘frostbite’와 얼음 성을 지을 블록까지</p>
+          <figure class="photo-figure">
+            <img class="news-photo" src="assets/game-ice-cave.jpg" width="1000" height="562" loading="lazy" decoding="async" alt="블록 모양 고드름과 푸른 얼음 결정이 가득한 얼음 동굴, 랜턴을 든 탐험가와 블록 얼음 생물.">
+            <figcaption>▲ 블록으로 지어진 얼음 동굴 ‘Ice Caves’ 상상 일러스트. 고드름과 얼음 결정이 가득하고, 랜턴을 든 탐험가가 길을 찾아요.</figcaption>
+          </figure>
           <p class="g-body">12월 8일, 마인크래프트에 새 대형 업데이트 <b>‘The Deep Freeze’</b>가 나왔어요. 자바 에디션은 26.4, 베드락 에디션은 26.70 버전이에요.</p>
           <p class="g-body">새 지형 <b>얼음 동굴(Ice Caves)</b>에는 고드름과 얼음 결정이 가득해요. 새로운 얼음 좀비 <b>‘frostbite’</b>(아기 버전도 있어요!)가 얼음 공을 던지고, 오래 서 있으면 갈라지는 약한 얼음은 발밑에 틈이 생기니 조심해야 해요.</p>
           <p class="g-body">만들기 좋아하는 친구에게는 좋은 소식! 포장 얼음 벽돌·눈 벽돌과 방해석(calcite) 블록 세트, 기둥이 새로 생겼어요. 새 음반(Hyper Potions 작곡)과 <b>주크박스 재생 목록</b> 기능도 들어가서, 주크박스 위에 상자를 두고 음반을 채우면 여러 곡이 차례로 재생돼요.</p>
@@ -1859,6 +1895,10 @@ button,input,textarea{font:inherit;color:inherit}
           </div>
           <h3>스위치 2에 큰 게임들이 줄줄이 왔어요</h3>
           <p class="game-dek">『제노블레이드 3』·『몬스터 헌터 와일즈』·13년 만의 『레이튼』</p>
+          <figure class="photo-figure">
+            <img class="news-photo" src="assets/game-switch-adventure.jpg" width="1000" height="562" loading="lazy" decoding="async" alt="화면이 반짝이는 휴대용 게임기 주위로 나침반·보물 상자·지도·탐험가 캐릭터가 떠다니는 모험 일러스트.">
+            <figcaption>▲ 휴대용 게임기와 모험 아이콘을 그린 상상 일러스트. 어떤 게임을 할지 고르는 설레는 마음을 담았어요.</figcaption>
+          </figure>
           <p class="g-body">12월 3일에는 <b>『제노블레이드 크로니클 3』 닌텐도 스위치 2 에디션</b>이 나왔어요. 그래픽과 성능이 좋아지고 새 영웅 Shimmer와 새 모드 Heroes’ Vault가 더해졌어요. 같은 날 『레이맨 레전드 리톨드』도 출시했지요.</p>
           <p class="g-body">12월 4일에는 <b>『몬스터 헌터 와일즈』 스위치 2 버전</b>이 나왔어요. 다른 기종 친구들과도 함께 사냥할 수 있는 크로스 플레이를 지원해요.</p>
           <p class="g-body">12월 9일에는 13년 만의 정식 신작 퍼즐 어드벤처 <b>『프로페서 레이튼과 새로운 세계의 증기』</b>가 스위치와 스위치 2로 나왔어요.</p>
