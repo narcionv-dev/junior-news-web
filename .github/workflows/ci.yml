@@ -1,0 +1,41 @@
+# junior-news-web — 공개 페이지 무료 CI 검사
+#
+# 2026-12-27부터 새 호의 정답·해설은 공개 HTML/JS에 넣지 않습니다.
+# 이 워크플로는 피클 토큰 0으로 PR/push마다 공개 페이지를 자동 검수합니다.
+name: 공개 페이지 검사
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: 정답·보안·링크·JS 문법 검사
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Node 22 (인라인 JS 문법 검사용)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 공개 페이지 검사 (0토큰)
+        run: python3 worker/check_public_issue.py
