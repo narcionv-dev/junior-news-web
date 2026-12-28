@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fffdf7">
-<meta name="description" content="주니어 오늘 신문 — 우리 가족이 함께 만드는 초등 종합 아침 신문. 2026년 12월 27일 일요일 제361호 · 일요일 주간 복습 특별판. 게임 시간 스스로 조절, 스페이스X 더블 캐치, 동물의 기쁨 소리, 밀레의 별이 빛나는 밤, 주간 복습 퀴즈!">
-<title>주니어 오늘 신문 · 2026년 12월 27일 일요일</title>
+<meta name="description" content="주니어 오늘 신문 — 우리 가족이 함께 만드는 초등 종합 아침 신문. 2026년 12월 28일 월요일 제362호. 겨울방학 알찬 계획표, 지우개만 한 우주 카메라, 쌍둥이자리 유성우, 1895년 X선과 첫 영화 상영, AI가 더 똑똑한 AI를 만든다?">
+<title>주니어 오늘 신문 · 2026년 12월 28일 월요일</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
@@ -832,10 +832,14 @@ button,input,textarea{font:inherit;color:inherit}
 .option.is-picked .mark,.option.is-picked .ox-letter{color:var(--blue-deep)}
 .option.is-picked .opt-flag{display:inline;color:var(--blue-deep)}
 @media (max-width:740px){.archive-bar .arc-note{margin-left:0}}
+
+/* ── 원본 기사 링크 (2026-12-28 추가) ── */
+.src-link{display:inline-block;margin-top:10px;font:700 12.5px/1.4 var(--sans);color:var(--blue-deep);text-decoration:underline;text-underline-offset:2px}
+.src-link:hover{color:var(--blue)}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#quiz">오늘의 주간 복습 퀴즈로 바로가기</a>
+<a class="skip-link" href="#quiz">오늘의 퀴즈로 바로가기</a>
 
 <div class="paper">
   <span id="top"></span>
@@ -843,13 +847,13 @@ button,input,textarea{font:inherit;color:inherit}
   <header>
     <div class="topline">
       <span>우리 가족이 함께 만드는 초등 종합 아침 신문</span>
-      <span>2026년의 361번째 날 · 일요일 아침판</span>
+      <span>2026년의 362번째 날 · 월요일 아침판</span>
     </div>
 
     <div class="masthead-wrap">
       <div class="masthead-side">
         <b>오늘의 지면</b>
-        사회·경제 · 과학·우주<br>문화 · 역사 · IT · 영어<br>숫자 그래프 · 주간 복습
+        사회·경제 · 과학·우주<br>문화 · 역사 · IT · 영어<br>숫자 그래프 · 오늘의 퀴즈
       </div>
       <h1 class="masthead">주니어 오늘 신문</h1>
       <div class="masthead-side right">
@@ -862,16 +866,17 @@ button,input,textarea{font:inherit;color:inherit}
     <div class="sub-mast" aria-hidden="true">JUNIOR TODAY NEWS</div>
 
     <div class="dateline">
-      <span class="date">2026년 12월 27일 일요일</span>
-      <span>제361호</span>
+      <span class="date">2026년 12월 28일 월요일</span>
+      <span>제362호</span>
       <span>우리 집 편집국 발행</span>
     </div>
 
     <div class="archive-bar" role="navigation" aria-label="호 아카이브">
       <span class="arc-label">📚 호 아카이브</span>
-      <a href="index.html" class="is-current" aria-current="page">오늘 · 제361호 (2026-12-27 일요일)</a>
-      <a href="issues/2026-12-26.html">지난 호 · 제360호 (2026-12-26 토요일) →</a>
-      <span class="arc-note">일요일 주간 복습 특별판</span>
+      <a href="index.html" class="is-current" aria-current="page">오늘 · 제362호 (2026-12-28 월요일)</a>
+      <a href="issues/2026-12-27.html">지난 호 · 제361호 (2026-12-27 일요일) →</a>
+      <a href="issues/2026-12-26.html">제360호 (2026-12-26 토요일)</a>
+      <span class="arc-note">월요일 아침판 · 새 한 주의 시작</span>
     </div>
 
     <div class="paper-nav-wrap">
@@ -883,8 +888,8 @@ button,input,textarea{font:inherit;color:inherit}
         <a href="#sec-history" data-cat="history"><span class="dot his"></span>역사·상식</a>
         <a href="#sec-it" data-cat="it"><span class="dot it"></span>IT·생활</a>
         <a href="#sec-language" data-cat="language"><span class="dot lang"></span>영어·어휘</a>
-        <a href="#quiz" data-cat="quiz"><span class="dot quiz"></span>주간 복습</a>
-        <a href="#game" data-cat="game"><span class="dot game"></span>🎮 게임·아재개그</a>
+        <a href="#quiz" data-cat="quiz"><span class="dot quiz"></span>오늘의 퀴즈</a>
+        <a href="#game" data-cat="game"><span class="dot game"></span>🎮 아재개그·게임</a>
       </nav>
     </div>
   </header>
@@ -896,95 +901,120 @@ button,input,textarea{font:inherit;color:inherit}
         <div class="sh-main">
           <span class="section-dot" style="background:var(--soc)" aria-hidden="true"></span>
           <span class="badge soc">사회·경제</span>
-          <h2 id="societyTitle">오늘의 1면 — 우리 생활 가까이</h2>
+          <h2 id="societyTitle">오늘의 1면 — 겨울방학이 시작됐어요</h2>
         </div>
         <p>사회와 경제, 두 눈으로 세상을 읽어요.</p>
       </div>
 
       <figure class="photo-figure hero-photo">
-        <img class="news-photo" src="assets/hero-game-timer.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="눈 내리는 창가의 아늑한 방에서 탁자 위에 타이머와 게임 컨트롤러를 나란히 두고 환하게 웃는 초등학생.">
-        <figcaption>▲ 게임을 시작하기 전에 ‘언제 멈출지’를 먼저 정해 보세요. 타이머 옆에 놓인 게임 컨트롤러처럼, 스스로 정한 약속이 게임을 더 즐겁게 만들어 줘요. (상상 일러스트)</figcaption>
+        <img class="news-photo" src="assets/hero-winter-break.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="눈 내리는 창가 책상에 앉아 겨울방학 계획표에 그림과 별표를 그리며 웃는 초등학생. 옆에는 펼친 책과 따뜻한 코코아가 놓여 있다.">
+        <figcaption>▲ 겨울방학 계획표를 짜고 있어요. 하루에 할 일 3가지만 적어도 좋은 시작이에요. (상상 일러스트)</figcaption>
       </figure>
 
       <div class="front">
         <article id="top-story" class="lead-story">
           <div class="kicker-row">
             <span class="badge red">1면 톱</span>
-            <span class="kicker">생활 · 디지털 · 연구</span>
+            <span class="kicker">생활 · 방학 · 계획</span>
           </div>
-          <h2>게임 시간, 스스로 조절하면 공부 의욕도 쑥쑥</h2>
-          <p class="dek"><b>얼마나 오래</b>했는지보다 <b>스스로 멈출 수 있는지</b>가 중요해요!</p>
+          <h2>겨울방학, 알차게 보내려면 ‘계획표’부터!</h2>
+          <p class="dek"><b>숙제는 종류별로</b> 나누고, 공부는 <b>‘분량’으로</b> 정하면 지키기 쉬워요!</p>
 
           <figure class="lead-figure">
             <svg viewBox="0 0 800 330" role="img" aria-labelledby="leadFigTitle leadFigDesc">
-              <title id="leadFigTitle">게임 시간을 스스로 조절하면 좋아지는 것 인포그래픽</title>
-              <desc id="leadFigDesc">게임 시간을 스스로 조절하는 초등학생은 학습 동기와 학업 성취 만족도가 높은 경향을 보인다. 게임에서 성취감을 얻고 좋은 관계를 맺을수록 삶의 만족도가 높다. 조사한 사람은 모두 3,567명이다.</desc>
+              <title id="leadFigTitle">겨울방학 계획표 3단계 인포그래픽</title>
+              <desc id="leadFigDesc">1단계는 하고 싶은 일을 적기, 2단계는 숙제를 종류별로 나누기, 3단계는 하루 8시간 잠과 30분 이상 운동으로 생활 리듬 지키기다. 평균 겨울방학은 45~60일이다.</desc>
               <rect width="800" height="330" fill="#f6faff"/>
 
-              <!-- 왼쪽: 스스로 조절 -->
-              <rect x="28" y="22" width="270" height="218" rx="14" fill="#ffffff" stroke="#c6d8f0" stroke-width="2"/>
-              <text x="163" y="52" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="900" fill="#073a7c">게임 시간 ‘스스로 조절’</text>
+              <!-- 1단계 -->
+              <rect x="24" y="22" width="236" height="222" rx="14" fill="#ffffff" stroke="#c6d8f0" stroke-width="2"/>
+              <circle cx="48" cy="50" r="14" fill="#0b4ea2"/>
+              <text x="48" y="55" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="900" fill="#ffffff">1</text>
+              <text x="70" y="56" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15.5" font-weight="900" fill="#073a7c">하고 싶은 일 적기</text>
+              <!-- 작은 별 아이콘 -->
+              <polygon points="54,84 58,94 69,94 60,101 63,112 54,105 45,112 48,101 39,94 50,94" fill="#ffd23f" stroke="#e5b526" stroke-width="1.5"/>
+              <text x="78" y="103" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="700" fill="#3c382f">학기 중 못 했던 일</text>
+              <rect x="42" y="126" width="14" height="14" rx="3" fill="#eaf2fc" stroke="#0b4ea2" stroke-width="1.5"/>
+              <path d="M45 133 l4 4 l7 -8" fill="none" stroke="#0b4ea2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="64" y="138" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="700" fill="#3c382f">어려운 일에 도전하기</text>
+              <rect x="42" y="156" width="14" height="14" rx="3" fill="#eaf2fc" stroke="#0b4ea2" stroke-width="1.5"/>
+              <path d="M45 163 l4 4 l7 -8" fill="none" stroke="#0b4ea2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="64" y="168" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="700" fill="#3c382f">미래의 나 생각해 보기</text>
+              <rect x="42" y="186" width="14" height="14" rx="3" fill="#eaf2fc" stroke="#0b4ea2" stroke-width="1.5"/>
+              <path d="M45 193 l4 4 l7 -8" fill="none" stroke="#0b4ea2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="64" y="198" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="700" fill="#3c382f">생활 리듬 지키기</text>
+              <text x="42" y="228" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="600" fill="#6d6659">처음엔 하루 할 일 3가지부터!</text>
 
-              <!-- 타이머 -->
-              <circle cx="104" cy="136" r="48" fill="#eaf2fc" stroke="#0b4ea2" stroke-width="5"/>
-              <line x1="104" y1="136" x2="104" y2="104" stroke="#0b4ea2" stroke-width="6" stroke-linecap="round"/>
-              <line x1="104" y1="136" x2="128" y2="148" stroke="#c11f25" stroke-width="6" stroke-linecap="round"/>
-              <circle cx="104" cy="136" r="6" fill="#0b4ea2"/>
-              <rect x="92" y="74" width="24" height="10" rx="4" fill="#0b4ea2"/>
-              <text x="104" y="208" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#073a7c">타이머로 시간 정하기</text>
+              <!-- 화살표 1→2 -->
+              <path d="M264 133 h18" stroke="#0b4ea2" stroke-width="4" stroke-linecap="round"/>
+              <polygon points="290,133 277,125 277,141" fill="#0b4ea2"/>
 
-              <!-- 게임 컨트롤러 -->
-              <g transform="translate(178 92)">
-                <path d="M12 10 q-16 0 -20 24 q-4 28 10 36 q11 4 19 -10 l8 -13 h22 l8 13 q8 14 19 10 q14 -8 10 -36 q-4 -24 -20 -24 z" fill="#e8eef7" stroke="#3c382f" stroke-width="3"/>
-                <circle cx="28" cy="34" r="5.5" fill="#c11f25"/>
-                <circle cx="74" cy="28" r="4.5" fill="#0b4ea2"/>
-                <circle cx="86" cy="40" r="4.5" fill="#15713a"/>
-                <rect x="38" y="52" width="30" height="6" rx="3" fill="#9aa7b8"/>
-              </g>
-              <text x="245" y="208" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#073a7c">내가 정한 만큼만!</text>
+              <!-- 2단계 -->
+              <rect x="284" y="22" width="236" height="222" rx="14" fill="#ffffff" stroke="#c6d8f0" stroke-width="2"/>
+              <circle cx="308" cy="50" r="14" fill="#4c2c92"/>
+              <text x="308" y="55" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="900" fill="#ffffff">2</text>
+              <text x="330" y="56" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15.5" font-weight="900" fill="#4c2c92">숙제는 종류별로</text>
+              <!-- 숙제 분류 카드 3개 -->
+              <rect x="300" y="78" width="204" height="40" rx="8" fill="#f3effc" stroke="#d7caf3" stroke-width="1.5"/>
+              <text x="313" y="96" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="900" fill="#4c2c92">양이 많은 숙제</text>
+              <text x="313" y="111" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="600" fill="#3c382f">문제집처럼 한꺼번에 하기</text>
+              <rect x="300" y="124" width="204" height="40" rx="8" fill="#eaf2fc" stroke="#c6d8f0" stroke-width="1.5"/>
+              <text x="313" y="142" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="900" fill="#073a7c">매일 하는 숙제</text>
+              <text x="313" y="157" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="600" fill="#3c382f">일기처럼 꾸준히 하기</text>
+              <rect x="300" y="170" width="204" height="40" rx="8" fill="#fff8e6" stroke="#e5cd8c" stroke-width="1.5"/>
+              <text x="313" y="188" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="900" fill="#855800">오래 걸리는 숙제</text>
+              <text x="313" y="203" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="600" fill="#3c382f">독후감·탐구 활동은 나눠서</text>
 
-              <!-- 화살표 -->
-              <path d="M308 132 h44" stroke="#0b4ea2" stroke-width="5" stroke-linecap="round"/>
-              <polygon points="372,132 352,120 352,144" fill="#0b4ea2"/>
+              <!-- 화살표 2→3 -->
+              <path d="M524 133 h18" stroke="#0b4ea2" stroke-width="4" stroke-linecap="round"/>
+              <polygon points="550,133 537,125 537,141" fill="#0b4ea2"/>
 
-              <!-- 오른쪽: 좋아지는 것 -->
-              <g font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif">
-                <rect x="392" y="24" width="380" height="64" rx="10" fill="#e9f5ed" stroke="#a5d2b6" stroke-width="2"/>
-                <text x="414" y="50" font-size="16.5" font-weight="900" fill="#15713a">1. 학습 동기 쑥쑥</text>
-                <text x="414" y="72" font-size="12.5" font-weight="600" fill="#3c382f">공부를 해 보고 싶은 마음이 커져요</text>
-                <rect x="392" y="98" width="380" height="64" rx="10" fill="#eaf2fc" stroke="#c6d8f0" stroke-width="2"/>
-                <text x="414" y="124" font-size="16.5" font-weight="900" fill="#073a7c">2. 학업 성취 만족도 ↑</text>
-                <text x="414" y="146" font-size="12.5" font-weight="600" fill="#3c382f">시험 점수보다 ‘해냈다!’ 하는 뿌듯함</text>
-                <rect x="392" y="172" width="380" height="64" rx="10" fill="#fff3ea" stroke="#f2c9ae" stroke-width="2"/>
-                <text x="414" y="198" font-size="16.5" font-weight="900" fill="#b33a0b">3. 삶의 만족도 ↑</text>
-                <text x="414" y="220" font-size="12.5" font-weight="600" fill="#3c382f">성취감 · 능력 발휘 · 좋은 관계</text>
-              </g>
+              <!-- 3단계 -->
+              <rect x="544" y="22" width="236" height="222" rx="14" fill="#ffffff" stroke="#c6d8f0" stroke-width="2"/>
+              <circle cx="568" cy="50" r="14" fill="#15713a"/>
+              <text x="568" y="55" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="900" fill="#ffffff">3</text>
+              <text x="590" y="56" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15.5" font-weight="900" fill="#15713a">생활 리듬 지키기</text>
+              <!-- 시계 아이콘 -->
+              <circle cx="576" cy="112" r="26" fill="#e9f5ed" stroke="#15713a" stroke-width="4"/>
+              <line x1="576" y1="112" x2="576" y2="96" stroke="#15713a" stroke-width="4" stroke-linecap="round"/>
+              <line x1="576" y1="112" x2="589" y2="120" stroke="#15713a" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="576" cy="112" r="4" fill="#15713a"/>
+              <text x="614" y="106" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#15713a">하루 8시간 푹 자기</text>
+              <text x="614" y="126" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#15713a">하루 30분 이상 운동</text>
+              <text x="614" y="146" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="600" fill="#6d6659">밤 11시 취침은 너무 늦어요!</text>
+              <rect x="562" y="176" width="200" height="50" rx="8" fill="#e9f5ed" stroke="#a5d2b6" stroke-width="1.5"/>
+              <text x="576" y="196" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="800" fill="#15713a">‘수학 2시간’ ✗</text>
+              <text x="576" y="215" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="800" fill="#15713a">→ ‘하루 수학 문제 5개’ ○</text>
 
-              <!-- 하단 조사 띠 -->
+              <!-- 하단 띠 -->
               <rect x="0" y="256" width="800" height="74" fill="#0c2a54"/>
-              <text x="22" y="286" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="900" fill="#ffe28a">조사한 사람 3,567명</text>
-              <text x="22" y="310" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="500" fill="#c9dcff">초·중·고등학생 · 학부모 · 성인 · 장애인 게임 이용자 (문화체육관광부 · 한국콘텐츠진흥원, 2026.12.22 발표)</text>
+              <text x="22" y="286" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="900" fill="#ffe28a">평균 겨울방학 45~60일</text>
+              <text x="22" y="310" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="500" fill="#c9dcff">전국 학교가 이달 말부터 내년 1월 초까지 차례로 방학 시작 · 선행보다 복습이 먼저!</text>
             </svg>
-            <figcaption>▲ ‘2026 게임이용자 패널 연구’가 찾아낸 연결고리. 게임 시간을 스스로 조절하는 초등학생일수록 학습 동기와 학업 성취 만족도가 높은 경향을 보였어요.</figcaption>
+            <figcaption>▲ 겨울방학 계획표는 ‘하고 싶은 일 → 숙제 종류별로 → 생활 리듬’ 세 단계로 짜 보세요. 공부는 시간보다 ‘분량’으로 정할 때 지키기 쉬워요.</figcaption>
           </figure>
 
           <p class="byline">주니어 오늘 신문 사회·생활팀 · 읽는 시간 약 2분</p>
 
           <div class="lead-body">
-            <p>게임을 시작했다가 시간 가는 줄 모르고 계속한 적 있나요? 재미있는 게임에 빠지면 그만두기가 쉽지 않지요. 그런데 게임을 얼마나 오래 하는지보다 <b>스스로 이용 시간을 조절하는 능력</b>이 더 중요하다는 연구 결과가 나왔어요.</p>
-            <p>문화체육관광부와 한국콘텐츠진흥원은 12월 22일 <b>‘2026 게임이용자 패널 연구’</b> 보고서를 발표했어요. 초·중·고등학생과 학부모, 성인, 장애인 게임 이용자 등 모두 <b>3,567명</b>을 조사해서, 게임을 즐기는 방식과 일상생활·삶의 만족도 사이에 어떤 관련이 있는지 살폈지요.</p>
-            <p>분석 결과, 게임 이용 시간을 스스로 조절하는 초등학생은 <b>학습 동기</b>와 <b>학업 성취에 대한 만족도</b>가 높은 경향을 보였어요. 또 게임에서 목표를 이루며 성취감을 얻거나 자신의 능력을 발휘하고 다른 사람들과 좋은 관계를 맺는 이용자일수록 <b>삶의 만족도</b>가 높았어요.</p>
-            <p>부모의 양육 태도도 중요했어요. 부모가 자녀의 생각과 감정을 존중하고 지지할수록 자녀의 게임 시간 조절 능력과 <b>게임 문해력</b>, 삶의 만족도가 높은 경향을 보였답니다. 연구진은 2030년까지 같은 이용자들을 계속 조사하며 게임 이용 습관과 생활이 어떻게 변하는지 지켜볼 계획이에요.</p>
+            <p>서울과 대구, 제주 등 전국 곳곳에서 <b>겨울방학</b>이 시작됐어요. 이달 중순 방학식을 연 학교에 이어, 대부분의 학교도 학사 일정에 따라 이달 말부터 내년 1월 초까지 차례로 방학에 들어가요.</p>
+            <p>초등 과정의 평균 방학 일수는 <b>45~60일</b> 정도예요. 방학 기간은 학교운영위원회에서 자율적으로 정하고, 재량 휴업 일수에 따라 차이가 날 수 있어요.</p>
+            <p>겨울방학을 알차게 보내려면 먼저 <b>계획표</b>를 짜야 해요. 학기 중 하지 못했던 하고 싶은 일, 생활 리듬 지키기, 방학 숙제, 어려운 일에 도전하기, 미래의 나를 생각해 보기 등을 적어 보세요. 숙제는 <b>양이 많은 숙제</b>(문제집), <b>매일 꾸준히 해야 하는 숙제</b>(일기), <b>오래 걸리는 숙제</b>(독후감·탐구 활동)로 나눠 계획을 세우면 좋아요.</p>
+            <p>이때 공부 시간은 ‘수학 2시간’처럼 길게 잡기보다 <b>‘하루에 수학 문제 5개 풀기’</b>처럼 분량으로 정하세요. 처음부터 무리하게 계획을 짜지 말고, 처음엔 <b>하루에 할 일 3가지</b>와 책상을 향해 앉는 시작 시간만 정해도 충분해요. 방학에는 선행보다 <b>복습</b>이 먼저예요. 부족한 부분을 채워야 새 진도도 자신 있게 나갈 수 있거든요.</p>
+            <p>건강도 챙겨야 해요. 밤 11시에 자는 것은 초등학생에게 너무 늦은 시간이에요. 하루 <b>8시간 정도</b>는 푹 자고, 춥다고 집에만 있지 말고 하루 <b>30분 이상</b> 줄넘기·태권도·수영 같은 운동을 해요. 도서관에서 스스로 책을 고르고 읽기, 미술관·박물관에 다녀오기, 가족과 요리하며 재료의 양을 계산하기도 좋은 배움이에요. 개학을 1주일 정도 앞두고는 건강을 점검하며 새 학기를 준비해요.</p>
+            <p>학년에 맞는 공부도 다르지요. 저학년(1~2학년)은 읽기·쓰기·셈하기 같은 <b>기초학력</b>이 중요해요. 2학년은 3학년부터 사회·과학·영어를 새로 배우니 읽고 이해하는 힘을 길러야 해요. 중학년(3~4학년)은 어휘와 개념이 어려워지니 수학은 <b>분수와 소수</b> 개념을 점검하세요. 고학년(5~6학년)은 여러 개념을 연결하고 새로운 상황에 활용하는 힘이 필요해요. ‘EBS 초등 겨울방학생활’ 강의는 내년 1월 4일 시작해요.</p>
+            <p>방학에 참여할 수 있는 프로그램도 많아요. 서울시는 내년 2월까지 ‘서울런 겨울방학 프로그램’을 운영하고, 서울시 산악문화체험센터는 내년 1월 3일부터 2월 28일까지 ‘겨울방학 클라이밍 특강’을 열어요. 광화문광장의 체험형 역사 미션 게임 ‘광화문 역사탐험대’는 내년 2월까지, 국립중앙과학관의 과학교실·과학캠프는 내년 1월 5일부터 22일까지 열려요.</p>
           </div>
 
           <div class="tips">
-            <h4>오늘부터 실천! 게임 시간 스스로 조절 3가지</h4>
+            <h4>오늘부터 실천! 겨울방학 계획표 3가지</h4>
             <ul>
-              <li><b>⏰ 타이머 켜기</b>시작 전에 끝낼 시간을 먼저 정해요.</li>
-              <li><b>👀 20-20-20 규칙</b>20분 게임하면 20초 동안 먼 곳을 봐요.</li>
-              <li><b>🤝 가족과 약속</b>할 일을 끝내고, 가족과 정한 시간에 게임해요.</li>
+              <li><b>📝 하루 할 일 3가지</b>처음엔 욕심내지 말고, 책상에 앉는 시작 시간도 정해요.</li>
+              <li><b>🧩 숙제는 종류별로</b>양 많은 숙제·매일 하는 숙제·오래 걸리는 숙제로 나눠요.</li>
+              <li><b>🛌 잠 8시간 · 운동 30분</b>밤 11시 취침은 너무 늦어요! 하루 30분 이상 움직여요.</li>
             </ul>
           </div>
+          <a class="src-link" href="https://www.kidshankook.kr/news/articleView.html?idxno=19199" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 소년한국일보 (2026.12.28) →</a>
         </article>
 
         <aside id="side" class="side-col" aria-label="사이드 뉴스">
@@ -995,22 +1025,24 @@ button,input,textarea{font:inherit;color:inherit}
               <span class="side-no" aria-hidden="true">①</span>
               <span class="side-tag soc">알아 두면 좋아요</span>
             </div>
-            <h3>‘학업 성취 만족도’란?</h3>
-            <p class="side-dek">시험 점수가 더 높다는 뜻이 아니에요.</p>
-            <p class="side-body"><b>학업 성취 만족도</b>는 내가 공부한 결과에 얼마나 만족하는지를 말해요. 어려운 문제를 풀었을 때, 어렴풋하던 개념을 이해했을 때 ‘해냈다!’ 하고 뿌듯한 그 느낌이지요. 이번 연구에서 게임 시간을 스스로 조절하는 초등학생일수록 학습 동기와 이 만족도가 높은 경향을 보였어요. 다만 이번 연구만으로 게임 시간을 잘 조절하면 공부를 더 잘하게 된다고 단정할 수는 없다고 연구진은 말했어요.</p>
+            <h3>국회의원에게 특별한 권리가 있다고요?</h3>
+            <p class="side-dek">국민을 위해 당당하게 일하도록 준 ‘국회의원의 특권’</p>
+            <p class="side-body">국회의원에게만 주어지는 특별한 권리를 <b>‘국회의원의 특권’</b>이라고 해요. 행정부나 사법부 눈치를 보지 않고 소신대로 국민을 위해 일할 수 있게 하려고 만든 것이지요. ① <b>불체포특권</b>: 현행범인 경우를 제외하고는 죄를 지었어도 국회가 열리는 중에는 체포되지 않아요. 회기 전에 체포·구금됐더라도 현행범이 아니면 국회가 요구할 때 바로 석방해야 해요. ② <b>면책특권</b>: 국회가 열리는 동안 한 말이나 행동 때문에 처벌받지 않아요. 다만 국회 안에서는 책임을 추궁할 수 있어요. 죄를 용서해 주는 것이 아니라, 정부가 정책을 반대하는 의원을 체포하지 못하게 하려는 제도랍니다.</p>
+            <a class="src-link" href="https://www.kidshankook.kr/news/articleView.html?idxno=19197" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 소년한국일보 (2026.12.28) →</a>
           </article>
 
           <article class="side-story">
             <div class="side-top">
               <span class="side-no" aria-hidden="true">②</span>
-              <span class="side-tag sci">용어 · 디지털</span>
+              <span class="side-tag sci">세계 · 외교</span>
             </div>
-            <h3>게임 문해력이란?</h3>
-            <p class="side-dek">게임을 바르게 이해하고 활용하는 힘이에요.</p>
-            <p class="side-body"><b>게임 문해력</b>은 게임을 올바르게 이해하고 활용하는 능력이에요. 게임의 규칙과 정보를 잘 파악하고, 무엇이 나에게 좋은지 스스로 판단하며 건강하게 즐기는 힘이지요. 이번 연구에서는 부모가 자녀의 생각과 감정을 존중하고 지지할수록 자녀의 게임 시간 조절 능력과 함께 게임 문해력도 높은 경향을 보였어요.</p>
+            <h3>한국, 쿠바에 첫 대사관 개관</h3>
+            <p class="side-dek">수교를 맺은 지 약 11개월 만에 아바나에 문을 열었어요.</p>
+            <p class="side-body">우리나라 대사관이 처음 생긴 나라는 <b>미국</b>(1949년 3월)이에요. 그런데 이번에는 쿠바의 수도 <b>아바나</b>에 한국 대사관이 처음으로 문을 열었어요. 우리나라와 쿠바가 공식적으로 <b>수교</b>(외교 관계를 맺음)를 맺은 지 약 11개월 만이에요. 쿠바는 1959년 쿠바혁명 이후 우리나라와 외교 관계가 끊어졌던 나라예요. 이후 쿠바가 북한과 가까워지면서 교류가 없어졌지요. <b>대사관</b>은 외국에서 정부를 대표하는 외교관이 머무르며 일하는 기관이에요. <b>외교</b>란 나라끼리 관계를 맺고 정치·경제·문화 등 여러 분야에서 교류하는 것이랍니다.</p>
+            <a class="src-link" href="https://www.kidshankook.kr/news/articleView.html?idxno=19198" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 소년한국일보 (2026.12.28) →</a>
           </article>
 
-          <div class="side-quote">“오늘은 일요일! 이번 주 12월 26일 호와 함께 ‘주간 복습 퀴즈’에 도전해 보세요.”</div>
+          <div class="side-quote">“월요일 아침! 이번 주 첫날, 겨울방학 계획표에 ‘오늘 할 일 3가지’를 적어 보세요.”</div>
         </aside>
       </div>
     </section>
@@ -1023,7 +1055,7 @@ button,input,textarea{font:inherit;color:inherit}
         <div class="sh-main">
           <span class="section-dot" style="background:var(--sci)" aria-hidden="true"></span>
           <span class="badge sci">과학·우주</span>
-          <h2 id="scienceTitle">우주를 다시 쓰는 로켓, 그리고 동물의 웃음</h2>
+          <h2 id="scienceTitle">지우개만 한 카메라, 우주에서 지구를 찍다</h2>
         </div>
         <p>우주와 자연의 신비를 그림과 함께 풀어 봐요.</p>
       </div>
@@ -1031,75 +1063,78 @@ button,input,textarea{font:inherit;color:inherit}
       <article class="feature-story cat-sci">
         <div class="kicker-row">
           <span class="badge sci">과학 · 우주</span>
-          <span class="kicker">우주 기술 · 스페이스X</span>
+          <span class="kicker">우주 기술 · LG이노텍</span>
         </div>
-        <h3>스페이스X, 사상 첫 로켓 ‘더블 캐치’ 성공</h3>
-        <p class="story-dek">1단 추진체에 이어 2단 본체까지… 우주선 ‘완전 재사용’의 첫걸음</p>
+        <h3>지우개만 한 카메라로 우주에서 지구를 찰칵!</h3>
+        <p class="story-dek">무게 12g 초소형 카메라, 누리호 5차에 실린 위성 ‘율리시스’에서 지구를 찍었어요</p>
 
         <figure class="photo-figure wide-photo">
-          <img class="news-photo" src="assets/science-starship.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="해 뜨는 바닷가 발사대 옆으로 거대한 금속 로켓이 내려오고, 발사대의 긴 기계 팔 두 개가 로켓을 붙잡으려는 모습.">
-          <figcaption>▲ 발사대 옆의 ‘거대한 젓가락’ 같은 기계 팔이 우주선 본체를 공중에서 받아내는 모습을 상상해 그렸어요. (상상 일러스트)</figcaption>
+          <img class="news-photo" src="assets/science-mini-camera.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="푸른 지구와 한반도, 흰 구름을 배경으로 우주 공간에 떠 있는 지우개만 한 검은 카메라 모듈.">
+          <figcaption>▲ 지우개만 한 크기의 카메라 모듈이 우주에서 지구를 찍는 모습을 상상해 그렸어요. (상상 일러스트)</figcaption>
         </figure>
 
         <div class="feature-grid">
           <figure class="art-figure">
-            <svg viewBox="0 0 720 360" role="img" aria-labelledby="shipFigTitle shipFigDesc">
-              <title id="shipFigTitle">스타십 16차 시험발사 ‘더블 캐치’ 4단계 그림</title>
-              <desc id="shipFigDesc">12월 21일 스타베이스에서 발사한 스타십은 22시간 동안 지구 궤도를 14바퀴 돌며 스타링크 위성 24개를 배치했고, 12월 22일 대기권으로 재진입해 발사대 기계 팔에 붙잡혔다.</desc>
+            <svg viewBox="0 0 720 360" role="img" aria-labelledby="miniCamTitle miniCamDesc">
+              <title id="miniCamTitle">초소형 카메라가 우주에 간 여정 4단계</title>
+              <desc id="miniCamDesc">누리호 5차 발사체에 실린 초소형 위성 율리시스에 LG이노텍이 만든 500만 화소 카메라 모듈이 장착되어 지구를 촬영했다. 카메라는 영하 50도에서 영상 100도까지 견딘다.</desc>
               <defs>
-                <linearGradient id="shipSpace" x1="0" y1="0" x2="0" y2="1">
+                <linearGradient id="miniCamSpace" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0" stop-color="#07122b"/><stop offset="1" stop-color="#16305c"/>
                 </linearGradient>
               </defs>
-              <rect width="720" height="360" fill="url(#shipSpace)"/>
+              <rect width="720" height="360" fill="url(#miniCamSpace)"/>
               <g fill="#ffffff" opacity=".8">
                 <circle cx="36" cy="20" r="1.5"/><circle cx="120" cy="14" r="1.3"/><circle cx="240" cy="22" r="1.5"/>
                 <circle cx="360" cy="14" r="1.3"/><circle cx="500" cy="20" r="1.5"/><circle cx="620" cy="14" r="1.3"/>
                 <circle cx="700" cy="24" r="1.5"/>
               </g>
-              <text x="20" y="46" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="17" font-weight="900" fill="#ffe28a">스타십 16차 시험발사 — ‘더블 캐치’ 4단계</text>
+              <text x="20" y="46" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="17" font-weight="900" fill="#ffe28a">지우개만 한 카메라가 우주에 간 여정</text>
 
-              <!-- 1: 발사 -->
+              <!-- 1: 누리호 5차 발사 -->
               <rect x="18" y="62" width="164" height="220" rx="10" fill="#0f2450" stroke="#365a96" stroke-width="1.5"/>
               <circle cx="42" cy="84" r="13" fill="#ffe28a"/><text x="42" y="89" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#0c1c3d">1</text>
-              <!-- 발사탑 + 로켓 -->
-              <rect x="128" y="100" width="10" height="110" fill="#5b6f92"/>
-              <path d="M84 122 q16 -22 32 0 v66 h-32 z" fill="#d7deea" stroke="#7e8ca3" stroke-width="2"/>
+              <rect x="128" y="98" width="10" height="112" fill="#5b6f92"/>
+              <path d="M84 118 q16 -22 32 0 v70 h-32 z" fill="#d7deea" stroke="#7e8ca3" stroke-width="2"/>
               <path d="M84 188 l-9 14 h11 z M116 188 l9 14 h-11 z" fill="#b5c0d2"/>
               <path d="M96 202 q4 16 4 22 q0 -6 4 -22 z" fill="#ff9f43"/>
-              <text x="100" y="246" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffe28a">① 12/21(현지) 발사</text>
-              <text x="100" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#c9dcff">미국 텍사스주 스타베이스</text>
+              <text x="100" y="246" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffe28a">① 누리호 5차 발사</text>
+              <text x="100" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#c9dcff">2026년, 우주로!</text>
 
-              <!-- 2: 궤도 -->
+              <!-- 2: 율리시스 위성 -->
               <rect x="190" y="62" width="164" height="220" rx="10" fill="#0f2450" stroke="#365a96" stroke-width="1.5"/>
               <circle cx="214" cy="84" r="13" fill="#ffe28a"/><text x="214" y="89" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#0c1c3d">2</text>
-              <circle cx="272" cy="148" r="28" fill="#2f8ee5"/>
-              <path d="M258 140 q10 -6 18 0 q-3 9 -9 12 q-8 -2 -9 -12 z" fill="#54b86a"/>
-              <ellipse cx="272" cy="148" rx="62" ry="22" fill="none" stroke="#8db3ee" stroke-width="2" stroke-dasharray="4 5"/>
-              <circle cx="326" cy="134" r="4" fill="#ffd23f"/><circle cx="222" cy="162" r="3" fill="#ffd23f"/>
-              <text x="272" y="246" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffe28a">② 궤도 22시간 · 14바퀴</text>
-              <text x="272" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#c9dcff">스타링크 위성 24개 배치</text>
+              <!-- 위성 몸체 + 태양전지판 -->
+              <rect x="246" y="116" width="16" height="50" fill="#3c7fd6" stroke="#8db3ee" stroke-width="1.5"/>
+              <rect x="286" y="116" width="16" height="50" fill="#3c7fd6" stroke="#8db3ee" stroke-width="1.5"/>
+              <rect x="262" y="122" width="24" height="38" rx="4" fill="#e3e9f2" stroke="#7e8ca3" stroke-width="2"/>
+              <circle cx="274" cy="136" r="6" fill="#2f8ee5"/>
+              <line x1="274" y1="122" x2="274" y2="108" stroke="#c9dcff" stroke-width="2"/>
+              <circle cx="274" cy="106" r="3" fill="#ffd23f"/>
+              <text x="272" y="246" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffe28a">② 초소형 위성 ‘율리시스’</text>
+              <text x="272" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#c9dcff">가로 10 · 세로 20 · 높이 30cm</text>
 
-              <!-- 3: 재진입 -->
+              <!-- 3: 카메라 모듈 -->
               <rect x="362" y="62" width="164" height="220" rx="10" fill="#0f2450" stroke="#365a96" stroke-width="1.5"/>
               <circle cx="386" cy="84" r="13" fill="#ffe28a"/><text x="386" y="89" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#0c1c3d">3</text>
-              <path d="M432 108 q18 -18 36 0 l-6 26 h-24 z" fill="#d7deea" stroke="#7e8ca3" stroke-width="2"/>
-              <path d="M424 104 q22 -26 52 0" fill="none" stroke="#ff9f43" stroke-width="4" stroke-linecap="round"/>
-              <path d="M420 118 q30 -30 60 0" fill="none" stroke="#ffd23f" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
-              <text x="444" y="246" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffe28a">③ 12/22 대기권 재진입</text>
-              <text x="444" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#c9dcff">지구로 다시 내려와요</text>
+              <rect x="420" y="112" width="48" height="46" rx="7" fill="#dfe6ef" stroke="#7e8ca3" stroke-width="2"/>
+              <circle cx="444" cy="135" r="15" fill="#1b2a44" stroke="#9fb2cf" stroke-width="2"/>
+              <circle cx="444" cy="135" r="8" fill="#2f8ee5"/>
+              <circle cx="440" cy="131" r="2.5" fill="#ffffff" opacity=".8"/>
+              <text x="444" y="246" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffe28a">③ 카메라 모듈</text>
+              <text x="444" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#c9dcff">500만 화소 · 12g</text>
 
-              <!-- 4: 기계 팔 포획 -->
+              <!-- 4: 지구 촬영 -->
               <rect x="534" y="62" width="168" height="220" rx="10" fill="#0f2450" stroke="#365a96" stroke-width="1.5"/>
               <circle cx="558" cy="84" r="13" fill="#ffe28a"/><text x="558" y="89" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#0c1c3d">4</text>
-              <!-- 탑 -->
-              <rect x="652" y="98" width="16" height="112" fill="#5b6f92"/>
-              <line x1="652" y1="120" x2="612" y2="120" stroke="#9fb2cf" stroke-width="5" stroke-linecap="round"/>
-              <line x1="652" y1="164" x2="612" y2="164" stroke="#9fb2cf" stroke-width="5" stroke-linecap="round"/>
-              <!-- 로켓 본체 -->
-              <rect x="604" y="108" width="26" height="70" rx="4" fill="#e3e9f2" stroke="#7e8ca3" stroke-width="2"/>
-              <text x="618" y="246" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffe28a">④ 기계 팔이 ‘캐치’!</text>
-              <text x="618" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#c9dcff">발사대가 본체를 공중에서 포획</text>
+              <circle cx="618" cy="150" r="48" fill="#2f8ee5"/>
+              <path d="M590 130 q14 -12 30 -2 q-4 12 -14 16 q-12 -2 -16 -14 z" fill="#54b86a"/>
+              <path d="M622 156 q16 2 24 16 q-16 7 -28 0 z" fill="#54b86a"/>
+              <circle cx="618" cy="150" r="52" fill="none" stroke="#8db3ee" stroke-width="2" opacity=".6"/>
+              <rect x="594" y="100" width="22" height="20" rx="4" fill="#dfe6ef" stroke="#7e8ca3" stroke-width="1.5"/>
+              <circle cx="605" cy="110" r="6" fill="#1b2a44"/>
+              <text x="618" y="246" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffe28a">④ 지구를 찰칵!</text>
+              <text x="618" y="266" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="500" fill="#c9dcff">12월 23일 LG이노텍 발표</text>
 
               <!-- 화살표 -->
               <polygon points="182,172 190,164 190,180" fill="#8db3ee"/>
@@ -1109,25 +1144,26 @@ button,input,textarea{font:inherit;color:inherit}
               <!-- 하단 띠 -->
               <rect x="0" y="298" width="720" height="62" fill="#0c1c3d"/>
               <line x1="0" y1="298" x2="720" y2="298" stroke="#365a96" stroke-width="1.5"/>
-              <text x="20" y="324" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="800" fill="#ffe28a">1단 추진체에 이어 2단 본체까지 모두 회수</text>
-              <text x="20" y="346" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="500" fill="#c9dcff">다음 시험발사: 2027년 1월 말 · 미국 플로리다주 케네디 우주센터</text>
+              <text x="20" y="324" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="800" fill="#ffe28a">영하 50℃ ~ 영상 100℃도 견디는 카메라</text>
+              <text x="20" y="346" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="500" fill="#c9dcff">위성뿐 아니라 우주 탐사 로봇에도 카메라 기술을 활용할 계획</text>
             </svg>
-            <figcaption>▲ 스타십 16차 시험발사는 12월 21일(현지시간) 미국 텍사스주 스타베이스에서 시작돼, 22시간 동안 지구 궤도를 14바퀴 돌고 12월 22일 발사대 기계 팔에 포획됐어요.</figcaption>
+            <figcaption>▲ 누리호 5차 발사체에 실린 초소형 위성 ‘율리시스’에 장착된 카메라 모듈이 우주에서 지구를 촬영했어요.</figcaption>
           </figure>
 
           <div>
             <p class="byline">주니어 오늘 신문 과학팀 · 읽는 시간 약 2분</p>
             <div class="story-body">
-              <p>스페이스X가 우주선의 <b>1단 추진체</b>에 이어 <b>2단 본체</b>까지 모두 거둬들이는 <b>‘더블 캐치’</b>에 처음 성공했어요. 항공우주 역사상 첫 기록이에요.</p>
-              <p>스페이스X는 12월 21일(현지시간) 미국 텍사스주의 스타베이스에서 스타십 16차 시험발사를 했어요. 우주선은 그 뒤 <b>22시간</b> 동안 지구 궤도를 <b>14바퀴</b> 돌며 스타링크 위성 <b>24개</b>를 성공적으로 배치했지요.</p>
-              <p>다음 날인 12월 22일, 우주선 본체는 대기권으로 다시 들어와 발사대에 있던 거대한 <b>기계 팔</b>에 공중에서 붙잡혔어요. 1단 추진체에 이어 2단 본체까지 모두 거둬들인 거예요.</p>
-              <p>일론 머스크 스페이스X 최고경영자는 “본체와 부스터 모두 상태가 좋으며 다시 비행에 쓰일 예정”이라며 “재사용 능력은 여러 행성에 생명이 사는 세상을 가능하게 하는 근본적인 돌파구”라고 말했어요. 지금까지 로켓은 대부분 한 번 쓰고 버려서 비용이 많이 들었거든요. 다음 시험발사는 내년 1월 말 플로리다주 케네디 우주센터에서 열릴 예정이에요.</p>
+              <p>푸른 바다와 육지의 윤곽, 길게 펼쳐진 흰 구름까지! 우주에서 바라본 지구의 아름다운 모습이에요. 놀랍게도 이 사진을 촬영한 카메라는 우리가 일상적으로 쓰는 <b>지우개만 한 크기</b>예요.</p>
+              <p>우리나라 기업 <b>LG이노텍</b>은 누리호 5차 발사체에 실린 초소형 위성 <b>‘율리시스’</b>에 장착한 <b>500만 화소</b>급 카메라 모듈로 지구를 촬영하는 데 성공했다고 12월 23일 밝혔어요. 카메라 모듈은 사진을 찍는 렌즈와 <b>이미지 센서</b>(빛을 전기 신호로 바꾸는 장치) 등을 하나로 묶은 부품을 말해요.</p>
+              <p>율리시스는 달 탐사 로버(이동형 탐사로봇)를 개발하는 기업 <b>‘무인탐사연구소’</b>가 만든 초소형 위성이에요. 위성의 크기는 가로 10cm, 세로 20cm, 높이 30cm 정도로 아주 작아요. 카메라와 배터리, 통신 장치 등 여러 부품을 함께 실으려면 각 부품의 크기와 무게도 최대한 줄여야 했지요.</p>
+              <p>그래서 LG이노텍은 카메라 모듈을 가로 3.7cm, 세로 2.7cm, 높이 2.1cm로 작게 만들었어요. 무게도 <b>12g</b>에 불과하지만, 우주의 거친 환경을 견디도록 설계됐어요. 위성을 발사할 때 생기는 강한 진동과 충격은 물론, 영하 50도부터 영상 100도까지의 극심한 온도 변화에도 버틸 수 있도록 시험을 통과했지요. LG이노텍은 앞으로 위성뿐 아니라 우주 탐사 로봇에도 이 카메라 기술을 활용할 계획이에요. 작은 카메라가 앞으로 우주에서 어떤 모습을 더 담아낼까요?</p>
             </div>
             <ul class="mini-facts">
-              <li><b>시험발사</b> 16차 · 12월 21일(현지)</li>
-              <li><b>궤도 비행</b> 22시간 · 14바퀴</li>
-              <li><b>포획</b> 12월 22일 기계 팔</li>
+              <li><b>카메라</b> 500만 화소 · 무게 12g</li>
+              <li><b>크기</b> 3.7 × 2.7 × 2.1cm</li>
+              <li><b>위성</b> 초소형 위성 ‘율리시스’</li>
             </ul>
+            <a class="src-link" href="https://kids.donga.com/news/articleView.html?idxno=170660" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 어린이동아 (2026.12.28) →</a>
           </div>
         </div>
       </article>
@@ -1135,69 +1171,41 @@ button,input,textarea{font:inherit;color:inherit}
       <div class="story-grid">
         <article class="story-card cat-sci">
           <div class="kicker-row">
-            <span class="badge sci">동물 과학</span>
-            <span class="kicker">기쁜 마음의 소리</span>
+            <span class="badge sci">우주 · 위성</span>
+            <span class="kicker">율리시스 한눈에 보기</span>
           </div>
-          <h3>침팬지는 놀 때만 웃고, 돌고래와 앵무새는 기쁠 때도 소리 낸다?</h3>
-          <p class="story-dek">동물마다 기쁜 마음을 소리로 나타내는 방법이 달라요.</p>
-          <figure class="photo-figure">
-            <img class="news-photo" src="assets/science-animal-sounds.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="숲에서 크게 웃는 침팬지, 바다에서 뛰어오르며 즐거운 듯 입을 벌린 돌고래, 맑은 산비탈에서 날갯짝을 활짝 펼친 케아 앵무새.">
-            <figcaption>▲ 왼쪽부터 웃는 침팬지, 바다에서 뛰어오르는 큰돌고래, 날개를 펼친 케아 앵무새. 세 동물 모두 즐거울 때 소리를 내지만 그 방식은 조금씩 달라요. (상상 일러스트)</figcaption>
-          </figure>
+          <h3>달 탐사를 꿈꾸는 초소형 위성 ‘율리시스’</h3>
+          <p class="story-dek">위성 몸체는 가로 10cm, 세로 20cm, 높이 30cm… 부품 하나하나를 작고 가볍게!</p>
           <div class="story-body">
-            <p>친구들과 신나게 놀 때 웃음이 터지듯, 동물들도 즐거운 상황에서 특별한 소리를 내요. 그런데 동물마다 <b>기쁜 감정을 소리로 표현하는 방식</b>이 다르다는 연구 결과가 나왔어요.</p>
-            <p>미국 인디애나대학교의 단 라메리스 박사 등 국제 공동 연구진은 아프리카 세네갈의 야생 서부침팬지, 이탈리아 해양공원의 큰돌고래 7마리, 뉴질랜드의 야생 케아 앵무새를 관찰하고 소리를 분석해 국제학술지 <b>미국립과학원회보(PNAS)</b>에 발표했어요.</p>
-            <p>침팬지는 사람처럼 놀이할 때 웃음소리를 냈어요. 분석한 웃음소리 <b>66건</b>이 모두 놀이 상황에서 나왔지요. 큰돌고래는 놀이할 때 ‘딸깍딸깍’ 소리가 빠르게 이어지는 <b>‘폭발음 펄스’</b>를 내는데, 소리 간격이 짧아졌다가 다시 길어지는 유형은 놀이가 아닌 긍정적인 상황에서도 나타났어요. 케아 앵무새는 놀이할 때 다른 앵무새까지 놀도록 유도하는 <b>‘워블 소리’</b>를 내는데, 이 소리는 흐린 날보다 햇볕이 잘 드는 맑은 날에 약 <b>4배</b> 더 자주 나왔어요.</p>
-            <p>연구진은 앞으로 동물의 소리를 더 자세히 분석하면 동물이 언제 편안함과 즐거움을 느끼는지 이해하는 데 도움이 될 것으로 기대했어요.</p>
+            <p><b>율리시스</b>는 달 탐사 로버(이동형 탐사로봇)를 개발하는 기업 <b>무인탐사연구소</b>가 만든 초소형 위성이에요. 누리호 5차 발사체에 실려 우주로 올라갔지요.</p>
+            <p>위성은 가로 10cm, 세로 20cm, 높이 30cm 정도로 아주 작아요. 그 안에 카메라와 배터리, 통신 장치 등 여러 부품을 함께 담아야 해서, 부품마다 크기와 무게를 최대한 줄여야 했어요. 그 덕분에 카메라 모듈은 지우개만 한 크기와 12g의 무게로 완성됐답니다.</p>
           </div>
           <ul class="mini-facts">
-            <li><b>침팬지</b> 놀이할 때만 웃음소리 (66건)</li>
-            <li><b>큰돌고래</b> 놀이 + 기쁠 때</li>
-            <li><b>케아 앵무새</b> 맑은 날 약 4배</li>
+            <li><b>제작</b> 무인탐사연구소</li>
+            <li><b>크기</b> 가로 10 · 세로 20 · 높이 30cm</li>
+            <li><b>실린 발사체</b> 누리호 5차</li>
           </ul>
+          <a class="src-link" href="https://kids.donga.com/news/articleView.html?idxno=170660" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 어린이동아 (2026.12.28) →</a>
         </article>
 
         <article class="story-card cat-sci">
           <div class="kicker-row">
-            <span class="badge sci">우주 · 천문</span>
-            <span class="kicker">허블 우주망원경</span>
+            <span class="badge sci">올해의 과학</span>
+            <span class="kicker">10대 과학기술 뉴스</span>
           </div>
-          <h3>허블 망원경, 별이 행성의 대기를 ‘빨아들이는’ 모습을 보다</h3>
-          <p class="story-dek">행성의 수소가 별 쪽으로 초속 100~400 km로 흘러 들어가요.</p>
-          <figure class="art-figure">
-            <svg viewBox="0 0 420 190" role="img" aria-labelledby="hubbleTitle hubbleDesc">
-              <title id="hubbleTitle">별의 자기장이 행성의 대기를 빨아들이는 그림</title>
-              <desc id="hubbleDesc">오른쪽의 파란 외계행성에서 빠져나온 수소 가스가 왼쪽의 노란 어미별 쪽으로 흘러 들어가고, 별의 자기장 선이 그 가스를 붙잡고 있다.</desc>
-              <rect width="420" height="190" fill="#0a1430"/>
-              <circle cx="70" cy="92" r="46" fill="#ffd23f" opacity=".22"/>
-              <circle cx="70" cy="92" r="30" fill="#ffd23f"/>
-              <ellipse cx="70" cy="92" rx="70" ry="56" fill="none" stroke="#8db3ee" stroke-width="2" opacity=".7"/>
-              <ellipse cx="70" cy="92" rx="96" ry="78" fill="none" stroke="#8db3ee" stroke-width="1.5" stroke-dasharray="4 6" opacity=".55"/>
-              <!-- 행성 -->
-              <circle cx="336" cy="92" r="18" fill="#2f8ee5"/>
-              <path d="M326 86 q9 -5 16 0 q-2 8 -8 10 q-7 -2 -8 -10 z" fill="#54b86a"/>
-              <circle cx="336" cy="92" r="22" fill="none" stroke="#7fb3ea" stroke-width="1.5" opacity=".6"/>
-              <!-- 수소 흐름 -->
-              <path d="M312 92 Q220 66 108 92" fill="none" stroke="#bfe0ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 8"/>
-              <polygon points="106,92 122,82 122,102" fill="#bfe0ff"/>
-              <text x="212" y="52" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12.5" font-weight="800" fill="#c9dcff">수소가 별 쪽으로!</text>
-              <text x="228" y="140" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11.5" font-weight="600" fill="#a9c3e8">초속 100~400 km</text>
-              <text x="66" y="160" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="800" fill="#ffe28a">어미별 DS 투크 A</text>
-              <text x="412" y="140" text-anchor="end" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="800" fill="#c9dcff">행성 DS 투카나에 A b</text>
-              <text x="412" y="166" text-anchor="end" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="11" font-weight="600" fill="#a9c3e8">8일에 한 바퀴 · 해왕성 크기</text>
-            </svg>
-            <figcaption>▲ 행성에서 빠져나온 대기가 별의 자기장 선에 붙잡혀 별의 극 쪽으로 빨려 들어가는 모습. (개념 그림, 실제 비율과 달라요.)</figcaption>
-          </figure>
+          <h3>올해를 빛낸 ‘10대 과학기술 뉴스’ 선정</h3>
+          <p class="story-dek">누리호 5차 발사, 로봇개 ‘라이보2’ 마라톤 완주, AI 기본법 시행까지!</p>
           <div class="story-body">
-            <p>미국 항공우주국(NASA)의 <b>허블 우주망원경</b>이 태양계 밖 외계행성 <b>‘DS 투카나에 A b’</b>의 대기가 어미별에게 빼앗기는 모습을 관측했어요. 12월 24일 NASA가 알린 이 연구 결과는 천문학 학술지 <b>‘네이처 아스트로노미’</b>에 실렸어요.</p>
-            <p>이 행성은 해왕성만 한 크기의 따뜻한 행성으로, <b>8일</b>에 한 번씩 어미별 둘레를 돌아요. 어미별 ‘DS 투크 A’는 지구에서 약 <b>140광년</b> 떨어진 젊고 활발한 태양 비슷한 별이에요. 2019년 NASA의 TESS 망원경이 이 행성을 처음 찾아냈지요.</p>
-            <p>허블은 자외선으로 행성의 위쪽 대기를 살폈어요. 그런데 행성의 수소 가스가 바깥으로 날아가는 것이 아니라, <b>초속 100~400 km</b>라는 빠른 속도로 별 쪽으로 흘러 들어갔어요. 연구진은 행성에서 빠져나온 대기가 별의 <b>자기장 선</b>에 붙잡혀 별의 극 쪽으로 빨려 들어간다고 설명했어요. 연구진은 이 현상을 <b>‘자기 사이펀 현상(magnetic siphoning)’</b>이라고 불러요.</p>
+            <p>한국과학기술단체총연합회가 <b>‘2026년 올해의 10대 과학기술 뉴스’</b>를 발표했어요. 대국민 투표에는 <b>4만 3,155명</b>이 참여해 2005년 선정을 시작한 이래 가장 많은 사람이 투표했고, 94.7%가 과학기술인이 아닌 일반 국민이었어요.</p>
+            <p>과학기술 이슈로는 <b>누리호 5차 발사</b>(4회 연속 발사 성공) 등 우주 개발 성과와 <b>AI 기본법 시행</b>이 뽑혔어요. 연구개발 성과로는 제임스 웹 우주망원경으로 태양계 행성 형성의 실마리 찾기, 물이 섭씨 4℃에서 밀도가 가장 높다는 ‘액체-액체 임계점’ 세계 최초 관측이 이름을 올렸지요.</p>
+            <p>첨단산업에서는 마라톤 풀코스를 완주한 사족보행 로봇 <b>‘라이보2’</b>, 배터리 가스 발생량을 25분의 1로 줄인 단결정 양극, 페로브스카이트 태양전지 효율 27.6% 달성이 꼽혔어요. 알츠하이머병 핵심 인자 ‘ERBB4’ 연구와 RNA 치료제의 밑바탕이 될 단백질 ‘아고넛’ 조립 과정 연구도 10대 뉴스에 들었답니다.</p>
           </div>
           <ul class="mini-facts">
-            <li><b>행성</b> DS 투카나에 A b · 해왕성 크기</li>
-            <li><b>거리</b> 지구에서 약 140광년</li>
-            <li><b>관측</b> 허블 자외선 · 12/24 NASA</li>
+            <li><b>투표</b> 4만 3,155명 (역대 최다)</li>
+            <li><b>우주</b> 누리호 5차 발사 성공</li>
+            <li><b>첨단</b> 로봇개 라이보2 · AI 기본법</li>
           </ul>
+          <a class="src-link" href="https://www.kidshankook.kr/news/articleView.html?idxno=19192" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 소년한국일보 (2026.12.28) →</a>
         </article>
       </div>
 
@@ -1207,59 +1215,60 @@ button,input,textarea{font:inherit;color:inherit}
           <span class="badge num">재미있는 숫자·그래프 1컷</span>
           <span class="kicker">우주 속 숫자</span>
         </div>
-        <h3>22시간 동안 지구를 14바퀴!</h3>
-        <p class="nums-dek">스타십 16차 시험발사를 숫자로 한눈에 봐요.</p>
+        <h3>지우개만 한 카메라, 숫자로 보기</h3>
+        <p class="nums-dek">LG이노텍 우주용 카메라 모듈의 핵심 숫자 4가지를 한눈에 봐요.</p>
         <div class="numbers-grid">
           <figure class="art-figure">
             <svg viewBox="0 0 720 400" role="img" aria-labelledby="numTitle numDesc">
-              <title id="numTitle">스타십 16차 시험발사 숫자 카드</title>
-              <desc id="numDesc">스타십 16차 시험발사는 지구 궤도를 22시간 동안 14바퀴 돌며 스타링크 위성 24개를 배치했다.</desc>
+              <title id="numTitle">우주용 초소형 카메라 모듈 숫자 카드</title>
+              <desc id="numDesc">카메라 모듈은 500만 화소, 크기 가로 3.7cm 세로 2.7cm 높이 2.1cm, 무게 12g이며 영하 50도부터 영상 100도까지 견딘다.</desc>
               <rect width="720" height="400" fill="#ffffff"/>
-              <text x="24" y="34" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="900" fill="#15140f">스타십 16차 시험발사, 숫자로 보기</text>
+              <text x="24" y="34" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="900" fill="#15140f">지우개만 한 카메라 모듈, 숫자로 보기</text>
 
               <!-- 숫자 타일 4개 -->
               <g font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif">
                 <rect x="24" y="52" width="170" height="118" rx="10" fill="#eaf2fc" stroke="#c6d8f0" stroke-width="2"/>
-                <text x="42" y="110" font-size="40" font-weight="900" fill="#0b4ea2">22시간</text>
-                <text x="42" y="140" font-size="13.5" font-weight="700" fill="#3c382f">지구 궤도를 돈 시간</text>
+                <text x="42" y="110" font-size="40" font-weight="900" fill="#0b4ea2">500만</text>
+                <text x="42" y="138" font-size="13" font-weight="700" fill="#3c382f">화소 (사진을 이루는 점)</text>
 
                 <rect x="208" y="52" width="170" height="118" rx="10" fill="#f3effc" stroke="#d7caf3" stroke-width="2"/>
-                <text x="226" y="110" font-size="40" font-weight="900" fill="#4c2c92">14바퀴</text>
-                <text x="226" y="140" font-size="13.5" font-weight="700" fill="#3c382f">그동안 지구를 돈 횟수</text>
+                <text x="293" y="98" text-anchor="middle" font-size="22.5" font-weight="900" fill="#4c2c92">3.7×2.7×2.1</text>
+                <text x="293" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#3c382f">cm · 가로×세로×높이</text>
 
                 <rect x="24" y="184" width="170" height="118" rx="10" fill="#e9f5ed" stroke="#a5d2b6" stroke-width="2"/>
-                <text x="42" y="242" font-size="40" font-weight="900" fill="#15713a">24개</text>
-                <text x="42" y="272" font-size="13.5" font-weight="700" fill="#3c382f">올려 보낸 스타링크 위성</text>
+                <text x="42" y="242" font-size="40" font-weight="900" fill="#15713a">12g</text>
+                <text x="42" y="272" font-size="13.5" font-weight="700" fill="#3c382f">무게 (지우개만 한 크기)</text>
 
                 <rect x="208" y="184" width="170" height="118" rx="10" fill="#fff3ea" stroke="#f2c9ae" stroke-width="2"/>
-                <text x="226" y="242" font-size="40" font-weight="900" fill="#b33a0b">16차</text>
-                <text x="226" y="272" font-size="13.5" font-weight="700" fill="#3c382f">스타십 시험발사 횟수</text>
+                <text x="293" y="240" text-anchor="middle" font-size="26" font-weight="900" fill="#b33a0b">-50~100℃</text>
+                <text x="293" y="272" text-anchor="middle" font-size="13" font-weight="700" fill="#3c382f">견딜 수 있는 온도</text>
               </g>
 
-              <!-- 궤도 그림 -->
+              <!-- 카메라 크기 그림 -->
               <rect x="400" y="52" width="296" height="250" rx="14" fill="#0c1c3d"/>
-              <circle cx="548" cy="176" r="46" fill="#2f8ee5"/>
-              <path d="M528 162 q16 -10 30 0 q-5 14 -15 20 q-13 -4 -15 -20 z" fill="#54b86a"/>
-              <path d="M562 192 q12 2 18 12 q-12 5 -21 0 z" fill="#54b86a"/>
-              <ellipse cx="548" cy="176" rx="112" ry="70" fill="none" stroke="#8db3ee" stroke-width="2.5" stroke-dasharray="5 6"/>
-              <g fill="#ffd23f">
-                <circle cx="656" cy="176" r="4"/><circle cx="628" cy="104" r="3.5"/><circle cx="548" cy="76" r="4"/>
-                <circle cx="468" cy="104" r="3.5"/><circle cx="436" cy="176" r="4"/><circle cx="468" cy="248" r="3.5"/>
-                <circle cx="548" cy="276" r="4"/><circle cx="628" cy="248" r="3.5"/>
-              </g>
-              <text x="548" y="182" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="900" fill="#ffffff">지구</text>
-              <text x="548" y="326" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="800" fill="#3c382f">노란 점 = 스타링크 위성 24개</text>
+              <rect x="452" y="108" width="92" height="84" rx="12" fill="#dfe6ef" stroke="#9fb2cf" stroke-width="2.5"/>
+              <circle cx="498" cy="150" r="28" fill="#1b2a44" stroke="#c9dcff" stroke-width="2.5"/>
+              <circle cx="498" cy="150" r="15" fill="#2f8ee5"/>
+              <circle cx="490" cy="142" r="5" fill="#ffffff" opacity=".8"/>
+              <circle cx="462" cy="122" r="4" fill="#ffd23f"/>
+              <!-- 지우개 -->
+              <rect x="588" y="132" width="66" height="40" rx="8" fill="#f3a6b8" stroke="#c96a86" stroke-width="2"/>
+              <rect x="588" y="132" width="22" height="40" rx="8" fill="#7fb3ea" stroke="#4d86c4" stroke-width="2"/>
+              <text x="621" y="158" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="900" fill="#ffffff">지우개</text>
+              <text x="548" y="216" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13.5" font-weight="800" fill="#ffe28a">지우개만 한 카메라 모듈!</text>
+              <text x="548" y="238" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="600" fill="#c9dcff">가로 3.7cm · 세로 2.7cm · 높이 2.1cm</text>
+              <text x="548" y="264" text-anchor="middle" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="600" fill="#c9dcff">영하 50℃ ~ 영상 100℃ 시험 통과</text>
 
-              <text x="24" y="352" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="600" fill="#6d6659">2026년 12월 21일(현지시간) 발사 → 22시간 뒤 대기권 재진입 → 12월 22일 발사대 기계 팔이 포획</text>
-              <text x="24" y="376" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="600" fill="#6d6659">다음 시험발사는 2027년 1월 말, 미국 플로리다주 케네디 우주센터에서!</text>
+              <text x="24" y="352" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="600" fill="#6d6659">누리호 5차 발사체 → 초소형 위성 ‘율리시스’(가로 10 · 세로 20 · 높이 30cm) → 지구 촬영 성공</text>
+              <text x="24" y="376" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="600" fill="#6d6659">LG이노텍, 12월 23일 발표 · 앞으로 위성과 우주 탐사 로봇에도 활용!</text>
             </svg>
-            <figcaption>▲ 스타십 16차 시험발사의 핵심 숫자 4가지와 지구 궤도를 돈 모습을 그림으로 정리했어요.</figcaption>
+            <figcaption>▲ 지우개만 한 카메라 모듈의 핵심 숫자 4가지를 그림으로 정리했어요.</figcaption>
           </figure>
           <ul class="num-facts">
-            <li><b>22시간</b><span>스타십 본체가 지구 궤도를 돈 시간</span></li>
-            <li><b>14바퀴</b><span>그동안 지구 둘레를 돈 횟수</span></li>
-            <li><b>24개</b><span>궤도에 배치한 스타링크 위성 수</span></li>
-            <li><b>16차</b><span>스타십 시험발사 횟수. 다음은 2027년 1월 말 예정!</span></li>
+            <li><b>500만 화소</b><span>카메라 모듈의 화소 수</span></li>
+            <li><b>3.7×2.7×2.1cm</b><span>가로×세로×높이, 지우개만 한 크기</span></li>
+            <li><b>12g</b><span>카메라 모듈의 무게</span></li>
+            <li><b>-50~100℃</b><span>견뎌 낸 온도 변화의 범위</span></li>
           </ul>
         </div>
       </div>
@@ -1273,7 +1282,7 @@ button,input,textarea{font:inherit;color:inherit}
         <div class="sh-main">
           <span class="section-dot" style="background:var(--spt)" aria-hidden="true"></span>
           <span class="badge spt">스포츠·문화</span>
-          <h2 id="sportsTitle">밤하늘을 담은 그림 한 점</h2>
+          <h2 id="sportsTitle">쌍둥이자리 유성우, 폭포 위 하늘을 수놓다</h2>
         </div>
         <p>문화와 예술로 세상을 더 넓게 봐요.</p>
       </div>
@@ -1281,48 +1290,45 @@ button,input,textarea{font:inherit;color:inherit}
       <div class="story-grid">
         <article class="story-card cat-spt">
           <div class="kicker-row">
-            <span class="badge spt">문화 · 미술</span>
+            <span class="badge spt">문화 · 천체 사진</span>
             <span class="kicker">NASA 오늘의 천체 사진</span>
           </div>
-          <h3>별이 빛나는 밤 — 장프랑수아 밀레</h3>
-          <p class="story-dek">NASA ‘오늘의 천체 사진’이 고른 170여 년 전 밤하늘</p>
+          <h3>쌍둥이자리 유성우, 폭포 위에서 쏟아지다</h3>
+          <p class="story-dek">12월 14~15일 밤, 중국 윈난성 망위 폭포 위로 100개 넘는 별똥별이 한 장에!</p>
           <figure class="photo-figure">
-            <img class="news-photo" src="assets/culture-starry-night.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="별똥별이 길게 그어진 짙은 밤하늘 아래, 달빛에 비친 시골길이 나무와 수레 실루엣으로 이어지는 그림.">
-            <figcaption>▲ 별이 가득한 밤하늘 아래 시골길이 수평선의 나무와 수레로 이어지는 그림. 1850년 무렵 밀레가 그린 밤 풍경을 바탕으로 상상해 그린 일러스트예요. (상상 일러스트)</figcaption>
+            <img class="news-photo" src="assets/culture-geminid-waterfall.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="눈 덮인 산과 폭포가 있는 밤하늘에서 쌍둥이자리 부근을 중심으로 수많은 별똥별이 부챗살처럼 퍼져 나가는 모습. 왼쪽에 오리온자리, 하늘을 가로질러 은하수가 보인다.">
+            <figcaption>▲ 12월 14~15일 밤 중국 윈난성 망위 폭포 위로 쏟아진 쌍둥이자리 유성우를 상상해 그렸어요. (상상 일러스트)</figcaption>
           </figure>
           <div class="story-body">
-            <p>NASA의 <b>‘오늘의 천체 사진(APOD)’</b>이 12월 26일 사진으로, 프랑스 화가 <b>장프랑수아 밀레</b>가 1850년 무렵에 그린 유화 <b>‘별이 빛나는 밤(Starry Night)’</b>을 골랐어요.</p>
-            <p>그림에는 짙고 멋진 밤하늘이 가득해요. 하늘에는 <b>별똥별(유성)</b>이 길게 그어져 있고, 왼쪽에는 큰개자리의 아주 밝은 별 <b>‘시리우스’</b>가, 오른쪽에는 <b>오리온자리</b>의 허리띠와 검 부분이 반짝여요. 그림 아래에는 희미한 빛에 비친 시골길이 있고, 길은 수평선의 나무들과 수레 실루엣으로 이어지지요.</p>
-            <p>밀레는 프랑스 노르망디의 농가에서 자랐고, 시골 풍경과 농민의 삶을 즐겨 그렸어요. 바르비종으로 옮긴 뒤에 이 그림을 그렸는데, 그곳은 19세기 ‘빛의 도시’ 파리의 불빛에서 약 <b>30 km</b> 떨어진 곳이었어요. 그래서 그만큼 별이 잘 보였지요. 밀레는 동생에게 “밤이 얼마나 아름다운지 안다면… 그 고요함과 웅대함이 나를 압도할 정도”라고 편지를 썼답니다.</p>
+            <p>NASA의 <b>‘오늘의 천체 사진(APOD)’</b>이 12월 27일 사진으로, 중국 윈난성의 <b>망위 폭포(Mangyu Waterfall)</b> 위로 쏟아진 <b>쌍둥이자리 유성우</b>를 골랐어요.</p>
+            <p>이 사진은 12월 14일과 15일 밤에 걸쳐 여러 번 찍은 사진을 이어 붙여 만든 것으로, <b>100개가 넘는 별똥별</b>이 한 화면에 담겼어요. 별똥별들은 모두 쌍둥이자리의 밝은 별 <b>폴룩스</b>와 <b>카스토르</b> 근처, 하늘 위쪽 가운데의 한 점에서 뻗어 나오는 것처럼 보여요. 이 점을 <b>‘복사점’</b>이라고 해요.</p>
+            <p>사진 왼쪽 아래에는 <b>오리온자리</b>가 보이고, 우리 은하수의 희미한 띠가 화면을 가로질러요. 쌍둥이자리 유성우는 해마다 12월 중순에 찾아와요. 소행성 <b>‘3200 파에톤’</b>이 태양 둘레를 도는 길에서 떨어져 나온 모래알만 한 조각들이 지구 대기에서 타며 빛을 내는 것이지요.</p>
           </div>
           <ul class="mini-facts">
-            <li><b>화가</b> 장프랑수아 밀레 (프랑스)</li>
-            <li><b>시기</b> 1850년 무렵</li>
-            <li><b>선정</b> 2026.12.26 NASA APOD</li>
+            <li><b>촬영</b> 2026.12.14~15 밤</li>
+            <li><b>장소</b> 중국 윈난성 망위 폭포</li>
+            <li><b>관측</b> 100개 넘는 별똥별 · 복사점 쌍둥이자리</li>
           </ul>
+          <a class="src-link" href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/" target="_blank" rel="noopener noreferrer">원본 기사 보기 — NASA APOD (2026.12.27) →</a>
         </article>
 
         <article class="story-card cat-spt">
           <div class="kicker-row">
-            <span class="badge spt">문화 · 미술 이야기</span>
-            <span class="kicker">밀레와 반 고흐</span>
+            <span class="badge spt">문화 · 책</span>
+            <span class="kicker">역사동화 『슈샤인 보이』</span>
           </div>
-          <h3>밀레를 존경한 반 고흐도 ‘별이 빛나는 밤’을 그렸어요</h3>
-          <p class="story-dek">서로 다른 두 화가가 같은 밤하늘을 사랑했어요.</p>
+          <h3>전쟁은 아직 끝나지 않았다 — 『슈샤인 보이』</h3>
+          <p class="story-dek">가족을 잃은 소년 찬희의 이야기로 전하는 ‘평화의 소중함’</p>
           <div class="story-body">
-            <p>밀레의 그림을 사랑한 네덜란드 화가 <b>빈센트 반 고흐</b>는 훗날 <b>‘별이 빛나는 밤’</b>이라는 제목의 그림을 두 점이나 그렸어요. 시대도 나라도 다르지만, 밤하늘의 고요함과 웅대함에 마음을 빼앗긴 건 같았답니다.</p>
-            <p>그림 속 별자리도 찾아보세요.</p>
-            <ul>
-              <li><b>왼쪽의 아주 밝은 별</b> — 시리우스 (큰개자리)</li>
-              <li><b>오른쪽에 나란히 놓인 별 세 개</b> — 오리온자리의 허리띠</li>
-              <li><b>하늘을 가로지른 긴 줄</b> — 별똥별(유성)</li>
-            </ul>
+            <p>1950년 6월 25일, 북한의 남침으로 <b>6·25전쟁</b>이 시작됐어요. 갑작스러운 전쟁에 수많은 사람이 집을 떠나 피란길에 올랐고, 가족과 헤어진 어린이들도 있었지요. 책 <b>『슈샤인 보이』</b>는 전쟁으로 가족을 잃고 홀로 살아남은 소년 <b>찬희</b>의 이야기를 통해 전쟁의 참혹함과 평화의 소중함을 전하는 역사동화예요.</p>
+            <p>전쟁이 일어나자 찬희의 아버지는 어디론가 끌려가 돌아오지 않아요. 찬희는 엄마와 동생 분이의 손을 잡고 남쪽으로 피란을 떠나지만, 피란길에서 폭격을 당해 엄마를 잃고 동생과도 헤어지고 말지요. 홀로 남겨진 찬희는 대구까지 흘러가 <b>구두를 닦으며</b> 하루하루를 버텨요. 구두닦이를 뜻하는 ‘슈샤인 보이’가 된 거예요. 그러던 어느 날, 카메라를 도둑맞은 미군 <b>폴</b>을 만나게 되고, 국적이 다른 사람과 우정을 나누며 서로를 도와 살아가요.</p>
           </div>
           <ul class="mini-facts">
-            <li><b>시리우스</b> 큰개자리의 1등성</li>
-            <li><b>오리온자리</b> 겨울 밤하늘의 별자리</li>
-            <li><b>별똥별</b> 유성 · 우주 먼지가 대기에서 타며 빛나요</li>
+            <li><b>장르</b> 역사동화</li>
+            <li><b>주제</b> 전쟁 · 평화</li>
+            <li><b>지은 사람</b> 한태경 글 · 원유미 그림 · 북멘토</li>
           </ul>
+          <a class="src-link" href="https://kids.donga.com/news/articleView.html?idxno=170662" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 어린이동아 (2026.12.28) →</a>
         </article>
       </div>
     </section>
@@ -1335,7 +1341,7 @@ button,input,textarea{font:inherit;color:inherit}
         <div class="sh-main">
           <span class="section-dot" style="background:var(--his)" aria-hidden="true"></span>
           <span class="badge his">역사·상식</span>
-          <h2 id="historyTitle">12월 27일, 역사 속 한 컷</h2>
+          <h2 id="historyTitle">12월 28일, 역사 속 한 컷</h2>
         </div>
         <p>오늘과 같은 날, 세계에서는 어떤 일이 있었을까요?</p>
       </div>
@@ -1344,85 +1350,45 @@ button,input,textarea{font:inherit;color:inherit}
         <article class="history-main">
           <div class="kicker-row">
             <span class="badge his">역사 · 인물 한 컷</span>
-            <span class="kicker">1831년 12월 27일</span>
+            <span class="kicker">1895년 12월 28일</span>
           </div>
-          <h3>22살 다윈을 태운 비글호, 바다로 떠났다</h3>
-          <p class="story-dek">5년 동안 바다를 누빈 항해가 『종의 기원』의 씨앗이 되었어요.</p>
-          <figure class="art-figure">
-            <svg viewBox="0 0 720 250" role="img" aria-labelledby="histTitle histDesc">
-              <title id="histTitle">1831년 12월 27일 비글호의 출항</title>
-              <desc id="histDesc">별이 빛나는 이른 아침 바다 위로 돛을 올린 탐사선 비글호가 항구를 떠나고 있다.</desc>
-              <defs>
-                <linearGradient id="beagleSky" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#081229"/><stop offset="1" stop-color="#1b3a68"/>
-                </linearGradient>
-              </defs>
-              <rect width="720" height="250" fill="url(#beagleSky)"/>
-              <g fill="#ffffff" opacity=".9">
-                <circle cx="62" cy="42" r="2"/><circle cx="130" cy="76" r="1.5"/><circle cx="206" cy="34" r="1.8"/>
-                <circle cx="282" cy="64" r="1.4"/><circle cx="372" cy="30" r="1.7"/><circle cx="466" cy="70" r="1.5"/>
-                <circle cx="540" cy="40" r="1.8"/><circle cx="672" cy="88" r="1.6"/><circle cx="104" cy="118" r="1.3"/>
-                <circle cx="258" cy="104" r="1.3"/><circle cx="424" cy="98" r="1.4"/><circle cx="612" cy="120" r="1.3"/>
-              </g>
-              <!-- 달 -->
-              <circle cx="600" cy="56" r="26" fill="#f7e8ae"/>
-              <circle cx="590" cy="48" r="6" fill="#e9d58c" opacity=".7"/>
-              <!-- 바다 -->
-              <path d="M0 172 Q180 158 360 172 T720 168 L720 250 L0 250 Z" fill="#143865"/>
-              <path d="M20 214 q30 -8 60 0 M520 206 q30 -8 60 0 M300 232 q34 -8 68 0" stroke="#3f6ca0" stroke-width="3" fill="none" stroke-linecap="round"/>
-              <!-- 배: 비글호 -->
-              <g>
-                <!-- 돛 -->
-                <rect x="398" y="88" width="4" height="86" fill="#d7c9a5"/>
-                <rect x="444" y="70" width="4" height="104" fill="#d7c9a5"/>
-                <path d="M402 96 L404 150 L352 150 Z" fill="#f2ead4" stroke="#c9b88f" stroke-width="1.5"/>
-                <path d="M402 96 L448 140 L402 140 Z" fill="#f7f1df" stroke="#c9b88f" stroke-width="1.5"/>
-                <path d="M448 78 L450 150 L398 150 Z" fill="#f2ead4" stroke="#c9b88f" stroke-width="1.5"/>
-                <path d="M448 78 L496 144 L448 144 Z" fill="#fbf7ea" stroke="#c9b88f" stroke-width="1.5"/>
-                <!-- 깃발 -->
-                <path d="M446 70 L470 78 L446 86 Z" fill="#c11f25"/>
-                <!-- 선체 -->
-                <path d="M340 158 L520 158 L500 186 L360 186 Z" fill="#0a1222"/>
-                <path d="M340 158 L520 158" stroke="#3a5480" stroke-width="3"/>
-                <rect x="356" y="166" width="14" height="8" fill="#ffe28a"/>
-                <rect x="382" y="166" width="14" height="8" fill="#ffe28a"/>
-                <rect x="460" y="166" width="14" height="8" fill="#ffe28a"/>
-              </g>
-              <text x="22" y="34" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="900" fill="#fff7dc">1831년 12월 27일 · 영국 플리머스 항구</text>
-              <text x="22" y="232" font-family="Noto Sans KR, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="600" fill="#c9dcff">탐사선 비글호(HMS Beagle)와 22살의 찰스 다윈</text>
-            </svg>
-            <figcaption>▲ 1831년 12월 27일, 탐사선 비글호가 영국 플리머스를 출항했어요. 스무 살이 조금 넘은 찰스 다윈이 박물학자로 함께 탔지요.</figcaption>
+          <h3>‘보이지 않는 빛’ X선, 세상에 알려지다</h3>
+          <p class="story-dek">뢴트겐이 논문 발표… 바로 같은 날 파리에서는 세계 첫 유료 영화 상영!</p>
+          <figure class="photo-figure">
+            <img class="news-photo" src="assets/history-xray.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="실험실에서 한 손의 뼈가 보이는 X선 사진을 들어 올려 바라보는 수염 난 과학자. 책상 위에는 유리 진공관과 유도 코일이 놓여 있다.">
+            <figcaption>▲ 1895년 12월 28일, 뢴트겐이 X선 논문을 발표했어요. 손뼈가 찍힌 사진은 ‘보이지 않던 것’을 보여 준 첫 영상이었지요. (상상 일러스트)</figcaption>
           </figure>
           <div class="story-body">
-            <p>1831년 12월 27일, 영국 해군 탐사선 <b>‘비글호(HMS Beagle)’</b>가 영국 플리머스 항구에서 출항했어요. 배에는 1809년에 태어난, 스무 살이 조금 넘은 박물학자 <b>찰스 다윈</b>이 함께 타고 있었지요.</p>
-            <p>비글호는 남아메리카 해안을 비롯해 세계 곳곳을 약 <b>5년</b> 동안 누볐어요. 다윈은 항해하는 동안 화석, 동물, 식물을 관찰하고 수많은 표본을 모았지요.</p>
-            <p>섬마다 사는 새들의 부리가 조금씩 다르다는 사실을 눈여겨본 다윈은 20여 년 뒤 <b>『종의 기원』(1859)</b>에서 생물이 오랜 시간에 걸쳐 환경에 맞게 변해 왔다는 ‘진화론’을 발표했어요.</p>
+            <p>1895년 12월 28일, 독일의 물리학자 <b>빌헬름 콘라트 뢴트겐</b>이 뷔르츠부르크 대학의 물리·의학 학회에 <b>‘새로운 종류의 광선에 대하여’</b>라는 논문을 보내 <b>X선</b>을 세상에 알렸어요.</p>
+            <p>뢴트겐은 같은 해 11월 8일, 진공관 실험을 하다가 눈에 보이지 않는 빛이 멀리 떨어진 스크린을 빛나게 하는 것을 우연히 발견했어요. 이 광선이 무엇인지 알 수 없다는 뜻에서 <b>‘X선’</b>이라고 이름 붙였지요. 그는 며칠 뒤 아내의 손을 X선으로 찍었고, 뼈와 반지가 찍힌 사진이 만들어졌어요. 이 사진은 의학에서 X선이 쓰이기 시작하는 출발점이 되었답니다. 뢴트겐은 이 공로로 1901년 <b>첫 노벨 물리학상</b>을 받았어요.</p>
+            <p>바로 같은 날, 프랑스 파리의 그랑 카페에서는 <b>뤼미에르 형제</b>가 시네마토그래프로 처음으로 돈을 받고 <b>영화를 상영</b>했어요. ‘영화의 원년’으로 부르는 1895년의 마지막 주, 보이지 않는 것을 보여 주는 X선과 움직이는 그림을 담는 영화가 같은 날 세상에 모습을 드러낸 것이지요.</p>
           </div>
           <ul class="mini-facts">
-            <li><b>언제</b> 1831.12.27</li>
-            <li><b>누가</b> 22살 찰스 다윈과 비글호</li>
-            <li><b>결과</b> 『종의 기원』(1859)</li>
+            <li><b>언제</b> 1895.12.28</li>
+            <li><b>누가</b> 빌헬름 콘라트 뢴트겐</li>
+            <li><b>결과</b> X선 논문 발표 · 1901년 첫 노벨 물리학상</li>
           </ul>
+          <a class="src-link" href="https://ko.wikipedia.org/wiki/%EB%B9%8C%ED%97%AC%EB%A6%84_%EC%BD%98%EB%9D%BC%ED%8A%B8_%EB%A2%B4%ED%8A%B8%EA%B2%90" target="_blank" rel="noopener noreferrer">참고 사실 확인 — 위키백과 · 대한영상의학회 →</a>
         </article>
 
         <aside class="timeline-box" aria-label="오늘의 역사 달력">
           <h3>오늘의 역사 달력</h3>
-          <p>12월 27일, 잊지 말아야 할 세 장면</p>
+          <p>12월 28일, 잊지 말아야 할 세 장면</p>
           <ol class="timeline">
             <li>
-              <span class="tl-date">1822년 12월 27일</span>
-              <h4>루이 파스퇴르 출생</h4>
-              <p>프랑스의 화학자·미생물학자. 우유 같은 음료를 오래 보관하는 ‘저온살균법’과 광견병 백신을 만들었어요.</p>
+              <span class="tl-date">1612년 12월 28일</span>
+              <h4>갈릴레오, 해왕성을 처음 관측</h4>
+              <p>갈릴레오 갈릴레이가 해왕성을 관측했지만, 움직이지 않는 별로 잘못 기록했어요. 행성으로 밝혀진 건 1846년이에요.</p>
             </li>
             <li>
-              <span class="tl-date">1831년 12월 27일</span>
-              <h4>비글호 출항</h4>
-              <p>찰스 다윈을 태우고 영국 플리머스를 떠난 탐사 항해. 세계 곳곳을 약 5년 동안 누볐어요.</p>
+              <span class="tl-date">1895년 12월 28일</span>
+              <h4>뢴트겐, X선 논문 발표</h4>
+              <p>뢴트겐이 ‘새로운 종류의 광선에 대하여’라는 논문을 발표하며 X선을 세상에 알렸어요. 같은 날 파리에서는 첫 유료 영화 상영이 열렸지요.</p>
             </li>
             <li>
-              <span class="tl-date">1945년 12월 27일</span>
-              <h4>IMF·세계은행 공식 출범</h4>
-              <p>브레튼우즈 협정을 맺은 29개국이 협정을 비준하면서 국제통화기금(IMF)과 세계은행이 문을 열었어요.</p>
+              <span class="tl-date">1973년 12월 28일</span>
+              <h4>미국, ‘멸종위기종법’ 서명</h4>
+              <p>닉슨 미국 대통령이 멸종 위기에 처한 동식물을 보호하는 「멸종위기종법」에 서명했어요. 미국의 상징인 흰머리수리도 이 법으로 지켜졌답니다.</p>
             </li>
           </ol>
         </aside>
@@ -1437,50 +1403,49 @@ button,input,textarea{font:inherit;color:inherit}
         <div class="sh-main">
           <span class="section-dot" style="background:var(--it)" aria-hidden="true"></span>
           <span class="badge it">IT·생활·건강</span>
-          <h2 id="itTitle">스스로 지키는 게임 습관</h2>
+          <h2 id="itTitle">AI가 AI를 만든다? 새해 달라지는 디지털</h2>
         </div>
-        <p>게임 시간 관리와 가족과의 약속, 생활 속 팁을 챙겨요.</p>
+        <p>인공지능과 디지털 문화, 생활 속 팁을 챙겨요.</p>
       </div>
 
       <div class="story-grid">
         <article class="story-card cat-it">
           <div class="kicker-row">
-            <span class="badge it">디지털 습관</span>
-            <span class="kicker">게임 시간 관리</span>
+            <span class="badge it">인공지능 · AI</span>
+            <span class="kicker">내년 여름?</span>
           </div>
-          <h3>게임 시간, 스스로 지키는 3가지 약속</h3>
-          <p class="story-dek">타이머와 작은 약속이 게임을 더 즐겁게 만들어요.</p>
+          <h3>AI가 더 똑똑한 AI를 만든다? 내년 여름 현실화 가능성</h3>
+          <p class="story-dek">앤스로픽, ‘재귀적 자기 개선’ 전망… 사람의 안전 점검도 함께 중요해져요.</p>
           <div class="story-body">
-            <ul>
-              <li><b>① 게임을 켜기 전에 타이머부터 켜요.</b> ‘30분’처럼 오늘 할 시간을 가족과 정하고, 타이머가 울리면 한 판을 끝내고 멈춰요.</li>
-              <li><b>② 20분 게임하면 20초 동안 먼 곳을 봐요.</b> 20피트(약 6m)만큼 먼 곳을 바라보는 ‘20-20-20 규칙’은 미국 질병통제예방센터(CDC)와 미국 국립안연구소(NEI)가 권하는 눈 쉬기 방법이에요. 12월 26일 호 게임 정보 코너에서도 소개했지요.</li>
-              <li><b>③ 오늘 할 일을 끝내고 게임을 해요.</b> 숙제·독서·정리처럼 해야 할 일을 끝낸 뒤의 게임 시간은 더 뿌듯하고 즐거워요.</li>
-            </ul>
+            <p>인공지능(AI)이 복잡한 수학 문제를 풀고, 새로운 프로그램을 개발하고, 질병 연구를 돕는 시대예요. 영국 파이낸셜타임스(FT)는 22일(현지시간) <b>앤스로픽</b>이 이르면 내년 여름 AI가 사람의 개입을 최소화한 채 <b>자신보다 더 뛰어난 AI</b>를 개발할 수 있을 것으로 전망했다고 보도했어요. 앤스로픽은 대화형 AI <b>‘클로드’</b>를 개발한 미국 기업이에요.</p>
+            <p>AI가 스스로 연구하고 성능을 높여 더 뛰어난 AI를 만들고, 새로 만들어진 AI가 다시 더 똑똑한 AI를 개발하는 과정을 반복하는 기술을 <b>‘재귀적 자기 개선(RSI)’</b>이라고 해요. 앤스로픽에서 사람의 감독 아래 클로드가 주도하는 AI 연구개발 업무는 올해 3월 약 1%에서 최근 <b>51%</b>로 늘었고, 클로드가 참여하는 연구개발 업무는 90%를 넘었어요.</p>
+            <p>문제는 AI의 발전 속도가 너무 빠르면 사람이 AI를 제대로 이해하거나 통제하기 어려워질 수 있다는 점이에요. 앤스로픽은 새 AI 모델을 개발한 뒤 더 강력한 AI를 만드는 연구에 곧바로 투입하지 못하게 하는 <b>‘속도 제한’</b>을 제안했어요. 신규 모델의 학습을 마친 뒤 더 뛰어난 AI를 개발하는 연구에 쓰기까지 <b>14일</b>을 기다리는 방식을 시험하기도 했지요. 기술을 발전시키는 능력만큼이나 <b>안전하게 사용하는 지혜</b>가 중요해지고 있어요.</p>
           </div>
           <ul class="mini-facts">
-            <li><b>정하기</b> 시작 전에 끝낼 시간</li>
-            <li><b>타이머</b> 울리면 한 판 끝내고 멈춤</li>
-            <li><b>20-20-20</b> 20분마다 20초 먼 곳 보기</li>
+            <li><b>전망</b> 이르면 내년 여름</li>
+            <li><b>연구개발 참여</b> 1% → 51%</li>
+            <li><b>제안</b> ‘속도 제한’ 14일 기다리기</li>
           </ul>
+          <a class="src-link" href="https://kids.donga.com/news/articleView.html?idxno=170659" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 어린이동아 (2026.12.28) →</a>
         </article>
 
         <article class="story-card cat-it">
           <div class="kicker-row">
-            <span class="badge it">가족과 함께</span>
-            <span class="kicker">2026 게임이용자 패널 연구</span>
+            <span class="badge it">디지털 문화</span>
+            <span class="kicker">국립고궁박물관</span>
           </div>
-          <h3>부모님이 존중해 주면 게임 습관도 좋아져요</h3>
-          <p class="story-dek">연구가 찾아낸 부모님의 역할, 함께 시간표를 만들어 봐요.</p>
+          <h3>VR로 궁궐 누비고 게임까지 — ‘디지털고궁’ 새 단장</h3>
+          <p class="story-dek">경복궁 근정전·창덕궁 후원·덕수궁 석조전을 온라인에서 VR로 둘러봐요.</p>
           <div class="story-body">
-            <p>이번 연구에서는 부모가 자녀의 생각과 감정을 <b>존중하고 지지할수록</b> 자녀의 게임 시간 조절 능력과 <b>게임 문해력</b>이 높은 경향을 보였어요.</p>
-            <p>게임 문해력은 게임을 올바르게 이해하고 활용하는 능력이에요. 게임 안의 규칙과 정보를 잘 파악하고, 무엇이 나에게 좋은지 스스로 판단하며 건강하게 즐기는 힘이지요.</p>
-            <p>그래서 가족회의에서 게임 시간표를 함께 만들고, “왜 그렇게 정했는지” 서로 이야기해 보는 것이 좋아요. 내가 스스로 정한 약속일수록 지키기가 더 쉽답니다.</p>
+            <p>조선 시대 왕이 신하들과 나랏일을 논의하던 경복궁 <b>근정전</b> 등 궁궐 공간을 온라인에서 <b>가상현실(VR)</b>로 둘러보고 왕실 유물을 게임으로 만날 수 있게 됐어요. 국립고궁박물관은 소장 유물과 연구 성과를 소개하는 온라인 플랫폼 <b>‘디지털고궁’</b>을 새 단장해 공개했어요.</p>
+            <p>새 플랫폼은 ‘유물을 만나다’, ‘고궁을 즐기다’, ‘왕실을 배우다’, ‘궁궐을 탐험하다’ 4개 주제에 <b>12종의 콘텐츠</b>로 구성됐어요. ‘유물을 만나다’에서는 정조의 화성 행차를 담은 영상을 감상하고, ‘궁궐을 탐험하다’에서는 근정전과 창덕궁 후원, 서양식 건축 양식으로 지은 덕수궁 <b>석조전</b>을 VR로 둘러볼 수 있어요. ‘고궁을 즐기다’에서는 왕실 보자기 퍼즐과 다른 그림 찾기 게임을 즐길 수 있답니다.</p>
           </div>
           <ul class="mini-facts">
-            <li><b>존중</b> 생각과 감정을 들어 주기</li>
-            <li><b>지지</b> “해 볼 수 있어!” 응원하기</li>
-            <li><b>함께</b> 가족회의로 시간표 정하기</li>
+            <li><b>플랫폼</b> 디지털고궁</li>
+            <li><b>구성</b> 4개 주제 · 12종 콘텐츠</li>
+            <li><b>VR</b> 근정전 · 창덕궁 후원 · 덕수궁 석조전</li>
           </ul>
+          <a class="src-link" href="https://www.kidshankook.kr/news/articleView.html?idxno=19191" target="_blank" rel="noopener noreferrer">원본 기사 보기 — 소년한국일보 (2026.12.28) →</a>
         </article>
       </div>
     </section>
@@ -1502,69 +1467,70 @@ button,input,textarea{font:inherit;color:inherit}
         <section id="english" class="english-card cat-lang" aria-labelledby="englishTitle">
           <div class="english-head">
             <span class="badge lang" id="englishTitle">오늘의 영어 한 마디</span>
-            <span class="en-no">No. 13 · 12월 넷째 주 일요일</span>
+            <span class="en-no">No. 14 · 12월 마지막 주 월요일</span>
           </div>
 
           <div class="english-grid">
             <div>
-              <p class="phrase" style="font-size:clamp(34px,4.4vw,52px)">Reuse it<span class="bang">!</span></p>
-              <p class="pron">[리유즈 잇]<span class="ipa">/ˌriːˈjuːz ɪt/</span></p>
+              <p class="phrase" style="font-size:clamp(34px,4.4vw,52px)">Stick to it<span class="bang">!</span></p>
+              <p class="pron">[스틱 투 잇]<span class="ipa">/stɪk tuː ɪt/</span></p>
             </div>
 
             <div>
               <dl class="word-rows">
                 <div>
                   <dt>뜻</dt>
-                  <dd><b>그거 다시 써!</b> (다시 사용하다)</dd>
+                  <dd><b>그거 꾸준히 해!</b> (끝까지 해 내!)</dd>
                 </div>
                 <div>
                   <dt>해석</dt>
-                  <dd>reuse는 re(다시)와 use(쓰다)가 합쳐진 말이에요. 쓴 물건을 버리지 않고 다시 쓰자고 할 때 “Reuse it!”이라고 말해요. 스페이스X의 로켓처럼 큰 물건을 여러 번 다시 쓰면 자원과 비용을 아낄 수 있답니다.</dd>
+                  <dd>stick은 ‘달라붙다’라는 뜻이에요. stick to는 ‘무엇을 포기하지 않고 계속하다’라는 의미예요. 새해 계획을 세웠을 때 “Stick to it!”이라고 하면 “그거 꾸준히 해!”라는 응원이 된답니다.</dd>
                 </div>
               </dl>
 
               <div class="dialogue" aria-label="오늘의 영어 대화">
-                <p><span class="who" aria-hidden="true">A</span><span class="en">Don’t throw that bottle away. <mark>Reuse it!</mark></span><span class="tr">그 병 버리지 마. 다시 써!</span></p>
-                <p><span class="who" aria-hidden="true">B</span><span class="en">Good idea! I can put my pens in it.</span><span class="tr">좋은 생각이야! 내 연필을 담으면 되겠다.</span></p>
+                <p><span class="who" aria-hidden="true">A</span><span class="en">I made a winter break plan. I’ll read every morning.</span><span class="tr">겨울방학 계획표를 짰어. 매일 아침 책을 읽을 거야.</span></p>
+                <p><span class="who" aria-hidden="true">B</span><span class="en">Great! <mark>Stick to it!</mark></span><span class="tr">좋았어! 그거 꾸준히 해!</span></p>
               </div>
 
-              <p class="word-tip">🔤 오늘의 단어 · <b>reuse</b> 다시 쓰다 / <b>throw away</b> 버리다 / <b>bottle</b> 병</p>
+              <p class="word-tip">🔤 오늘의 단어 · <b>stick to</b> ~을 꾸준히 하다 / <b>plan</b> 계획 / <b>every morning</b> 매일 아침</p>
             </div>
           </div>
         </section>
 
         <aside class="idiom-card cat-lang" aria-labelledby="idiomTitle">
           <h3 id="idiomTitle">오늘의 사자성어 · 속담</h3>
-          <p class="idiom-hanja">一擧兩得</p>
-          <p class="idiom-korean">일거양득</p>
-          <p class="idiom-meaning">한 가지 일로 두 가지 이득을 얻는다</p>
-          <p>스페이스X의 ‘더블 캐치’처럼 한 번에 우주선의 1단과 2단을 모두 받아내면, 거둬들이는 수고와 비용을 한꺼번에 아낄 수 있어요. 한 가지 행동으로 두 가지 좋은 결과를 얻을 때 쓰는 말이에요.</p>
-          <p class="proverb"><b>속담 · “티끌 모아 태산”</b>작은 절약이 쌓이고 쌓이면 큰 보물이 된다는 뜻이에요. 로켓을 다시 쓰는 일도 작은 아낌을 모아 큰 비용을 줄이는 일이지요.</p>
+          <p class="idiom-hanja">有始有終</p>
+          <p class="idiom-korean">유시유종</p>
+          <p class="idiom-meaning">시작이 있으면 끝도 있다 — 시작한 일은 끝까지 해 낸다</p>
+          <p>겨울방학 계획표를 세웠다면 ‘유시유종’의 마음가짐으로 끝까지 실천해 봐요. 처음엔 하루에 할 일 3가지만 적어도 충분해요. 할 일 목록을 잘 보이는 곳에 붙여 두고, 잘한 점과 아쉬운 점을 돌아보며 다음 날 계획을 고쳐 나가면 돼요.</p>
+          <p class="proverb"><b>속담 · “시작이 반이다”</b>첫걸음을 떼면 일의 절반은 이룬 것과 같다는 뜻이에요. 오늘 계획표에 첫 줄을 적는 것이 바로 반을 이룬 거예요!</p>
         </aside>
       </div>
     </section>
 
     <hr class="rule">
 
-    <!-- ═══════════ 🏆 일요일 주간 복습 퀴즈 ═══════════ -->
+    <!-- ═══════════ 🏆 오늘의 퀴즈 ═══════════ -->
     <section id="quiz" class="quiz-section" aria-labelledby="quizTitle">
       <div class="quiz-head">
-        <h2 class="quiz-title" id="quizTitle"><span class="pen" aria-hidden="true">🏆</span>일요일 주간 복습 — 가족과 함께 맞혀 보기</h2>
-        <p class="quiz-sub">이번 주 <b>12월 26일 호</b>와 오늘 <b>12월 27일 호</b>의 기사에서 낸 <b>복습 문제 5개</b>예요. 답을 고르고 <b>[복습 답 고르기]</b>를 누르면 내가 고른 답이 정리돼요. <b>정답과 해설은 화면에 나오지 않아요.</b> 기사를 다시 읽으며 가족과 함께 맞혀 보고, 생각해 보기도 한 줄 적어 보세요!</p>
+        <h2 class="quiz-title" id="quizTitle"><span class="pen" aria-hidden="true">🏆</span>오늘의 퀴즈 — 가족과 함께 맞혀 보기</h2>
+        <p class="quiz-sub">오늘 <b>12월 28일 호</b> 기사에서 낸 <b>퀴즈 5개</b>예요. 답을 고르고 <b>[답 고르기]</b>를 누르면 내가 고른 답이 정리돼요. <b>정답과 해설은 화면에 나오지 않아요.</b> 기사를 다시 읽으며 가족과 함께 맞혀 보고, 생각해 보기도 한 줄 적어 보세요!</p>
         <div class="quiz-chips" aria-hidden="true">
-          <span class="cat-sci" style="background:var(--sci-bg);color:var(--sci);border-color:var(--sci-line)">과학·우주 3</span>
-          <span class="cat-it" style="background:var(--it-bg);color:var(--it);border-color:var(--it-line)">동물·과학 1</span>
+          <span class="cat-soc" style="background:var(--soc-bg);color:var(--soc);border-color:var(--soc-line)">사회·경제 1</span>
+          <span class="cat-sci" style="background:var(--sci-bg);color:var(--sci);border-color:var(--sci-line)">과학·우주 2</span>
+          <span class="cat-spt" style="background:var(--spt-bg);color:var(--spt);border-color:var(--spt-line)">문화 1</span>
           <span class="cat-his" style="background:var(--his-bg);color:var(--his);border-color:var(--his-line)">역사·상식 1</span>
-          <span class="cat-spt" style="background:var(--spt-bg);color:var(--spt);border-color:var(--spt-line)">12/26 복습</span>
-          <span class="cat-lang" style="background:var(--lang-bg);color:var(--lang);border-color:var(--lang-line)">12/27 복습</span>
+          <span class="cat-lang" style="background:var(--lang-bg);color:var(--lang);border-color:var(--lang-line)">오늘 복습</span>
         </div>
       </div>
 
-      <div class="review-map" aria-label="이번 주 복습 지도">
-        <span class="review-badge">🗺️ 이번 주 복습 지도</span>
+      <div class="review-map" aria-label="오늘의 기사 지도">
+        <span class="review-badge">🗺️ 오늘의 기사 지도</span>
         <ul>
-          <li><b>12월 26일 호(제360호)</b> — 겨울 감기 예방, 제임스 웹 우주망원경, 눈 결정은 왜 육각형일까, 컬링, 박싱 데이, 트렌턴 전투, 한파특보, Bundle up!</li>
-          <li><b>12월 27일 호(제361호)</b> — 게임 시간 스스로 조절, 스페이스X ‘더블 캐치’, 동물의 기쁨 소리, 허블이 본 행성 대기, 밀레의 ‘별이 빛나는 밤’, 비글호 출항</li>
+          <li><b>사회·경제</b> — 겨울방학 알찬 계획표, 국회의원의 특권, 한국–쿠바 첫 대사관</li>
+          <li><b>과학·우주</b> — 지우개만 한 우주 카메라, 초소형 위성 율리시스, 올해의 10대 과학기술 뉴스</li>
+          <li><b>문화·역사·IT</b> — 쌍둥이자리 유성우, 1895년 X선과 첫 영화 상영, AI가 AI를 만든다?</li>
         </ul>
       </div>
 
@@ -1578,33 +1544,33 @@ button,input,textarea{font:inherit;color:inherit}
         </div>
 
         <!-- Q1 -->
-        <fieldset class="question q1 cat-sci" data-qid="q1">
+        <fieldset class="question q1 cat-soc" data-qid="q1">
           <legend>
             <span class="q-line">
               <span class="q-no" aria-hidden="true">1</span>
               <span class="q-type">객관식</span>
-              <span class="q-subj">과학·우주 · 12/26 복습</span>
+              <span class="q-subj">사회·경제 · 오늘</span>
               <span class="q-pts">1점</span>
             </span>
-            <span class="q-text">제임스 웹 우주망원경이 우주를 관측하는 곳은 어디일까요?</span>
+            <span class="q-text">겨울방학 공부 계획을 세울 때, 오늘 기사에서 권한 방법은 무엇일까요?</span>
           </legend>
           <div class="options">
             <label class="option">
               <input type="radio" name="q1" value="1">
               <span class="mark" aria-hidden="true">①</span>
-              <span class="opt-text">지구에서 약 150만 km 떨어진 L2 지점</span>
+              <span class="opt-text">‘수학 2시간’처럼 공부 시간을 길게 정한다</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q1" value="2">
               <span class="mark" aria-hidden="true">②</span>
-              <span class="opt-text">달 뒷면</span>
+              <span class="opt-text">‘하루에 수학 문제 5개 풀기’처럼 분량으로 정한다</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q1" value="3">
               <span class="mark" aria-hidden="true">③</span>
-              <span class="opt-text">화성 궤도</span>
+              <span class="opt-text">방학 첫날부터 하루 10시간씩 공부한다</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
           </div>
@@ -1617,10 +1583,10 @@ button,input,textarea{font:inherit;color:inherit}
             <span class="q-line">
               <span class="q-no" aria-hidden="true">2</span>
               <span class="q-type">OX</span>
-              <span class="q-subj">과학·우주 · 12/26 복습</span>
+              <span class="q-subj">과학·우주 · 오늘</span>
               <span class="q-pts">1점</span>
             </span>
-            <span class="q-text">눈 결정의 기본 뼈대는 육각형이다.</span>
+            <span class="q-text">LG이노텍이 만든 우주용 카메라 모듈의 무게는 12g이다.</span>
           </legend>
           <div class="options ox-options">
             <label class="option ox-option">
@@ -1645,28 +1611,28 @@ button,input,textarea{font:inherit;color:inherit}
             <span class="q-line">
               <span class="q-no" aria-hidden="true">3</span>
               <span class="q-type">객관식</span>
-              <span class="q-subj">과학·우주 · 12/27</span>
+              <span class="q-subj">과학·우주 · 오늘</span>
               <span class="q-pts">1점</span>
             </span>
-            <span class="q-text">스페이스X가 ‘더블 캐치’로 거둬들인 것은 무엇일까요?</span>
+            <span class="q-text">이 카메라가 실려 우주에서 지구를 촬영한 초소형 위성의 이름은 무엇일까요?</span>
           </legend>
           <div class="options">
             <label class="option">
               <input type="radio" name="q3" value="1">
               <span class="mark" aria-hidden="true">①</span>
-              <span class="opt-text">우주선의 1단(부스터)과 2단(본체)</span>
+              <span class="opt-text">누리호</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q3" value="2">
               <span class="mark" aria-hidden="true">②</span>
-              <span class="opt-text">인공위성</span>
+              <span class="opt-text">라이보2</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q3" value="3">
               <span class="mark" aria-hidden="true">③</span>
-              <span class="opt-text">로봇 탐사선</span>
+              <span class="opt-text">율리시스</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
           </div>
@@ -1674,33 +1640,33 @@ button,input,textarea{font:inherit;color:inherit}
         </fieldset>
 
         <!-- Q4 -->
-        <fieldset class="question cat-it" data-qid="q4">
+        <fieldset class="question cat-spt" data-qid="q4">
           <legend>
             <span class="q-line">
               <span class="q-no" aria-hidden="true">4</span>
               <span class="q-type">객관식</span>
-              <span class="q-subj">동물·과학 · 12/27</span>
+              <span class="q-subj">문화 · 오늘</span>
               <span class="q-pts">1점</span>
             </span>
-            <span class="q-text">연구에서 웃음소리를 ‘놀이할 때만’ 낸 동물은 무엇일까요?</span>
+            <span class="q-text">NASA ‘오늘의 천체 사진’(12월 27일)에 담긴 유성우는 어느 별자리에서 쏟아지나요?</span>
           </legend>
           <div class="options">
             <label class="option">
               <input type="radio" name="q4" value="1">
               <span class="mark" aria-hidden="true">①</span>
-              <span class="opt-text">침팬지</span>
+              <span class="opt-text">쌍둥이자리</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q4" value="2">
               <span class="mark" aria-hidden="true">②</span>
-              <span class="opt-text">큰돌고래</span>
+              <span class="opt-text">사자자리</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
             <label class="option">
               <input type="radio" name="q4" value="3">
               <span class="mark" aria-hidden="true">③</span>
-              <span class="opt-text">케아 앵무새</span>
+              <span class="opt-text">오리온자리</span>
               <span class="opt-flag" aria-hidden="true"></span>
             </label>
           </div>
@@ -1713,10 +1679,10 @@ button,input,textarea{font:inherit;color:inherit}
             <span class="q-line">
               <span class="q-no" aria-hidden="true">5</span>
               <span class="q-type">OX</span>
-              <span class="q-subj">역사·상식 · 12/27</span>
+              <span class="q-subj">역사·상식 · 오늘</span>
               <span class="q-pts">1점</span>
             </span>
-            <span class="q-text">1831년 12월 27일, 찰스 다윈을 태운 ‘비글호’가 영국 플리머스를 떠났다.</span>
+            <span class="q-text">1895년 12월 28일, 파리 그랑 카페에서 첫 유료 영화를 상영한 사람은 뢴트겐이다.</span>
           </legend>
           <div class="options ox-options">
             <label class="option ox-option">
@@ -1744,22 +1710,22 @@ button,input,textarea{font:inherit;color:inherit}
               <span class="q-subj">생각 넓히기</span>
               <span class="q-pts">점수 없음</span>
             </div>
-            <p class="q-text">이번 주 신문에서 가장 기억에 남는 뉴스 하나를 골라, 가족에게 한 줄로 소개해 보세요.</p>
+            <p class="q-text">겨울방학 동안 꼭 해 보고 싶은 일 하나와 그 이유를 한 줄로 써 보세요.</p>
           </div>
           <div class="essay-body">
-            <textarea class="essay-input" id="essay" name="essay" rows="2" maxlength="200" placeholder="예) 스페이스X가 우주선 1단과 2단을 모두 받아낸 ‘더블 캐치’가 멋져서" aria-label="생각해 보기 서술형 답변" aria-describedby="essayHelp"></textarea>
+            <textarea class="essay-input" id="essay" name="essay" rows="2" maxlength="200" placeholder="예) 겨울방학에 도서관에서 책을 10권 읽어 보고 싶어서" aria-label="생각해 보기 서술형 답변" aria-describedby="essayHelp"></textarea>
             <div class="essay-meta">
               <span id="essayHelp">점수에는 들어가지 않아요. 부모님께 그대로 전해져요.</span>
               <span id="essayCount">0 / 200자</span>
             </div>
-            <p class="essay-note" id="essayNote" role="status">생각해 보기를 아직 안 썼어요. 한 줄 써 보면 좋아요! 그래도 이대로 보내려면 <b>[복습 답 고르기]</b>를 한 번 더 눌러 주세요.</p>
+            <p class="essay-note" id="essayNote" role="status">생각해 보기를 아직 안 썼어요. 한 줄 써 보면 좋아요! 그래도 이대로 보내려면 <b>[답 고르기]</b>를 한 번 더 눌러 주세요.</p>
           </div>
         </div>
 
         <p class="form-note" id="formNote" role="alert"></p>
 
         <div class="quiz-actions">
-          <button type="submit" class="btn btn-primary" id="submitBtn">복습 답 고르기</button>
+          <button type="submit" class="btn btn-primary" id="submitBtn">답 고르기</button>
           <button type="button" class="btn btn-ghost" id="resetBtn" hidden>다시 풀기</button>
         </div>
       </form>
@@ -1767,7 +1733,7 @@ button,input,textarea{font:inherit;color:inherit}
       <!-- 복습 기록 결과 -->
       <section class="result-card" id="resultCard" aria-labelledby="resultMsg" tabindex="-1">
         <div class="result-top">
-          <div class="result-score" id="resultScore" aria-hidden="true">복습<small>완료</small></div>
+          <div class="result-score" id="resultScore" aria-hidden="true">퀴즈<small>완료</small></div>
           <div class="result-info">
             <p class="result-msg" id="resultMsg">가족과 함께 정답을 확인해 보세요!</p>
             <p class="result-lead" id="resultLead"></p>
@@ -1787,7 +1753,7 @@ button,input,textarea{font:inherit;color:inherit}
     <section id="game" class="game-section" aria-labelledby="gameTitle">
       <div class="game-head">
         <h2 class="game-title" id="gameTitle"><span class="g-emoji" aria-hidden="true">🎮</span>게임 정보 &amp; 😄 오늘의 아재개그</h2>
-        <p class="game-sub">일요일에는 <b>이번 주 게임 소식을 다시 보고, 오늘의 아재개그</b>로 한 번 웃어 봐요. 어제 <b>12월 26일 호</b>의 게임 정보는 호 아카이브에 그대로 보관돼 있어요.</p>
+        <p class="game-sub">월요일 아침, <b>오늘의 아재개그</b>로 한 번 웃고 시작해요. 지난 주 <b>12월 26일 호</b>의 게임 정보는 호 아카이브에 그대로 보관돼 있어요.</p>
         <div class="game-chips" aria-hidden="true">
           <span class="gc-pogo">😄 아재개그</span>
           <span class="gc-mc">지난 호 게임 소식</span>
@@ -1803,16 +1769,16 @@ button,input,textarea{font:inherit;color:inherit}
             <span class="game-badge">😄 오늘의 아재개그</span>
             <span class="game-kicker">가족과 함께 ‘하하’</span>
           </div>
-          <h3>세상에서 가장 뜨거운 과일은?</h3>
-          <p class="game-dek">Q. 세상에서 가장 뜨거운 과일은 무엇일까요?</p>
-          <p class="joke-a">A. 천도복숭아! 🍑🔥</p>
-          <p class="g-body">복숭아 이름에 들어 있는 <b>‘천(千) 도(度)’</b>를 숫자로 읽으면 <b>1,000도</b>! 정말 1,000도로 뜨겁다는 뜻이 아니라, 말장난이에요. 여름에 먹는 달콤한 복숭아를 떠올리며 크게 한 번 웃어 보세요.</p>
+          <h3>세상에서 가장 추운 바다는?</h3>
+          <p class="game-dek">Q. 세상에서 가장 추운 바다는 어디일까요?</p>
+          <p class="joke-a">A. 썰렁해! 🥶🌊</p>
+          <p class="g-body">‘썰렁하다’는 갑자기 추워지거나 분위기가 조용해질 때 쓰는 말이에요. 바다 이름에 ‘-해’가 붙으면 ‘썰렁해’가 되어, ‘추운 바다’라는 말장난이 되는 거지요. 겨울 아침, 한 번 크게 웃어 보세요.</p>
           <ul class="game-facts">
-            <li>Q. 가장 뜨거운 과일?</li>
-            <li>A. 천도복숭아</li>
-            <li>천(千) 도(度) = 1,000도</li>
+            <li>Q. 가장 추운 바다?</li>
+            <li>A. 썰렁해</li>
+            <li>썰렁하다 = 갑자기 추워지다</li>
           </ul>
-          <p class="game-src">아재개그: 주니어 오늘 신문 편집국 (2026.12.27)</p>
+          <p class="game-src">아재개그: 주니어 오늘 신문 편집국 (2026.12.28)</p>
         </article>
 
         <!-- 지난 호 게임 소식 -->
@@ -1821,8 +1787,8 @@ button,input,textarea{font:inherit;color:inherit}
             <span class="game-badge">지난 호 게임 소식</span>
             <span class="game-kicker">12월 26일 호 · 제360호</span>
           </div>
-          <h3>이번 주 게임 소식, 지난 호에서 다시 보기</h3>
-          <p class="game-dek">어제 신문의 게임 정보 코너는 호 아카이브에 그대로 있어요.</p>
+          <h3>지난 주 게임 소식, 호 아카이브에서 다시 보기</h3>
+          <p class="game-dek">12월 26일 호의 게임 정보 코너는 호 아카이브에 그대로 있어요.</p>
           <ul class="game-archive-list">
             <li><b>포켓몬고</b> — 12/26 하루 한정 ‘칭칭 해츨링 데이’(오전 11시~오후 5시), 2km 알에서 칭칭만.</li>
             <li><b>마인크래프트</b> — 12/8 대형 업데이트 ‘The Deep Freeze’, 얼음 동굴과 새 몹 frostbite.</li>
@@ -1830,24 +1796,24 @@ button,input,textarea{font:inherit;color:inherit}
             <li><b>닌텐도 스위치 2</b> — 12월 신작 『제노블레이드 3』·『몬스터 헌터 와일즈』·『프로페서 레이튼』.</li>
           </ul>
           <a class="game-archive-link" href="issues/2026-12-26.html#game">→ 12월 26일 호 게임 정보 전체 보기</a>
-          <p class="game-src">호 아카이브: issues/2026-12-26.html — 지난 호는 삭제하지 않고 그대로 보관해요.</p>
+          <p class="game-src">호 아카이브: <a href="issues/2026-12-27.html">제361호 (12-27)</a> · <a href="issues/2026-12-26.html">제360호 (12-26)</a> — 지난 호는 삭제하지 않고 그대로 보관해요.</p>
         </article>
       </div>
 
-      <p class="game-note">※ 게임 정보는 2026년 12월 26일(토)~27일(일) 기준으로 공식 발표를 확인해 적었어요. 게임 속 이벤트 일정은 지역·시간대에 따라 조금씩 다를 수 있고, 새 소식은 금방 바뀔 수 있어요. 게임 시간을 스스로 조절하는 3가지 약속은 위 <a href="#sec-it">IT·생활</a> 코너에서 다시 볼 수 있어요.</p>
+      <p class="game-note">※ 게임 정보는 2026년 12월 26일(토) 기준으로 공식 발표를 확인해 적었어요. 게임 속 이벤트 일정은 지역·시간대에 따라 조금씩 다를 수 있고, 새 소식은 금방 바뀔 수 있어요. 게임 시간을 스스로 조절하는 3가지 약속은 <a href="issues/2026-12-27.html#sec-it">12월 27일 호(제361호)</a>에서 다시 볼 수 있어요.</p>
     </section>
   </main>
 
   <footer class="paper-footer">
     <span><b>주니어 오늘 신문</b> · 우리 가족이 함께 만드는 종합 아침 신문</span>
-    <span>2026년 12월 27일 일요일 · 제361호 · © 2026 우리 집 편집국</span>
+    <span>2026년 12월 28일 월요일 · 제362호 · © 2026 우리 집 편집국</span>
     <a class="to-top" href="#top">맨 위로 ↑</a>
   </footer>
 </div>
 
 <noscript>
   <p style="max-width:640px;margin:16px auto;padding:14px;background:#fdeeee;border:1px solid #e9b6b6;font-family:Noto Sans KR,sans-serif">
-    이 신문의 복습 퀴즈는 자바스크립트가 필요해요. 브라우저에서 자바스크립트를 켜고 다시 열어 주세요.
+    이 신문의 오늘의 퀴즈는 자바스크립트가 필요해요. 브라우저에서 자바스크립트를 켜고 다시 열어 주세요.
   </p>
 </noscript>
 
@@ -1863,25 +1829,25 @@ button,input,textarea{font:inherit;color:inherit}
 const QUIZ_API_URL = '';
 const QUIZ_SHARE_PASSCODE = '';
 
-/* ── 2026-12-27(일) 제361호 · 일요일 주간 복습 특별판 ──────────────
-   이번 호는 ‘가족과 함께 맞혀 보기’ 복습 모드예요.
+/* ── 2026-12-28(월) 제362호 ────────────────────────────────────
+   이번 호도 ‘가족과 함께 맞혀 보기’ 모드예요.
    정답·해설은 공개 페이지(저장소)에 넣지 않아요. (정답표는 공개 저장소 밖에서 따로 관리)
    ─────────────────────────────────────────────────────────── */
 const QUIZ = {
-  id: '2026-12-27',
-  issueNo: '제361호',
-  dateLabel: '2026년 12월 27일 일요일',
+  id: '2026-12-28',
+  issueNo: '제362호',
+  dateLabel: '2026년 12월 28일 월요일',
   total: 5,
   mode: 'family_review',
   questions: [
-    { id: 'q1', no: 1, type: 'choice', topic: '제임스 웹 우주망원경의 위치' },
-    { id: 'q2', no: 2, type: 'ox', topic: '눈 결정의 육각형 뼈대' },
-    { id: 'q3', no: 3, type: 'choice', topic: '스페이스X 더블 캐치' },
-    { id: 'q4', no: 4, type: 'choice', topic: '동물의 기쁨 소리' },
-    { id: 'q5', no: 5, type: 'ox', topic: '1831년 비글호 출항' }
+    { id: 'q1', no: 1, type: 'choice', topic: '겨울방학 계획표' },
+    { id: 'q2', no: 2, type: 'ox', topic: '우주용 카메라 모듈 무게' },
+    { id: 'q3', no: 3, type: 'choice', topic: '초소형 위성 율리시스' },
+    { id: 'q4', no: 4, type: 'choice', topic: '쌍둥이자리 유성우' },
+    { id: 'q5', no: 5, type: 'ox', topic: '1895년 12월 28일 X선과 첫 영화' }
   ]
 };
-const SUBMIT_LABEL = '복습 답 고르기';
+const SUBMIT_LABEL = '답 고르기';
 const CIRCLED = { '1': '①', '2': '②', '3': '③', '4': '④', '5': '⑤' };
 const DEFAULT_NAME = '정연';
 const MAX_ESSAY = 200;
@@ -2094,7 +2060,7 @@ form.addEventListener('submit', (e) => {
   };
 
   submitBtn.disabled = true;
-  submitBtn.textContent = '복습 완료 ✓';
+  submitBtn.textContent = '퀴즈 완료 ✓';
   resetBtn.hidden = false;
 
   sendToServer(lastPayload);
@@ -2135,15 +2101,15 @@ function markPicked(selected) {
     if (fb) {
       fb.classList.remove('ok', 'ng');
       fb.classList.add('show');
-      fb.innerHTML = `<span class="fb-title">내가 고른 답: <span class="fb-answer">${answerLabel(q, mine)}</span></span><span>정답은 12월 26일 호와 12월 27일 호 기사에서 다시 찾아 가족과 함께 확인해요.</span>`;
+      fb.innerHTML = `<span class="fb-title">내가 고른 답: <span class="fb-answer">${answerLabel(q, mine)}</span></span><span>정답은 오늘 호 기사에서 다시 찾아 가족과 함께 확인해요.</span>`;
     }
   }
 }
 
 function renderReviewResult(student) {
-  resultScore.innerHTML = '복습<small>완료</small>';
+  resultScore.innerHTML = '퀴즈<small>완료</small>';
   resultMsg.textContent = '가족과 함께 정답을 확인해 보세요! 🏆';
-  resultLead.textContent = `${withSubject(student)} 이번 주 복습 문제 ${QUIZ.total}개에 답을 골랐어요.`;
+  resultLead.textContent = `${withSubject(student)} 오늘의 퀴즈 ${QUIZ.total}개에 답을 골랐어요.`;
   resultSub.textContent = '오늘은 정답을 화면에 보여 주지 않아요. 기사를 다시 읽으며 가족과 함께 맞혀 보고, 맞힌 문제 수를 세어 보세요!';
   resultStars.textContent = '';
   resultCard.classList.add('show');
@@ -2154,7 +2120,7 @@ function telegramPreview(payload) {
   const answersLine = QUIZ.questions
     .map(q => `${q.no}번 ${answerLabel(q, payload.answers[q.id])}`)
     .join(' · ');
-  const header = `📰 [주니어 오늘 신문] ${withSubject(payload.student)} 주간 복습 완료!`;
+  const header = `📰 [주니어 오늘 신문] ${withSubject(payload.student)} 오늘의 퀴즈 완료!`;
   const essayLine = `생각해 보기: "${payload.essay || '(비어 있음)'}"`;
   const foot = `${QUIZ.dateLabel} · ${QUIZ.issueNo} · 가족과 함께 맞혀 보기`;
   return [header, `고른 답: ${answersLine}`, '정답은 가족과 함께 기사에서 확인해요.', essayLine, foot].join('\n');
@@ -2169,7 +2135,7 @@ function renderPreviewMode(payload) {
   const tg = telegramPreview(payload);
   const json = JSON.stringify(payload, null, 2);
   setSendBox('preview', `
-    <p class="send-title">🏆 주간 복습 기록 미리보기</p>
+    <p class="send-title">🏆 오늘의 퀴즈 기록 미리보기</p>
     <p class="send-desc">오늘은 정답·해설을 화면에 보여 주지 않아요. 대신 <b>내가 고른 답과 생각해 보기</b>를 가족에게 보여 줄 기록으로 정리했어요. 기사를 다시 읽고 가족과 함께 정답을 맞혀 보세요!</p>
     <div class="preview-grid">
       <div>
