@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fffdf7">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <meta name="description" content="주니어 오늘 신문 — 우리 가족이 함께 만드는 초등 종합 아침 신문. 2026년 12월 29일 화요일 제363호. 전국 겨울 축제, 경주 봉길리 슈도타킬라이트 천연기념물, 달 무리·22° 헤일로, 새해 극장가 애니메이션, 찰스 굿이어와 가황, AI 시대 질문하는 힘!">
 <title>주니어 오늘 신문 · 2026년 12월 29일 화요일</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2260,6 +2262,9 @@ resetBtn.addEventListener('click', () => {
 
 /* ── 시작 ─────────────────────────────────────────────────────── */
 essayCount.textContent = `0 / ${MAX_ESSAY}자`;
+</script>
+<script>
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./sw.js').catch(() => {}); }
 </script>
 </body>
 </html>
