@@ -592,6 +592,7 @@ button,input,textarea{font:inherit;color:inherit}
   --gp-rbx:#b7242a;  --gp-rbx-bg:#fdeeee;  --gp-rbx-line:#efbaba;
   --gp-sw2:#5b2fb0;  --gp-sw2-bg:#f3effc;  --gp-sw2-line:#d8c9f5;
 }
+.cat-joke{--gp:#b3275a;--gp-bg:#fff7fb;--gp-line:#f2c3d6}
 .cat-pogo{--gp:var(--gp-pogo);--gp-bg:var(--gp-pogo-bg);--gp-line:var(--gp-pogo-line)}
 .cat-mc{--gp:var(--gp-mc);--gp-bg:var(--gp-mc-bg);--gp-line:var(--gp-mc-line)}
 .cat-rbx{--gp:var(--gp-rbx);--gp-bg:var(--gp-rbx-bg);--gp-line:var(--gp-rbx-line)}
@@ -615,6 +616,7 @@ button,input,textarea{font:inherit;color:inherit}
 .gc-mc{background:var(--gp-mc-bg);color:var(--gp-mc);border-color:var(--gp-mc-line)}
 .gc-rbx{background:var(--gp-rbx-bg);color:var(--gp-rbx);border-color:var(--gp-rbx-line)}
 .gc-sw2{background:var(--gp-sw2-bg);color:var(--gp-sw2);border-color:var(--gp-sw2-line)}
+.gc-joke{background:#fff7fb;color:#b3275a;border-color:#f2c3d6}
 
 .game-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .game-card{
@@ -642,6 +644,8 @@ button,input,textarea{font:inherit;color:inherit}
   font:700 11.5px/1.4 var(--sans);color:var(--gp,#0e8a5f);
 }
 .game-src{margin:8px 0 0;font:500 11.5px/1.5 var(--sans);color:var(--ink-3)}
+.game-src a{color:var(--blue-deep);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.game-src a:hover{color:var(--blue)}
 
 .game-extras{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:18px;margin-top:18px;align-items:start}
 .game-safety{
@@ -1752,54 +1756,96 @@ button,input,textarea{font:inherit;color:inherit}
     <section id="game" class="game-section" aria-labelledby="gameTitle">
       <div class="game-head">
         <h2 class="game-title" id="gameTitle"><span class="g-emoji" aria-hidden="true">🎮</span>게임 정보 &amp; 😄 오늘의 아재개그</h2>
-        <p class="game-sub">수요일 아침, <b>오늘의 아재개그</b>로 한 번 웃고 시작해요. 게임 정보는 지난 <b>12월 26일 호</b>(제360호)에 실린 소식을 호 아카이브에서 그대로 볼 수 있어요.</p>
+        <p class="game-sub">수요일 아침, <b>오늘의 아재개그</b>로 한 번 웃고 시작해요. 게임 정보는 <b>2026년 12월 30일(수)</b>에 공식 발표를 확인한 요즘 인기 게임 소식 3가지를 담았어요.</p>
         <div class="game-chips" aria-hidden="true">
-          <span class="gc-pogo">😄 아재개그</span>
-          <span class="gc-mc">지난 호 게임 소식</span>
-          <span class="gc-rbx">12월 26일 호 게임 카드 4장</span>
-          <span class="gc-sw2">게임 안전·건강 팁</span>
+          <span class="gc-joke">😄 오늘의 아재개그</span>
+          <span class="gc-pogo">포켓몬고 새해 이벤트</span>
+          <span class="gc-mc">마인크래프트 눈싸움 대회</span>
+          <span class="gc-sw2">닌텐도 스위치 2 연간 랭킹</span>
         </div>
       </div>
 
       <div class="game-grid">
         <!-- 오늘의 아재개그 -->
-        <article class="game-card cat-pogo" data-game="joke">
+        <article class="game-card cat-joke" data-game="joke">
           <div class="game-card-top">
             <span class="game-badge">😄 오늘의 아재개그</span>
             <span class="game-kicker">가족과 함께 ‘하하’</span>
           </div>
-          <h3>세상에서 가장 뜨거운 과일은?</h3>
-          <p class="game-dek">Q. 세상에서 가장 뜨거운 과일은 무엇일까요?</p>
-          <p class="joke-a">A. 천도복숭아! 🍑🔥</p>
-          <p class="g-body">‘천도복숭아’는 털이 없이 매끈한 복숭아예요. ‘천(千)’은 1000, ‘도(度)’는 온도의 ‘도’이니, ‘1000도의 복숭아’가 되어 세상에서 가장 뜨거운 과일이 되는 말장난이지요.</p>
+          <h3>세상에서 가장 배가 고픈 나라는?</h3>
+          <p class="game-dek">Q. 세상에서 가장 배가 고픈 나라는 어디일까요?</p>
+          <p class="joke-a">A. 헝가리! 🍽️🇭🇺</p>
+          <p class="g-body">‘헝가리’는 유럽에 있는 나라 이름이에요. 영어로 ‘Hungary’라고 쓰는데, ‘배고프다’는 영어 ‘hungry(헝그리)’와 소리가 아주 비슷해요. 그래서 헝가리를 ‘헝그리’처럼 읽으면 ‘세상에서 가장 배가 고픈 나라’가 되는 말장난이지요.</p>
           <ul class="game-facts">
-            <li>Q. 가장 뜨거운 과일?</li>
-            <li>A. 천도복숭아</li>
-            <li>천(千)=1000 · 도(度)=온도</li>
+            <li>Q. 가장 배고픈 나라?</li>
+            <li>A. 헝가리</li>
+            <li>Hungary ≈ hungry(배고픈)</li>
           </ul>
           <p class="game-src">아재개그: 주니어 오늘 신문 편집국 (2026.12.30)</p>
         </article>
 
-        <!-- 지난 호 게임 소식 -->
-        <article class="game-card cat-mc" data-game="archive">
+        <!-- 포켓몬고 -->
+        <article class="game-card cat-pogo" data-game="pogo">
           <div class="game-card-top">
-            <span class="game-badge">지난 호 게임 소식</span>
-            <span class="game-kicker">12월 26일 호 · 제360호</span>
+            <span class="game-badge">포켓몬고</span>
+            <span class="game-kicker">12월 29일 ~ 1월 4일</span>
           </div>
-          <h3>지난 주 게임 소식, 호 아카이브에서 다시 보기</h3>
-          <p class="game-dek">12월 26일 호의 게임 정보 코너는 호 아카이브에 그대로 있어요.</p>
-          <ul class="game-archive-list">
-            <li><b>포켓몬고</b> — 12/26 하루 한정 ‘칭칭 해츨링 데이’(오전 11시~오후 5시), 2km 알에서 칭칭만.</li>
-            <li><b>마인크래프트</b> — 12/8 대형 업데이트 ‘The Deep Freeze’, 얼음 동굴과 새 몹 frostbite.</li>
-            <li><b>로블록스</b> — 12/16 어린이 보호 안내, ‘Roblox Kids’(5~8세)·‘Select’(9~15세) 계정.</li>
-            <li><b>닌텐도 스위치 2</b> — 12월 신작 『제노블레이드 3』·『몬스터 헌터 와일즈』·『프로페서 레이튼』.</li>
+          <h3>새해 이벤트 ‘New Year’s 2027’가 열렸어요!</h3>
+          <p class="game-dek">아브라·에이팜·뽀삐오 중 하나를 고르는 ‘갈림길 한정 리서치’</p>
+          <p class="g-body">포켓몬고에서 새해를 맞이하는 <b>‘New Year’s 2027’</b> 이벤트가 <b>12월 29일 화요일 오전 10시부터 2027년 1월 4일 월요일 오후 8시까지</b>(휴대폰 현지 시간) 열려요.</p>
+          <p class="g-body">이벤트 동안에는 할 일을 고르는 <b>갈림길 한정 리서치</b>가 있어요. 커브볼을 던져 <b>아브라</b>를, 포켓스탑을 돌려 <b>에이팜</b>을, 열매를 써서 <b>뽀삐오</b>를 만나는 세 가지 길 가운데 하나를 고를 수 있어요. 필드 리서치를 마치면 <b>2,027 별의모래</b>도 받아요.</p>
+          <p class="g-body">1성 레이드에서는 파티 모자를 쓴 <b>피카츄</b>, 리본을 단 <b>푸린</b>, 새해 옷을 입은 <b>부우부</b>가 나와요. 2km 알에서는 아기 포켓몬들이 부화하고, 이벤트 동안 하늘에는 불꽃놀이 장식이 펼쳐져요. 2021년 이전부터 보관해 둔 포켓몬을 교환하면 ‘운 좋은 포켓몬’으로 확정되는 한도도 <b>45마리에서 55마리</b>로 늘어나요.</p>
+          <ul class="game-facts">
+            <li>12/29 10:00 ~ 1/4 20:00</li>
+            <li>갈림길 리서치 3가지</li>
+            <li>1성 레이드 의상 포켓몬</li>
+            <li>운 좋은 교환 45 → 55</li>
           </ul>
-          <a class="game-archive-link" href="issues/2026-12-26.html#game">→ 12월 26일 호 게임 정보 전체 보기</a>
-          <p class="game-src">호 아카이브: <a href="issues/2026-12-29.html">제363호 (12-29)</a> · <a href="issues/2026-12-28.html">제362호 (12-28)</a> · <a href="issues/2026-12-27.html">제361호 (12-27)</a> · <a href="issues/2026-12-26.html">제360호 (12-26)</a> — 지난 호는 삭제하지 않고 그대로 보관해요.</p>
+          <p class="game-src">확인: <a href="https://pokemongo.com/news/new-years-2027" target="_blank" rel="noopener noreferrer">Pokémon GO 공식 공지 (2026.12.7) →</a> · <a href="https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/" target="_blank" rel="noopener noreferrer">Polygon (2026.12.29) →</a></p>
+        </article>
+
+        <!-- 마인크래프트 -->
+        <article class="game-card cat-mc" data-game="minecraft">
+          <div class="game-card-top">
+            <span class="game-badge">마인크래프트</span>
+            <span class="game-kicker">12월 26일 ~ 1월 2일</span>
+          </div>
+          <h3>눈싸움 대회 ‘Snowball Showdown’이 한창!</h3>
+          <p class="game-dek">세 팀으로 나눠 얼음 결정을 깨며 눈덩이를 던져요</p>
+          <p class="g-body">마인크래프트 베드락 에디션에서 겨울 눈싸움 대회 <b>‘Snowball Showdown’</b>이 <b>12월 26일부터 2027년 1월 2일까지</b> 열려요. 시작 화면에서 바로 들어가 미국·유럽·아시아 지역 서버를 고를 수 있어요.</p>
+          <p class="g-body">처음 들어가면 <b>Arctic Allays</b>, <b>Frosty Foxes</b>, <b>Frozen Frostbites</b> 세 팀 가운데 하나를 골라요. 한 번 고르면 바꿀 수 없어요. 눈덩이 발사기로 눈싸움을 하고, 공중에 떠 있는 노란 사각형(10 XP), 빨간 삼각형(25 XP), 얼음 결정(100 XP)을 깨면서 레벨을 올려요.</p>
+          <p class="g-body">매일 도전 과제 <b>‘Daily Icebreakers’</b>를 마치면 겨울 꾸미기 아이템과 이모트를 받아요. 팀 깃발 망토 3종에 더해, 이기는 팀에 들거나 도전 과제 56개를 모두 마치면 받는 <b>‘Avalanche Cape’</b>까지 망토가 모두 4종이에요. 베드락에서 받은 망토는 자바 에디션에서도 입을 수 있어요.</p>
+          <ul class="game-facts">
+            <li>12/26 ~ 1/2</li>
+            <li>Bedrock 서버 · 3팀</li>
+            <li>Daily Icebreakers</li>
+            <li>망토 4종</li>
+          </ul>
+          <p class="game-src">확인: <a href="https://www.minecraft.net/en-us/article/snowball-showdown" target="_blank" rel="noopener noreferrer">Minecraft 공식 소식 (2026.12.21) →</a></p>
+        </article>
+
+        <!-- 닌텐도 스위치 2 -->
+        <article class="game-card cat-sw2" data-game="switch2">
+          <div class="game-card-top">
+            <span class="game-badge">닌텐도 스위치 2</span>
+            <span class="game-kicker">12월 28일 발표</span>
+          </div>
+          <h3>2026년 스위치 2 다운로드 1위는 ‘Pokémon Pokopia’!</h3>
+          <p class="game-dek">닌텐도가 일본 ‘2026년 연간 다운로드 랭킹’을 공개했어요</p>
+          <p class="g-body">닌텐도가 12월 28일 일본의 <b>‘2026년 연간 다운로드 랭킹’</b>을 발표했어요. 1월 1일부터 12월 21일까지 닌텐도 e숍과 Nintendo Store에서 팔린 유료 다운로드 게임을 <b>판매 금액</b> 순서로 매긴 것이에요.</p>
+          <p class="g-body">스위치 2 부문 1위는 인간 모습이 된 메타몽이 포켓몬들과 마을을 가꾸는 생활 시뮬레이션 <b>‘Pokémon Pokopia’</b>예요. 2위는 ‘스플래툰 레이더스’, 3위는 ‘젤다의 전설 시간의 오카리나’, 4위는 ‘파이어 엠블렘 만자천홍’, 7위는 ‘마리오 카트 월드’가 차지했어요.</p>
+          <p class="g-body">스위치 부문에서는 리듬 게임 <b>‘리듬 천국 미라클 스타즈’</b>가 1위를 했어요. ‘마인크래프트’는 6위, ‘모여봐요 동물의 숲’은 7위에 올라 오래된 인기 게임들도 여전히 사랑받고 있답니다.</p>
+          <ul class="game-facts">
+            <li>1/1 ~ 12/21 집계</li>
+            <li>스위치 2 1위 Pokémon Pokopia</li>
+            <li>2위 스플래툰 레이더스</li>
+            <li>스위치 1위 리듬 천국 미라클 스타즈</li>
+          </ul>
+          <p class="game-src">확인: <a href="https://store-jp.nintendo.com/feature/feature_year_dl_ranking_2026" target="_blank" rel="noopener noreferrer">Nintendo Store Japan ‘2026년 연간 다운로드 랭킹’ (2026.12.28) →</a> · <a href="https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026" target="_blank" rel="noopener noreferrer">Nintendo Life (2026.12.29) →</a></p>
         </article>
       </div>
 
-      <p class="game-note">※ 게임 정보는 2026년 12월 26일(토) 기준으로 공식 발표를 확인해 적었어요. 게임 속 이벤트 일정은 지역·시간대에 따라 조금씩 다를 수 있고, 새 소식은 금방 바뀔 수 있어요. 게임 시간을 스스로 조절하는 3가지 약속은 <a href="issues/2026-12-27.html#sec-it">12월 27일 호(제361호)</a>에서 다시 볼 수 있어요.</p>
+      <p class="game-note">※ 게임 정보는 2026년 12월 30일(수) 기준으로 공식 발표를 확인해 적었어요. 게임 속 이벤트 일정은 지역·시간대에 따라 조금씩 다를 수 있고, 새 소식은 금방 바뀔 수 있어요. 게임 시간을 스스로 조절하는 3가지 약속은 <a href="issues/2026-12-27.html#sec-it">12월 27일 호(제361호)</a>에서 다시 볼 수 있어요.</p>
     </section>
   </main>
 
