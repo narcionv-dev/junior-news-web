@@ -39,3 +39,35 @@ jobs:
 
       - name: 공개 페이지 검사 (0토큰)
         run: python3 worker/check_public_issue.py
+
+  # ── 접근성 자동 검사 시범 (axe-core + Playwright, 무료 GitHub Actions · 0토큰) ──
+  # 2026-12-29 시범 적용: critical/serious 위반이 1건 이상이면 스크립트가 종료 코드 1로 끝나지만,
+  # 검사 스텝의 continue-on-error: true 라서 기존 CI(PR 차단)에는 영향을 주지 않습니다.
+  # 위반이 0건이 되면 해당 줄을 지워 엄격 모드로 전환합니다.
+  # 패키지는 저장소 밖(/tmp/axe-pilot)에 고정 버전으로만 설치해 diff에 node_modules·lockfile을 남기지 않습니다.
+  a11y-pilot:
+    name: 접근성 자동 검사 시범 (axe-core · 비차단)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: axe-core/playwright 설치 (고정 버전 · /tmp/axe-pilot)
+        run: |
+          mkdir -p /tmp/axe-pilot
+          cp scripts/axe-check.mjs /tmp/axe-pilot/axe-check.mjs
+          cd /tmp/axe-pilot
+          npm i --no-save --no-audit --no-fund @axe-core/playwright@4.14.1 playwright@1.65.1
+          npx playwright install --with-deps --only-shell chromium
+
+      - name: 접근성 시범 검사 (mobile 390×844 · desktop 1280×800)
+        continue-on-error: true
+        run: node /tmp/axe-pilot/axe-check.mjs --root "$GITHUB_WORKSPACE"
